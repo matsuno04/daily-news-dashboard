@@ -1,0 +1,336 @@
+{
+  "date": "2026-11-29",
+  "matched_at": "2026-11-29T11:46:20.825658+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "フィギュアNHK杯 男子シングル マリニンが優勝【全種目 結果】",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261128de82900",
+          "description": "フィギュアスケートのグランプリシリーズ最終第6戦、NHK杯の2日目が東京・調布市で開かれ、男子シングルは前半トップだったアメリカのイリア・マリニン選手が後半のフリーでも伸ばして大差で優勝しました。日本…",
+          "pub_date": "2026-11-28T23:37:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "マリニンが優勝 母子でNHK杯制覇",
+          "link": "https://news.yahoo.co.jp/pickup/6604334?source=rss",
+          "description": "",
+          "pub_date": "2026-11-28T21:51:15+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "台湾統一地方選挙 与党がポスト倍増も野党は激戦の台北で勝利",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261128de83073",
+          "description": "台湾で、再来年の総統選挙の前哨戦とされる統一地方選挙が行われ、与党・民進党が自治体トップのポストを倍増させた一方、最大野党・国民党も激戦となった台北市の市長選挙などで勝利し、総統選挙に向けた動きが活発…",
+          "pub_date": "2026-11-29T03:41:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "台湾統一地方選 与党が10県市確保",
+          "link": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
+          "description": "",
+          "pub_date": "2026-11-29T07:40:02+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "千葉 自動車専用道路で複数台絡む事故 20代の女性2人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83116",
+          "description": "28日夜、千葉市の自動車専用道路で複数台の車が絡む事故があり、警察によりますと横転した車に乗っていた20代の女性2人が死亡しました。警察は事故の原因などを詳しく調べています。",
+          "pub_date": "2026-11-29T09:45:29+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "車5台が絡む事故 女性2人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6604351?source=rss",
+          "description": "",
+          "pub_date": "2026-11-29T01:12:48+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "宮城の山中の2人遺体 1人は一部白骨化 身元の手がかりなし",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261127de82799",
+      "description": "宮城県の山中で身元が分からない2人の遺体が見つかった事件で、警察は、このうち1人は行方が分からなくなっている横浜市の女子高校生の可能性があるとみていますが、もう1人は遺体の一部が白骨化した状態だったこ…",
+      "pub_date": "2026-11-28T22:13:07+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アフガン東部の鉱山開発会社で爆発 子ども7人死亡 90人超けが",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83075",
+      "description": "アフガニスタン東部の鉱山の開発会社の施設で大規模な爆発が起き、近くの学校に登校していた児童や生徒少なくとも7人が死亡し、90人以上がけがをしました。",
+      "pub_date": "2026-11-28T23:09:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城 山中に2人の遺体 女子高校生と容疑者 SNSで知り合ったか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83087",
+      "description": "宮城県の山中で身元が分からない2人の遺体が見つかった事件で、行方が分からなくなっている横浜市の女子高校生を連れ去った疑いで逮捕された宮城県の33歳の容疑者は女子高校生とSNSを通じて知り合っていたこと…",
+      "pub_date": "2026-11-29T04:53:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北～西日本の日本海側 大気非常に不安定 交通への影響など注意",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83132",
+      "description": "上空の寒気の影響で、日本海側を中心に大気の状態が非常に不安定になり、北海道や北陸などで雪が降っています。交通への影響などに注意してください。",
+      "pub_date": "2026-11-29T10:31:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "スペイン総選挙 きょう投開票 住宅価格高騰への対応など争点",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83071",
+      "description": "スペインでは29日、住宅価格の高騰への対応などを争点に総選挙の投開票が行われます。 最新の世論調査では、中道右派の野党、国民党が極右政党と合わせて過半数を確保し8年ぶりに政権が交代するという見方が強…",
+      "pub_date": "2026-11-29T04:56:59+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "タイ邦人殺害事件から19年 来年の時効迫るなか遺族が訴え",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261128de83070",
+      "description": "19年前、タイを旅行中の大阪の27歳の女性が殺害され未解決となっている事件で、現地での時効が来年に迫るなか遺族が事件現場を訪れ、解決に向けた協力を訴えました。",
+      "pub_date": "2026-11-29T04:41:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "辺野古沖転覆事故 同志社国際高で乗船生徒の保護者に説明会",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83113",
+      "description": "京都府にある同志社国際高校の生徒たちが乗った船が沖縄県の辺野古沖で転覆し、女子生徒らが死亡した事故で、船に乗った生徒の保護者への説明会が高校で開かれ、運営する学校法人の理事長らが謝罪のことばを述べまし…",
+      "pub_date": "2026-11-29T04:38:50+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ネパール土石流 行方不明者のうち3900人超の死亡認定を勧告",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83123",
+      "description": "ネパールと中国の国境付近でことし8月に発生した大規模な土石流でネパールの災害対策委員会は、ネパール側の行方不明者の7割あまりにあたる3900人以上について、死亡を認定するよう政府に勧告しました。 行…",
+      "pub_date": "2026-11-29T08:29:27+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ダイヤモンドバックスが西武 高橋光成との1年契約合意を発表",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83161",
+      "description": "大リーグのダイヤモンドバックスは、プロ野球・西武から大リーグへの移籍を目指していた高橋光成投手と1年契約で合意したと正式に発表しました。",
+      "pub_date": "2026-11-29T10:08:40+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83127",
+      "description": "ウクライナでは北部の州にある地元の企業がロシア軍の攻撃を受け、7人が死亡しました。一方、ロシア国防省はウクライナの無人機、1200機あまりを撃墜したと発表し、攻撃の応酬が続いています。",
+      "pub_date": "2026-11-29T08:33:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "スペイン 高速列車の事故から1か月 現場近くで花をたむけ追悼",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83122",
+      "description": "スペイン中部で日本人2人を含む69人が死亡した高速鉄道の列車事故から1か月となり、現場近くでは地元の人たちが花をたむけて亡くなった人たちを悼みました。",
+      "pub_date": "2026-11-29T08:31:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "LiSAが離婚 今後も協力し子育て",
+      "link": "https://news.yahoo.co.jp/pickup/6604335?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T21:49:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "金正恩氏が12月に訪中の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6604346?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T23:09:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "扱う店が半減 富士宮やきそばの今",
+      "link": "https://news.yahoo.co.jp/pickup/6604339?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T22:38:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マリニン 演技直前めまいや吐き気",
+      "link": "https://news.yahoo.co.jp/pickup/6604342?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T23:03:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大竹しのぶら出演舞台 直前に中止",
+      "link": "https://news.yahoo.co.jp/pickup/6604343?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T22:59:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "政党収入 グッズ販売で数千万円も",
+      "link": "https://news.yahoo.co.jp/pickup/6604340?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T22:49:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "第3子から1千万円給付案 街の声は",
+      "link": "https://news.yahoo.co.jp/pickup/6604350?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T23:58:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "亡き夫の愛車復活も白煙 妻の思い",
+      "link": "https://news.yahoo.co.jp/pickup/6604336?source=rss",
+      "description": "",
+      "pub_date": "2026-11-28T22:16:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "三軒茶屋で殴られ意識不明 男逃走",
+      "link": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T07:14:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "FA行使の広島・森下をSBが獲得へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604352?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T07:15:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "井ノ原が白髪姿披露 ドラマ主演",
+      "link": "https://news.yahoo.co.jp/pickup/6604354?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T07:21:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ネタニヤフ氏 野党に連立政権提案",
+      "link": "https://news.yahoo.co.jp/pickup/6604359?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T07:43:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "女性死亡事故 無免許疑い20歳逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T08:03:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "上田綺世 圧巻バックヘッド弾",
+      "link": "https://news.yahoo.co.jp/pickup/6604357?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T07:37:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "12/1以降 東北-沖縄で高温の傾向",
+      "link": "https://news.yahoo.co.jp/pickup/6604361?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T08:12:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "自治体ネット安全強化 実証実験へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T08:15:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鎌田選手起訴 英の運転事情を解説",
+      "link": "https://news.yahoo.co.jp/pickup/6604365?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T08:35:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "女性大浴場で心肺停止 命のリレー",
+      "link": "https://news.yahoo.co.jp/pickup/6604364?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T08:36:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神 FAの小島和哉獲得も濃厚",
+      "link": "https://news.yahoo.co.jp/pickup/6604371?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T09:22:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "冷たい風 日本海側は広く雪や雨に",
+      "link": "https://news.yahoo.co.jp/pickup/6604378?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T10:18:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "タイ邦人殺害 重要参考人数人浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6604368?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T09:00:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "外出に部屋着やパジャマ 潮流に",
+      "link": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T10:17:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ラグビー日本 ウェールズに完敗",
+      "link": "https://news.yahoo.co.jp/pickup/6604370?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T09:20:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "三軒茶屋で殴られ男性死亡 男逃走",
+      "link": "https://news.yahoo.co.jp/pickup/6604382?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T10:47:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "セブン カンボジアから来月撤退",
+      "link": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T09:56:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「スマホ依存」解消グッズが人気",
+      "link": "https://news.yahoo.co.jp/pickup/6604375?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T10:13:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "YouTube登録者日本一 ISSEI素顔",
+      "link": "https://news.yahoo.co.jp/pickup/6604381?source=rss",
+      "description": "",
+      "pub_date": "2026-11-29T10:49:11+09:00"
+    }
+  ]
+}
