@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "matched_at": "2026-12-01T12:09:26.730253+09:00",
+  "matched_at": "2026-12-01T21:45:53.976767+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -30,26 +30,6 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "宮城 2人の遺体 女子高校生の死亡経緯捜査 もう1人の関連も",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84039",
-          "description": "宮城県の山中で2人が遺体で見つかった事件で、このうち1人は行方が分からなくなっていた横浜市の高校1年の女子生徒と確認され、もう1人は10代から20代の女性とみられることが分かりました。警察は逮捕された…",
-          "pub_date": "2026-12-01T05:15:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "2遺体 1人は10代から20代の女性か",
-          "link": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
-          "description": "",
-          "pub_date": "2026-11-30T22:59:54+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0003",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
           "title": "JR馬喰町駅で突き落とされたか 女性死亡 中国籍留学生逮捕",
           "link": "https://news.web.nhk/newsweb/na/nd-20261130de83969",
           "description": "11月30日の夜、東京・中央区のJR馬喰町駅で20歳くらいの女性がホームから転落して列車にはねられ、死亡しました。近くにいた20歳の中国籍の留学生が「女性を突き落とした」という趣旨の話をしたということ…",
@@ -65,27 +45,7 @@
       }
     },
     {
-      "event_id": "evt-0004",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "JR馬喰町駅 女性死亡「騒ぎ起こせば母親に会える」趣旨の供述",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84024",
-          "description": "11月30日夜、東京・中央区のJR馬喰町駅で20歳くらいの女性をホームから突き落としたとして中国籍の男の留学生が逮捕された事件で、留学生が調べに対し「騒ぎを起こせば母親に会えると思った」という趣旨の供…",
-          "pub_date": "2026-12-01T05:10:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "駅で女性死亡 後ろから押したと男",
-          "link": "https://news.yahoo.co.jp/pickup/6604618?source=rss",
-          "description": "",
-          "pub_date": "2026-11-30T23:30:36+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0005",
+      "event_id": "evt-0003",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -105,7 +65,7 @@
       }
     },
     {
-      "event_id": "evt-0006",
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -123,9 +83,243 @@
           "pub_date": "2026-12-01T06:46:56+09:00"
         }
       }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "青森 津軽で竜巻などの突風が発生か 大気不安定続く強風注意",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84096",
+          "description": "気象庁は、青森県の津軽で竜巻などの突風が発生したとみられるとして、12月1日午前8時56分、青森県の津軽と下北に「竜巻目撃」の気象防災速報を発表しました。",
+          "pub_date": "2026-12-01T13:11:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "津軽地方で竜巻発生か 電柱折れる",
+          "link": "https://news.yahoo.co.jp/pickup/6604663?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T12:02:44+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
+          "description": "ことしの「新語・流行語大賞」が12月1日に発表され、年間大賞にはフィギュアスケートの三浦璃来さんと木原龍一さんのペアの愛称、「りくりゅう」が選ばれました。",
+          "pub_date": "2026-12-01T19:13:16+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "流行語年間大賞は「りくりゅう」",
+          "link": "https://news.yahoo.co.jp/pickup/6604677?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T14:15:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84311",
+          "description": "衆議院議員の定数を比例代表で31議席削減するなどとした法案は、衆議院本会議で採決が行われ、法案を提出した自民党、日本維新の会、国民民主党の3党などの賛成多数で可決され、参議院に送られました。",
+          "pub_date": "2026-12-01T14:46:12+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "衆院の定数31減法案 衆院を通過",
+          "link": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T14:19:49+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+          "description": "北朝鮮のキム・ジョンウン（金正恩）総書記は、習近平国家主席の招きで国賓として中国を訪問し、1日午後に北京に到着しました。キム総書記を歓迎する式典に続き、日本時間の午後6時前からは首脳会談が行われていま…",
+          "pub_date": "2026-12-01T19:38:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "金正恩氏が北京到着 国賓として",
+          "link": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T16:18:08+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "核兵器禁止条約 初の再検討会議 サーロー節子さんも訴え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84315",
+          "description": "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が始まり、広島の被爆者で条約の成立に尽力したサーロー節子さんが、「すべての国が条約に加盟し、地球からすべ…",
+          "pub_date": "2026-12-01T16:00:46+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "核禁条約 初の再検討会議が開幕",
+          "link": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T08:46:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "四ツ谷駅 2匹の除草ヤギ “最後の勤務日” 会社に戻り冬休みへ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84400",
+          "description": "東京 新宿区のJR四ツ谷駅で、除草の仕事をしてきた2匹のヤギは予定より早く草を食べ尽くし、最後の勤務日となった12月1日、多くのファンに見送られて駅をあとにしました。",
+          "pub_date": "2026-12-01T16:29:34+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "JR四ツ谷駅 人気の除草ヤギ返還",
+          "link": "https://news.yahoo.co.jp/pickup/6604690?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T16:59:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "レンジャーズが今永と3年5100万ドル正式契約を発表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84448",
+          "description": "大リーグのレンジャーズは、カブスからフリーエージェントとなっていた今永昇太投手と3年契約で合意したと正式に発表しました。",
+          "pub_date": "2026-12-01T16:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "レンジャーズ 今永獲得を正式発表",
+          "link": "https://news.yahoo.co.jp/pickup/6604668?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T12:47:04+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大リーグ ホワイトソックス西田が事実上の戦力外に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84443",
+          "description": "ホワイトソックスで今シーズン、大リーグデビューした西田陸浮選手が大リーグ契約の40人枠から外れ、事実上の戦力外となりました。",
+          "pub_date": "2026-12-01T16:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "Wソックス西田陸浮 事実上戦力外",
+          "link": "https://news.yahoo.co.jp/pickup/6604640?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T08:49:05+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84167",
+          "description": "ユネスコ＝国連教育科学文化機関の政府間委員会は、筆や墨、すずりなどを使って漢字や仮名を伝統的な筆遣いや技法で手書きする日本の「書道」を無形文化遺産に登録することを決めました。",
+          "pub_date": "2026-12-01T19:27:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "「書道」無形文化遺産に登録決定",
+          "link": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T18:02:18+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84633",
+          "description": "11月30日の夜、東京 中央区のJR馬喰町駅で女性がホームから突き落とされて死亡した事件で、亡くなったのは千葉県に住む19歳の大学生と確認されました。 逮捕された中国籍の20歳の男の容疑者は事件の直前…",
+          "pub_date": "2026-12-01T19:33:31+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "馬喰町駅で15分物色か 逮捕の男",
+          "link": "https://news.yahoo.co.jp/pickup/6604714?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T20:56:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0015",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84123",
+          "description": "長崎県の対馬に先月下旬ごろから多くの韓国人が訪れています。目的は糖尿病の治療薬「マンジャロ」を受け取るためだといいます。 マンジャロのダイエット目的での使用など問題が相次ぐなか、厚生労働省は、薬の製…",
+          "pub_date": "2026-12-01T20:57:39+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "韓国→対馬に殺到 マンジャロ求め",
+          "link": "https://news.yahoo.co.jp/pickup/6604695?source=rss",
+          "description": "",
+          "pub_date": "2026-12-01T17:25:51+09:00"
+        }
+      }
     }
   ],
   "unmatched": [
+    {
+      "source": "NHK",
+      "title": "JR馬喰町駅 女性死亡「騒ぎ起こせば母親に会える」趣旨の供述",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84024",
+      "description": "11月30日夜、東京・中央区のJR馬喰町駅で20歳くらいの女性をホームから突き落としたとして中国籍の男の留学生が逮捕された事件で、留学生が調べに対し「騒ぎを起こせば母親に会えると思った」という趣旨の供…",
+      "pub_date": "2026-12-01T05:10:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城 2人の遺体 女子高校生の死亡経緯捜査 もう1人の関連も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84039",
+      "description": "宮城県の山中で2人が遺体で見つかった事件で、このうち1人は行方が分からなくなっていた横浜市の高校1年の女子生徒と確認され、もう1人は10代から20代の女性とみられることが分かりました。警察は逮捕された…",
+      "pub_date": "2026-12-01T05:15:00+09:00"
+    },
     {
       "source": "NHK",
       "title": "浜岡原発不正は最も深刻なレベルの規定違反 規制庁が評価方針",
@@ -149,17 +343,10 @@
     },
     {
       "source": "NHK",
-      "title": "青森 津軽で竜巻などの突風が発生か さらに発生のおそれ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84096",
-      "description": "気象庁は、青森県の津軽で竜巻などの突風が発生したとみられるとして、12月1日午前8時56分、青森県の津軽と下北に「竜巻目撃」の気象防災速報を発表しました。気象庁によりますと、青森県の津軽では竜巻などの…",
-      "pub_date": "2026-12-01T09:14:00+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "ICC裁判官に日本人の山内由光氏が当選",
       "link": "https://news.web.nhk/newsweb/na/nd-20261201de84092",
       "description": "戦争犯罪などを裁くICC＝国際刑事裁判所の裁判官に新たに日本人の山内由光さんが選ばれ、2027年3月に就任します。",
-      "pub_date": "2026-12-01T09:02:00+09:00"
+      "pub_date": "2026-12-01T11:34:21+09:00"
     },
     {
       "source": "NHK",
@@ -188,6 +375,139 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261201de84104",
       "description": "アメリカのトランプ政権は、中国で事業を展開するアメリカ企業などに向けた勧告を発表し、中国政府による外国企業への規制が強まっていて事業運営のリスクが増大していると警告しました。",
       "pub_date": "2026-12-01T09:45:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "馬喰町駅ホーム突き落とし“背の低い女性 抵抗されない”供述",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84127",
+      "description": "30日夜、東京 中央区のJR馬喰町駅で19歳の女性がホームから突き落とされて死亡した事件で、逮捕された中国籍の20歳の男の容疑者が調べに対し「自分より背の低い女性なら抵抗されず、簡単に線路に落とせると…",
+      "pub_date": "2026-12-01T12:28:12+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "青森 今別町 高野崎沖で「2人流され1人意識不明」通報",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84175",
+      "description": "青森海上保安部や消防によりますと、12月1日午前7時ごろ、青森県今別町の高野崎沖で「2人流されている。うち1人は意識がない」と消防に通報があったということです。 通報を受けて、青森海上保安部などが巡…",
+      "pub_date": "2026-12-01T12:23:18+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城山中2人の遺体 女子高校生のスマホ 電源途中で切られたか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84211",
+      "description": "宮城県の山中で2人が遺体で見つかった事件で、このうち行方が分からなくなっていた横浜市の女子高校生のスマートフォンの位置情報が横浜市内を出てから途切れていたことが捜査関係者への取材で分かりました。警察は…",
+      "pub_date": "2026-12-01T12:11:18+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
+      "description": "海外のSNSのアカウントから、日本人を装ったような内容の体験談が、ことし9月ごろから大量に投稿されています。 投稿は、収益を目的に、AIを使うなどして作っているとみられ、外国人への差別的な内容もあり、…",
+      "pub_date": "2026-12-01T11:37:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北朝鮮 キム・ジョンウン総書記 きょう午後にも北京に到着へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84122",
+      "description": "北朝鮮のキム・ジョンウン（金正恩）総書記は、習近平国家主席の招きで国賓として中国を訪問し、12月1日午後にも北京に到着する見通しです。滞在中に首脳会談などを行う予定で、トランプ大統領がキム総書記との会…",
+      "pub_date": "2026-12-01T11:50:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "井林大臣「ホームドア整備進むよう働きかけ」馬喰町駅事件受け",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84260",
+      "description": "30日夜、東京 中央区のJR馬喰町駅で女性がホームから突き落とされて死亡した事件を受けて、井林国土交通大臣は「ホームドアの整備が着実に進むよう、鉄道事業者に働きかけや必要な支援を行う」と述べました。",
+      "pub_date": "2026-12-01T13:15:16+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書の与党協議 防衛費70兆円台から80兆円台求める意見",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84203",
+      "description": "安全保障関連の3文書の年内の改定に向けて、自民・維新両党の作業チームが会合を開きました。出席者からは防衛費について発言が相次ぎ、70兆円台から80兆円台が必要だなどとする大幅な増額を求める意見が出され…",
+      "pub_date": "2026-12-01T13:11:40+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日産 メキシコの合弁工場をベトナムEVメーカーに売却へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84308",
+      "description": "経営再建中の日産自動車は、メキシコにあるメルセデス・ベンツとの合弁工場をベトナムのEVメーカーに売却すると発表しました。日産は過剰な生産体制を見直すため国内外の工場の削減を進めていて、今後は、車両生産…",
+      "pub_date": "2026-12-01T13:58:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "7月～9月 国内企業の経常利益 前年同期比12％増",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84266",
+      "description": "財務省が発表した法人企業統計調査で、ことし7月から9月までの国内企業の経常利益は30兆8362億円と、前の年の同じ時期より12％増え、この時期として、過去最高となりました。 このうち製造業は、情報通…",
+      "pub_date": "2026-12-01T13:26:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ゼレンスキー大統領「ロシアの20の石油精製施設攻撃」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84313",
+      "description": "ウクライナのゼレンスキー大統領は、SNSへの投稿で、ことしに入ってからロシア国内の20の石油精製施設を攻撃し、打撃を与えたと成果を強調しました。",
+      "pub_date": "2026-12-01T15:14:06+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "小型ロケット「イプシロンS」2月1日打ち上げ 鹿児島・内之浦",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84349",
+      "description": "開発が難航している小型ロケット「イプシロンS」について、JAXA＝宇宙航空研究開発機構は、2027年2月1日に鹿児島県肝付町にある内之浦宇宙空間観測所で初めての打ち上げを行うと発表しました。",
+      "pub_date": "2026-12-01T15:10:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "タクシーやバス “カスハラ”客の乗車拒否や降車要求が可能に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84304",
+      "description": "客による迷惑行為などのカスタマーハラスメント、いわゆる「カスハラ」の対策が義務づけられたことを受けて、国土交通省は1日、タクシーやバスの運行ルールを定めた国の約款を改正し、カスハラをする客の乗車を拒否…",
+      "pub_date": "2026-12-01T15:42:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城 山中に2人の遺体 身元不明の女性 所持品見つからず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84545",
+      "description": "宮城県の山中で、横浜市の女子高校生ら2人が遺体で見つかった事件で、このうち身元が分かっていない10代から20代とみられる女性は死後数か月がたっていて、周辺から身元につながる所持品も見つかっていないこと…",
+      "pub_date": "2026-12-01T18:40:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "高速道路のゴミ箱 撤去進む 一部のパーキングエリアなど",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84321",
+      "description": "高速道路のパーキングエリアやサービスエリアでは、家庭から持ち込まれたアルコール類の缶などがゴミ箱に捨てられ、年末年始の帰省・Uターンラッシュ時にはあふれかえってしまう状況も起きています。 このため全…",
+      "pub_date": "2026-12-01T18:09:40+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自民 第3子以降に1千万円規模の給付検討を提言 人口減少対策で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84607",
+      "description": "急速な人口減少への対策として、自民党の人口戦略本部は、第3子以降への1000万円規模の給付などを検討すべきだとする提言を高市総理大臣に手渡しました。 本部長を務める下村元文部科学大臣は1000万円規…",
+      "pub_date": "2026-12-01T18:37:03+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ソフトバンク近藤 現状維持で推定年俸5億5000万円",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84623",
+      "description": "プロ野球、ソフトバンクで今シーズンホームラン30本、100打点を超え、自己最高の成績で最高出塁率のタイトルも獲得した近藤健介選手が現状維持の推定5億5000万円プラス出来高払いで、来シーズンの契約を更…",
+      "pub_date": "2026-12-01T19:08:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "中国 高性能な歩行型ロボットの輸出規制 軍事転用懸念",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84643",
+      "description": "中国政府は、一部の高性能な歩行型ロボットなどが軍事分野に転用される懸念があるとして輸出を規制すると発表しました。",
+      "pub_date": "2026-12-01T19:44:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日本ハム 北山亘基投手が推定年俸2億円で契約更改",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84628",
+      "description": "プロ野球、パ・リーグで最多勝と最高勝率の2つのタイトルを獲得した日本ハムの北山亘基投手が、今シーズンのおよそ2倍となる推定年俸2億円で来シーズンの契約を結びました。",
+      "pub_date": "2026-12-01T19:50:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84669",
+      "description": "仕事と子育て・介護との両立を後押ししようと、政府は、来年度の税制改正でベビーシッターや家事支援サービスの利用にかかる費用の一部を所得税から控除し最大で年間10万円の減税を行うとした案を与党側に示しまし…",
+      "pub_date": "2026-12-01T20:23:18+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -230,6 +550,20 @@
       "link": "https://news.yahoo.co.jp/pickup/6604603?source=rss",
       "description": "",
       "pub_date": "2026-11-30T21:51:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "2遺体 1人は10代から20代の女性か",
+      "link": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
+      "description": "",
+      "pub_date": "2026-11-30T22:59:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "駅で女性死亡 後ろから押したと男",
+      "link": "https://news.yahoo.co.jp/pickup/6604618?source=rss",
+      "description": "",
+      "pub_date": "2026-11-30T23:30:36+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -296,13 +630,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "核禁条約 初の再検討会議が開幕",
-      "link": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
-      "description": "",
-      "pub_date": "2026-12-01T08:46:38+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "裁量労働 長時間なら適用除外検討",
       "link": "https://news.yahoo.co.jp/pickup/6604637?source=rss",
       "description": "",
@@ -321,13 +648,6 @@
       "link": "https://news.yahoo.co.jp/pickup/6604641?source=rss",
       "description": "",
       "pub_date": "2026-12-01T09:01:54+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "Wソックス西田陸浮 事実上戦力外",
-      "link": "https://news.yahoo.co.jp/pickup/6604640?source=rss",
-      "description": "",
-      "pub_date": "2026-12-01T08:49:05+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -377,6 +697,244 @@
       "link": "https://news.yahoo.co.jp/pickup/6604639?source=rss",
       "description": "",
       "pub_date": "2026-12-01T08:40:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日本版DBS改修困難 新規開発へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604651?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T11:06:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "知事の公邸 廃止の動きが広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T10:03:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "馬喰町駅で死亡女性は19歳大学生",
+      "link": "https://news.yahoo.co.jp/pickup/6604660?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T11:37:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "餃子 2つの「王将」で異なる利益",
+      "link": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T11:37:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "154㎝のヒラマサ釣る 30分の格闘",
+      "link": "https://news.yahoo.co.jp/pickup/6604665?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T12:22:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ホームドアない駅を選んだ 男供述",
+      "link": "https://news.yahoo.co.jp/pickup/6604669?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T13:06:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "母親と失踪した小3 気遣う元校長",
+      "link": "https://news.yahoo.co.jp/pickup/6604661?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T11:56:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米で死刑差し止め 配信を一時計画",
+      "link": "https://news.yahoo.co.jp/pickup/6604664?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T12:19:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中田カウス 死去のボタンさん追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6604671?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T13:40:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中田カウス ボタンさん死去に言及",
+      "link": "https://news.yahoo.co.jp/pickup/6604675?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T14:06:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "内規違反パーティか 木原稔氏否定",
+      "link": "https://news.yahoo.co.jp/pickup/6604674?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T14:36:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住宅で20代女性死亡 知人を聴取",
+      "link": "https://news.yahoo.co.jp/pickup/6604672?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T14:29:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ぱんちゃん璃奈 格闘技引退を表明",
+      "link": "https://news.yahoo.co.jp/pickup/6604678?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T14:47:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年末の特番でなぜ「大富豪」考察",
+      "link": "https://news.yahoo.co.jp/pickup/6604673?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T14:25:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮内庁 なぜ皇族「定年」に慎重か",
+      "link": "https://news.yahoo.co.jp/pickup/6604657?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T15:28:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神・上林 入団会見で結婚を公表",
+      "link": "https://news.yahoo.co.jp/pickup/6604682?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T16:07:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "韓国プロ野球入り日本選手増 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6604680?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T15:29:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "馬喰町駅の事件前 男は母に電話",
+      "link": "https://news.yahoo.co.jp/pickup/6604692?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T17:13:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宝飾店強殺 中国籍の男に無期懲役",
+      "link": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T16:41:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阿波市の前市長 詐欺疑いで再逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T16:20:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山田裕貴 CM発表会で涙止まらず",
+      "link": "https://news.yahoo.co.jp/pickup/6604689?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T16:48:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コメ値下がり でもモチ値上げなぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T17:55:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関原翔さん死去 試合後に緊急手術",
+      "link": "https://news.yahoo.co.jp/pickup/6604699?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T17:50:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "the GazettEのRUKI退院 9月搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6604696?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T17:35:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日産元代表取締役 一部有罪確定へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604698?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T18:02:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国 日本人のビザ免除を2年延長",
+      "link": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T18:54:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "第3子以降に1千万円案 首相は難色",
+      "link": "https://news.yahoo.co.jp/pickup/6604704?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T18:42:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "重体の母 ベビーカーの子守ったか",
+      "link": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T19:09:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "20代女性殺害疑いで男を逮捕 千葉",
+      "link": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T19:42:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "白い恋人 発売50年でデザイン一新",
+      "link": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T19:18:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高校になにわ大橋ら登場 生徒泣く",
+      "link": "https://news.yahoo.co.jp/pickup/6604702?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T18:19:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "K-POP界に激震 AI歌手の曲が1位",
+      "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T19:24:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神選手の車売り横領疑い 男逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6604716?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T20:52:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関原翔さん死去 戦い抜いたと父",
+      "link": "https://news.yahoo.co.jp/pickup/6604711?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T19:54:26+09:00"
     }
   ]
 }
