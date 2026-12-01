@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "matched_at": "2026-12-01T11:45:19.055373+09:00",
+  "matched_at": "2026-12-01T12:09:26.730253+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -30,6 +30,26 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "宮城 2人の遺体 女子高校生の死亡経緯捜査 もう1人の関連も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84039",
+          "description": "宮城県の山中で2人が遺体で見つかった事件で、このうち1人は行方が分からなくなっていた横浜市の高校1年の女子生徒と確認され、もう1人は10代から20代の女性とみられることが分かりました。警察は逮捕された…",
+          "pub_date": "2026-12-01T05:15:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "2遺体 1人は10代から20代の女性か",
+          "link": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
+          "description": "",
+          "pub_date": "2026-11-30T22:59:54+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "JR馬喰町駅で突き落とされたか 女性死亡 中国籍留学生逮捕",
           "link": "https://news.web.nhk/newsweb/na/nd-20261130de83969",
           "description": "11月30日の夜、東京・中央区のJR馬喰町駅で20歳くらいの女性がホームから転落して列車にはねられ、死亡しました。近くにいた20歳の中国籍の留学生が「女性を突き落とした」という趣旨の話をしたということ…",
@@ -45,7 +65,7 @@
       }
     },
     {
-      "event_id": "evt-0003",
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -65,7 +85,7 @@
       }
     },
     {
-      "event_id": "evt-0004",
+      "event_id": "evt-0005",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -85,7 +105,7 @@
       }
     },
     {
-      "event_id": "evt-0005",
+      "event_id": "evt-0006",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -106,13 +126,6 @@
     }
   ],
   "unmatched": [
-    {
-      "source": "NHK",
-      "title": "宮城 2人の遺体 女子高校生の死亡経緯捜査 もう1人の関連も",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84039",
-      "description": "宮城県の山中で2人が遺体で見つかった事件で、このうち1人は行方が分からなくなっていた横浜市の高校1年の女子生徒と確認され、もう1人は10代から20代の女性とみられることが分かりました。警察は逮捕された…",
-      "pub_date": "2026-12-01T05:15:00+09:00"
-    },
     {
       "source": "NHK",
       "title": "浜岡原発不正は最も深刻なレベルの規定違反 規制庁が評価方針",
@@ -217,13 +230,6 @@
       "link": "https://news.yahoo.co.jp/pickup/6604603?source=rss",
       "description": "",
       "pub_date": "2026-11-30T21:51:49+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "2遺体 1人は10代から20代の女性か",
-      "link": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
-      "description": "",
-      "pub_date": "2026-11-30T22:59:54+09:00"
     },
     {
       "source": "Yahoo!ニュース",

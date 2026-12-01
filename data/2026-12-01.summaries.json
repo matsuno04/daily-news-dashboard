@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "summarized_at": "2026-12-01T11:45:25.403137+09:00",
+  "summarized_at": "2026-12-01T12:09:33.089183+09:00",
   "model": "claude-haiku-5-5",
   "summaries": [
     {
@@ -19,6 +19,19 @@
     {
       "event_id": "evt-0002",
       "representative_source": "Yahoo!ニュース",
+      "representative_title": "2遺体 1人は10代から20代の女性か",
+      "representative_link": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
+      "body_url": "https://news.yahoo.co.jp/articles/274447de87af775f34cc044ae710083325e0d8de",
+      "body_excerpt": "TBS NEWS DIG Powered by JNN横浜市の高校1年の女子生徒を誘拐したとして男が逮捕され、11月27日に宮城県の山中で2人の遺体が見つかった事件で、警察は司法解剖の結果、遺体で見つかった2人のうち1人について、行方不明となっていた女子高校生と確認したと明らかにしました。この事件は、横浜市泉区の高校1年の女子生徒（16）を誘拐したとして雄鹿真容疑者（33）が逮捕され、11月27日に宮城県七ヶ宿町の山中から2人の遺体が見つかったものです。警察は司法解剖の結果、遺体で見つかった2人のうち、1人が行方不明となっていた横浜市泉区の高校1年の女子生徒（16）と確認したと明らかにしました。女子生徒は死亡してから1か月ほど経っていて、死因は分からないということです。もう1人は10代後半から20代前半の女性とみられ、身元や死因は特定できていないということですが、死亡してから数か月ほどが経っているということです。2人の遺体は見つかった際、地表に出た状態だったということです。また、警察によりますと、女子生徒はSNS上で自殺願望をほのめかし、死ぬことを希望する人を募る内容を投稿していて、それに雄鹿容疑者がSNS上でダイレクトメッセージを送ったところからやりとりが始まったということです。その後、2人は10月25日に千葉県の柏駅で合流し、宮城県大河原町にある雄鹿容疑者の自宅に車で向かったとみられています。雄鹿容疑者は女子生徒への未成年者誘拐の容疑について、「柏駅近くで被害者と会い、その後、車で自宅まで行った」という趣旨の話をし、容疑を認めているということです。女子生徒の遺体の状況や司法解剖の結果などから、神奈川県警と宮城県警は合同捜査本部を設置し、殺人・死体遺棄事件などとして女子生徒が死亡したいきさつなどについても調べています。TBSテレビ",
+      "thin_body": false,
+      "refused": false,
+      "headline": "横浜市の女子高生誘拐で男逮捕、宮城で2遺体発見",
+      "summary": "横浜市泉区の高校1年の女子生徒（16）を誘拐したとして雄鹿真容疑者（33）が逮捕され、11月27日に宮城県七ヶ宿町の山中で2人の遺体が見つかった。司法解剖の結果、1人は行方不明となっていた女子生徒と確認され、もう1人は10代後半から20代前半の女性とみられ身元や死因は特定できていない。女子生徒はSNSで自殺願望をほのめかす投稿をしており、雄鹿容疑者がそこにDMを送ったことからやりとりが始まったという。",
+      "category": "社会"
+    },
+    {
+      "event_id": "evt-0003",
+      "representative_source": "Yahoo!ニュース",
       "representative_title": "駅で女性突き落とされ死亡か 逮捕",
       "representative_link": "https://news.yahoo.co.jp/pickup/6604610?source=rss",
       "body_url": "https://news.yahoo.co.jp/articles/3f9dddcad419256604d514aff072eca570e48a28",
@@ -30,7 +43,7 @@
       "category": "社会"
     },
     {
-      "event_id": "evt-0003",
+      "event_id": "evt-0004",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "駅で女性死亡 後ろから押したと男",
       "representative_link": "https://news.yahoo.co.jp/pickup/6604618?source=rss",
@@ -43,7 +56,7 @@
       "category": "社会"
     },
     {
-      "event_id": "evt-0004",
+      "event_id": "evt-0005",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "金正恩氏 中国に向けて平壌を出発",
       "representative_link": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
@@ -56,7 +69,7 @@
       "category": "国際"
     },
     {
-      "event_id": "evt-0005",
+      "event_id": "evt-0006",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "愛子さま25歳 活動の幅広げた1年",
       "representative_link": "https://news.yahoo.co.jp/pickup/6604624?source=rss",
@@ -71,7 +84,7 @@
   ],
   "failed_event_ids": [],
   "usage": {
-    "input_tokens": 7380,
-    "output_tokens": 3048
+    "input_tokens": 1457,
+    "output_tokens": 1466
   }
 }
