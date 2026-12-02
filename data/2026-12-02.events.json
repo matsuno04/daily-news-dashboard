@@ -1,91 +1,11 @@
 {
   "date": "2026-12-02",
-  "matched_at": "2026-12-02T11:46:24.376000+09:00",
+  "matched_at": "2026-12-02T20:18:03.826465+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
     {
       "event_id": "evt-0001",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-          "description": "北朝鮮のキム・ジョンウン（金正恩）総書記は、習近平国家主席の招きで国賓として中国を訪問し、1日午後、北京に到着しました。キム総書記を歓迎する式典のあと、首脳会談が行われました。",
-          "pub_date": "2026-12-01T22:07:14+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "正恩氏を国賓待遇 中国側の狙いは",
-          "link": "https://news.yahoo.co.jp/pickup/6604733?source=rss",
-          "description": "",
-          "pub_date": "2026-12-01T23:33:47+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0002",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "北朝鮮キム総書記 習主席と関係発展を確認 対米も議論か",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
-          "description": "中国を国賓として訪問している北朝鮮のキム・ジョンウン（金正恩）総書記は1日に習近平国家主席と会談し、両国の伝統的な友好関係をさらに発展させる考えを確認しました。 トランプ大統領がキム総書記との会談に…",
-          "pub_date": "2026-12-02T04:45:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "中朝首脳 両国の関係強化で一致",
-          "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
-          "description": "",
-          "pub_date": "2026-12-02T07:41:20+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0003",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "エヌビディア フアンCEO 議会下院の非公開聴取に疑惑否定",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84746",
-          "description": "アメリカの半導体大手、エヌビディアの先端半導体が中国に不正に流出したとされる疑惑をめぐり、連邦議会下院はジェンスン・フアンCEOへの非公開の聞き取りを行いました。 フアン氏が提出した声明では、中国へ…",
-          "pub_date": "2026-12-02T05:47:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "フアンCEO 米議会で疑惑を否定",
-          "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
-          "description": "",
-          "pub_date": "2026-12-02T09:00:09+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0004",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "大阪 堺 2階建て集合住宅が全焼する火事 2人死亡 3人けが",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84768",
-          "description": "2日未明、大阪 堺市の集合住宅が全焼する火事があり、2人が死亡し、3人がやけどをしました。",
-          "pub_date": "2026-12-02T06:43:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "集合住宅が全焼 2人死亡3人けが",
-          "link": "https://news.yahoo.co.jp/pickup/6604744?source=rss",
-          "description": "",
-          "pub_date": "2026-12-02T07:53:05+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0005",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -105,27 +25,234 @@
       }
     },
     {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84788",
+          "description": "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。 アメリカも事態を把握していて「中国はアメリカの安全保障上の…",
+          "pub_date": "2026-12-02T10:40:18+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "集合住宅が全焼 2人死亡3人けが",
+          "link": "https://news.yahoo.co.jp/pickup/6604744?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T07:53:05+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+          "description": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われている特殊詐欺グループのトップ、渡邉優樹被告に対し、検察は「前例のない事件の首謀者で、日本中を不安に陥れた」として死刑を求刑…",
+          "pub_date": "2026-12-02T19:16:20+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ルフィ事件 リーダー格に死刑求刑",
+          "link": "https://news.yahoo.co.jp/pickup/6604787?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T14:19:50+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "エヌビディア フアンCEO 議会下院の非公開聴取に疑惑否定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84746",
+          "description": "アメリカの半導体大手、エヌビディアの先端半導体が中国に不正に流出したとされる疑惑をめぐり、連邦議会下院はジェンスン・フアンCEOへの非公開の聞き取りを行いました。 フアン氏が提出した声明では、中国へ…",
+          "pub_date": "2026-12-02T05:47:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "フアンCEO 米議会で疑惑を否定",
+          "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T09:00:09+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大リーグ 労使交渉が合意に至らず「ロックアウト」実施",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84787",
+          "description": "大リーグ機構は、新しい労使協定の締結に向けた選手会との交渉が合意に至らなかったとして、労使に関わる活動をすべて止める「ロックアウト」に入りました。 記事の後半では機構側と選手会の間での対立点や、日本…",
+          "pub_date": "2026-12-02T14:25:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "MLBロックアウト突入 5年ぶり",
+          "link": "https://news.yahoo.co.jp/pickup/6604788?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T14:31:16+09:00"
+        }
+      }
+    },
+    {
       "event_id": "evt-0006",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "大リーグ機構 労使協定の交渉 合意至らず「ロックアウト」へ",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84787",
-          "description": "大リーグ機構は、新しい労使協定の締結に向けた選手会との交渉が合意に至らなかったとして、労使に関わる活動をすべて止める「ロックアウト」を実施すると発表しました。",
-          "pub_date": "2026-12-02T10:50:39+09:00"
+          "title": "馬喰町突き落とし殺人事件“男性なら道連れにされるかも”供述",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84860",
+          "description": "11月30日、東京 中央区のJR馬喰町駅で19歳の女子大学生がホームから突き落とされて死亡した事件で、逮捕された中国籍の20歳の容疑者が調べに対し、女子大学生を狙った理由について「男性なら自分も道連れ…",
+          "pub_date": "2026-12-02T13:06:14+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "MLBロックアウト突入を「予告」",
-          "link": "https://news.yahoo.co.jp/pickup/6604751?source=rss",
+          "title": "駅で死亡 道連れ恐れ女性に狙いか",
+          "link": "https://news.yahoo.co.jp/pickup/6604779?source=rss",
           "description": "",
-          "pub_date": "2026-12-02T09:38:16+09:00"
+          "pub_date": "2026-12-02T12:52:06+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相「いい肉の日」のSNS投稿“一部写真 権利者了承得ず”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84934",
+          "description": "高市総理大臣が11月29日の「いい肉の日」にSNSに投稿した際に使用した写真について、一部のものが権利者の了承を得ていなかったとして、広報のスタッフが2日、釈明しました。",
+          "pub_date": "2026-12-02T14:55:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "高市氏 Xに写真「了承得ず」掲載",
+          "link": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T13:37:47+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "電磁的記録提供命令めぐる令状請求で違法の初判断",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84810",
+          "description": "捜査機関が裁判所の令状に基づいてスマートフォンなどのデータの提供を命じる「電磁的記録提供命令」について最高裁判所は、容疑者にロックを解除させ、捜査機関がデータを抽出することを前提とした令状請求は違法だ…",
+          "pub_date": "2026-12-02T11:53:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "スマホ記録抽出令状巡り 違法判断",
+          "link": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T12:20:25+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "阪神 沢村賞の高橋遥人 推定年俸1億8000万円で契約更改",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de85102",
+          "description": "プロ野球で今シーズンの「沢村賞」に輝いた阪神の高橋遥人投手が、推定で年俸1億8000万円で来シーズンの契約を更改しました。",
+          "pub_date": "2026-12-02T17:51:51+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "阪神・高橋遥人 1.5億円増で更改",
+          "link": "https://news.yahoo.co.jp/pickup/6604785?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T14:01:36+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "山梨 笹子トンネル天井板崩落事故から14年 遺族らが追悼",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de85127",
+          "description": "山梨県の中央自動車道の笹子トンネルで天井板が崩落し、9人が死亡した事故から14年となる2日、現場の近くで慰霊式が行われ、遺族や中日本高速道路の役員らが亡くなった人たちを追悼しました。",
+          "pub_date": "2026-12-02T18:09:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "笹子トンネル崩落14年 遺族ら追悼",
+          "link": "https://news.yahoo.co.jp/pickup/6604814?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T18:21:12+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "今年の一皿は「背徳グルメ」　物価高・節約志向の反動が背景か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
+          "description": "ことし1年の世相を反映した食を選ぶ「今年の一皿」に、ボリュームや味の濃厚さなどを売りにしたいわゆる「背徳グルメ」が選ばれました。物価高を受けて節約志向が続いている反動などが背景にあるとしています。",
+          "pub_date": "2026-12-02T18:27:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "今年の一皿は「背徳グルメ」発表",
+          "link": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T14:27:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "栃木 芳賀町 県道で除草作業中の2人 トラックにはねられ重体",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de85089",
+          "description": "12月2日昼前、栃木県芳賀町の県道で、道路の除草作業にあたっていた男性2人がトラックにはねられ、病院に搬送されましたが意識不明の重体となっています。",
+          "pub_date": "2026-12-02T17:41:52+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "作業員2人はねた疑い 運転手逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6604810?source=rss",
+          "description": "",
+          "pub_date": "2026-12-02T17:56:03+09:00"
         }
       }
     }
   ],
   "unmatched": [
+    {
+      "source": "NHK",
+      "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+      "description": "北朝鮮のキム・ジョンウン（金正恩）総書記は、習近平国家主席の招きで国賓として中国を訪問し、1日午後、北京に到着しました。キム総書記を歓迎する式典のあと、首脳会談が行われました。",
+      "pub_date": "2026-12-01T22:07:14+09:00"
+    },
     {
       "source": "NHK",
       "title": "経済産業省 データセンター建設適地を紹介で整備加速へ",
@@ -139,6 +266,13 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261201de84730",
       "description": "11月30日、東京 中央区のJR馬喰町駅で19歳の女子大学生がホームから突き落とされて死亡した事件で、逮捕された中国籍の20歳の男の容疑者が事件当日、ホームドアが設置されていない都内の別の駅にも立ち寄…",
       "pub_date": "2026-12-02T05:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北朝鮮キム総書記と中国習主席が意見を交わす 新華社通信",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
+      "description": "中国国営の新華社通信は、国賓として中国を訪問している北朝鮮のキム・ジョンウン（金正恩）総書記と習近平国家主席が2日、中国共産党の指導部が執務などを行う北京中心部の「中南海」でお茶や昼食をともにし意見を…",
+      "pub_date": "2026-12-02T15:44:58+09:00"
     },
     {
       "source": "NHK",
@@ -156,6 +290,13 @@
     },
     {
       "source": "NHK",
+      "title": "大阪 堺 2階建て集合住宅が全焼する火事 2人死亡 3人けが",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84768",
+      "description": "2日未明、大阪 堺市の集合住宅が全焼する火事があり、2人が死亡し、3人がやけどをしました。",
+      "pub_date": "2026-12-02T06:43:00+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "核兵器禁止条約会議で被団協「原爆は悪魔の兵器」廃絶を訴え",
       "link": "https://news.web.nhk/newsweb/na/nd-20261202de84752",
       "description": "ニューヨークの国連で開かれている核兵器禁止条約の初めての再検討会議で、日本被団協＝日本原水爆被害者団体協議会の代表が演説し、「原爆は悪魔の兵器だ」と述べ、核兵器の廃絶を訴えました。",
@@ -163,24 +304,143 @@
     },
     {
       "source": "NHK",
-      "title": "電磁的記録提供命令めぐる令状請求で違法の初判断",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84810",
-      "description": "捜査機関が裁判所の令状に基づいてスマートフォンなどのデータの提供を命じる「電磁的記録提供命令」について最高裁判所は、容疑者にロックを解除させ、捜査機関がデータを抽出することを前提とした令状請求は違法だ…",
-      "pub_date": "2026-12-02T11:21:15+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "中国が宇宙空間で新兵器の実験行ったか アメリカが懸念を表明",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84788",
-      "description": "宇宙空間での軍事活動をめぐり、ロイター通信は、中国がことし10月、地上から数百キロの地球の周回軌道上で新たな兵器の実験を行ったと報じました。 アメリカも事態を把握していて「中国はアメリカの安全保障上の…",
-      "pub_date": "2026-12-02T10:40:18+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "円安進行 アメリカ利上げ観測で 協調介入の7月31日以来の水準",
       "link": "https://news.web.nhk/newsweb/na/nd-20261202de84790",
       "description": "2日の東京外国為替市場、アメリカの利上げ観測が一段と強まったことでドルを買って円を売る動きが進み、円相場は1ドル＝160円台後半まで値下がりして、円買いの日米協調介入が行われた、ことし7月31日以来の…",
       "pub_date": "2026-12-02T10:35:55+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城山中に女性2人遺体 女子高校生のスマホ見つからず 処分か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84897",
+      "description": "宮城県の山中で横浜市の女子高校生ら2人が遺体で見つかった事件で、女子高校生のスマートフォンが見つかっていないことが捜査関係者への取材で分かりました。 位置情報は横浜市内を出たあと途切れていて警察は居…",
+      "pub_date": "2026-12-02T12:17:12+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "関文科相 パーティー指摘で陳謝 “今後も丁寧に説明\"",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84831",
+      "description": "関文部科学大臣は、2日、参議院本会議で政治資金パーティーをめぐる指摘について、関係者に心配をかけたと改めて陳謝した上で、今後も丁寧に説明し、職務にあたる考えを示しました。",
+      "pub_date": "2026-12-02T11:52:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "千葉 女性殺害 元交際相手に警察が女性に連絡しないよう指導",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84908",
+      "description": "千葉市の集合住宅で22歳の女性が死亡しているのが見つかり36歳の元交際相手が殺人の疑いで逮捕された事件で、事件の1か月ほど前に女性から相談を受けた警察が元交際相手に対し、女性に連絡しないよう口頭で指導…",
+      "pub_date": "2026-12-02T12:19:13+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ことし9月の生活保護申請2万1000件余 前年同月比4.8％減少",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84896",
+      "description": "ことし9月の生活保護の申請件数は全国で2万1414件で、前の年の同じ月と比べて4.8％減少し、直近10年の同じ月では4番目に多くなっています。",
+      "pub_date": "2026-12-02T13:17:59+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "鈴木誠也 パドレスと5年契約「ワールドチャンピオンに」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84930",
+      "description": "大リーグのパドレスはカブスからフリーエージェントになっていた鈴木誠也選手と5年契約を結んだと正式に発表しました。鈴木選手は入団会見で「ワールドチャンピオンになれるよう頑張りたい」と意気込みを示しました…",
+      "pub_date": "2026-12-02T13:15:11+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "109シネマズ オンラインでのチケット販売停止 不正アクセスか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84952",
+      "description": "映画館の「109シネマズ」を運営する「東急レクリエーション」は、会社のシステムが不正アクセスを受けた可能性があることから、当面オンラインでのチケット販売を停止すると明らかにしました。 会社によります…",
+      "pub_date": "2026-12-02T13:43:06+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「トクリュウ」対策法が成立 通信内容の遠隔把握が可能に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84939",
+      "description": "「トクリュウ」＝匿名・流動型犯罪グループへの対策として、指示役らのスマートフォンでの通信内容を遠隔で把握できるようにする法律が参議院本会議で可決・成立しました。",
+      "pub_date": "2026-12-02T13:54:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "クロマグロ 日本の「大型魚は漁獲枠25%増」案 最終的に採択",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84957",
+      "description": "太平洋クロマグロなどの資源管理を話し合う国際会議で、来年から2年間、日本の大型魚の漁獲枠を25％増やす案が最終的に採択されたことが関係者への取材でわかりました。これまで日本などが調整を進めてきた原案ど…",
+      "pub_date": "2026-12-02T14:24:43+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "関文科相 ことしのパーティー2回に防衛省や経産省の職員が参加",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84912",
+      "description": "関文部科学大臣は自身の政治資金パーティーをめぐり、ことし開催したもののうち、3月に開いた2回の会合に、防衛省や経済産業省の職員が参加していたと明らかにしました。",
+      "pub_date": "2026-12-02T17:28:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自民党本部・官邸襲撃事件 被告に懲役15年を求刑",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84972",
+      "description": "2024年、東京の自民党本部前で機動隊員に向けて火炎瓶を投げ込み、総理大臣官邸前の柵に車で突っ込んだなどとして、殺人未遂などの罪に問われている被告に対し、検察は「危険極まりなく計画的な犯行で悪質性も高…",
+      "pub_date": "2026-12-02T14:34:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安全保障上重要な土地の取得規制法案 参院で審議入り",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85013",
+      "description": "安全保障上重要な土地などの取得規制を強化するための法案が参議院で審議入りし、小野田経済安全保障担当大臣は小型ドローンなどを用いた攻撃へのリスクに対応するために必要な法案だとして理解を求めました。",
+      "pub_date": "2026-12-02T15:58:46+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "支援金概要 “支給対象は勤労者の半数以上になるよう検討”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85056",
+      "description": "所得に応じた支援金について、政府は参議院の特別委員会の理事会に制度の概要を示しました。支給の対象範囲は、おおむね3000万人程度とされる勤労者の半数以上になるように検討するとしています。",
+      "pub_date": "2026-12-02T16:22:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自民“消費税 定数削減の並行審議を” 立民“丁寧な審議必要”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85092",
+      "description": "来週の国会会期末を前に、参議院自民党と立憲民主党の幹部が会談し、自民党が、食料品の消費税減税関連法案と衆議院議員の定数削減法案を会期内に成立させるため、並行して審議を進めたいと提案したのに対して、立憲…",
+      "pub_date": "2026-12-02T16:58:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "西武 現役最年長43歳の中村剛也が契約更改",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85099",
+      "description": "プロ野球、現役最年長の43歳で通算482本のホームランをマークしている西武の中村剛也選手が、いずれも推定で1500万円ダウンの年俸6000万円で、26年目となる来シーズンの契約を更改しました。",
+      "pub_date": "2026-12-02T17:04:08+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85157",
+      "description": "JR東日本の子会社の「ビューカード」は、会員サイトが外部から不正アクセスを受け、顧客の氏名、電話番号、住所などの個人情報、合わせて4838件が漏えいしたと発表しました。 クレジットカード番号の漏えい…",
+      "pub_date": "2026-12-02T18:01:20+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
+      "description": "生命保険会社の「富国生命」は、会社のシステムが不正アクセスを受け、保険の契約者の名前や住所、口座番号などが漏えいしたと発表しました。 漏えいは最大で52万人分にのぼる可能性があるということです。 …",
+      "pub_date": "2026-12-02T18:09:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "馬喰町駅殺人事件 “当日夕方に突き落とすこと決めた”供述",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85223",
+      "description": "先月30日、東京 中央区のJR馬喰町駅で19歳の女子大学生がホームから突き落とされて死亡した事件で、逮捕された中国籍の20歳の容疑者が調べに対し、「事件当日の夕方に人を突き落とすことを決めた」という趣…",
+      "pub_date": "2026-12-02T19:07:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "政府 データセンター誘致に積極関与の方針を正式表明",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85254",
+      "description": "国内でのデータセンターの整備の加速に向けて、政府は、発電所の敷地内といった電力が確保しやすく建設に適した場所を事業者に紹介するなど、積極的に誘致に関与していく方針を正式に表明しました。",
+      "pub_date": "2026-12-02T18:42:15+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "財務相 消費税減税法案 支援金対象外の人への支援あり方検討",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85235",
+      "description": "食料品の消費税減税関連法案をめぐり片山財務大臣は、税率を元に戻す際に、所得に応じた支援金の支給対象とならない人に対する負担軽減策を求められたのに対し、給付や就業支援などの一体的な実施を含め、あり方を検…",
+      "pub_date": "2026-12-02T18:43:10+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -219,6 +479,13 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "正恩氏を国賓待遇 中国側の狙いは",
+      "link": "https://news.yahoo.co.jp/pickup/6604733?source=rss",
+      "description": "",
+      "pub_date": "2026-12-01T23:33:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "新年一般参賀 来年1月2日に予定",
       "link": "https://news.yahoo.co.jp/pickup/6604739?source=rss",
       "description": "",
@@ -244,6 +511,13 @@
       "link": "https://news.yahoo.co.jp/pickup/6604736?source=rss",
       "description": "",
       "pub_date": "2026-12-02T06:16:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中朝首脳 両国の関係強化で一致",
+      "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T07:41:20+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -303,6 +577,13 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "MLBロックアウト突入を「予告」",
+      "link": "https://news.yahoo.co.jp/pickup/6604751?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T09:38:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "星のカービィ新作 来年3/4発売",
       "link": "https://news.yahoo.co.jp/pickup/6604753?source=rss",
       "description": "",
@@ -321,6 +602,216 @@
       "link": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
       "description": "",
       "pub_date": "2026-12-02T10:59:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米山隆一元衆院議員 中道を離党へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604765?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:00:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大麻リキッド購入疑い 早大生逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6604766?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:04:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逃走した飼い犬2頭 牛をかみ殺す",
+      "link": "https://news.yahoo.co.jp/pickup/6604762?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T11:26:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "今永昇太 入団会見で爆笑誘う",
+      "link": "https://news.yahoo.co.jp/pickup/6604771?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:03:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ピンク・レディー 紅白出場が内定",
+      "link": "https://news.yahoo.co.jp/pickup/6604767?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:04:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大みそかテレ東番組 総合司会交代",
+      "link": "https://news.yahoo.co.jp/pickup/6604764?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T11:46:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "金正恩氏が初の国賓訪中 なぜ今",
+      "link": "https://news.yahoo.co.jp/pickup/6604775?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T13:03:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "首絞めて殺したと通報 部屋に遺体",
+      "link": "https://news.yahoo.co.jp/pickup/6604778?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:46:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コーチ逮捕 J1町田ゼルビアが謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6604776?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:35:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "正恩氏が国賓訪中 踏み込んだ中国",
+      "link": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T13:31:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バフェット氏死去 生前巨額の寄付",
+      "link": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T12:59:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "横山裕が明石家さんま役に挑戦",
+      "link": "https://news.yahoo.co.jp/pickup/6604781?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T13:17:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ウの戦域拡大に苦言 欧州ジレンマ",
+      "link": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T13:55:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "倒れた男性に複数の刺し傷 千葉",
+      "link": "https://news.yahoo.co.jp/pickup/6604793?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T15:51:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "しまむらがロゴ一新 順次切り替え",
+      "link": "https://news.yahoo.co.jp/pickup/6604794?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T15:46:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "加藤諦三氏死去 ラジオで人生相談",
+      "link": "https://news.yahoo.co.jp/pickup/6604791?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T15:33:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北朝鮮で物価が60%上昇 韓国銀行",
+      "link": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T15:42:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フォード 独での乗用車生産終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T17:08:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "傷病者に卑わい発言 救急隊員処分",
+      "link": "https://news.yahoo.co.jp/pickup/6604796?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T17:03:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アオのハコ実写映画化 27年冬公開",
+      "link": "https://news.yahoo.co.jp/pickup/6604799?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T17:27:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "不正転売で逮捕者 STARTOが声明",
+      "link": "https://news.yahoo.co.jp/pickup/6604797?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T16:52:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アフリカ初の「少女像」除幕中止",
+      "link": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T17:50:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "部屋に遺体 殺人容疑で26歳女逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T18:06:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ローソンで出来たてラーメン 実証",
+      "link": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T17:31:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロックアウト 上原氏が織田案ずる",
+      "link": "https://news.yahoo.co.jp/pickup/6604809?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T18:06:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SB今宮健太 7000万円減俸で更改",
+      "link": "https://news.yahoo.co.jp/pickup/6604811?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T17:59:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "GACKT 睡眠は1日だいたい3時間",
+      "link": "https://news.yahoo.co.jp/pickup/6604821?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T18:20:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "円下落 一時1ドル161円台前半に",
+      "link": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T18:46:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡グルメ相次ぎ買収 地元は複雑",
+      "link": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T18:51:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロックアウト 織田翔希への影響は",
+      "link": "https://news.yahoo.co.jp/pickup/6604823?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T18:46:27+09:00"
     }
   ]
 }
