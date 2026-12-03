@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-03",
+  "matched_at": "2026-12-03T11:45:55.210956+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ガソリン価格への補助 きょうから段階的に縮小 12月中に5円分",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261202de85335",
+          "description": "政府によるガソリン価格に対する補助が3日から段階的に縮小されます。補助の水準はレギュラーガソリン1リットルあたりで3日からは2円分縮小され、今月中にはあわせて5円分縮小される予定です。",
+          "pub_date": "2026-12-03T04:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ガソリン価格 3日から補助金縮小",
+          "link": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
+          "description": "",
+          "pub_date": "2026-12-03T10:48:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "生後6か月の娘 床にたたきつけ死亡させた疑い 父親を逮捕 山梨",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85384",
+          "description": "山梨県韮崎市の自宅で生後6か月の娘を床にたたきつけるなどして死亡させたとして、39歳の父親が傷害致死の疑いで逮捕されました。警察によりますと、調べに対し「泣きやまなかったのでイライラした」と供述してい…",
+          "pub_date": "2026-12-03T06:17:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "乳児に暴行し死なせた疑い 父逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6604855?source=rss",
+          "description": "",
+          "pub_date": "2026-12-03T06:15:37+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北海道新聞の記者拘束“取材以外の活動が理由”とロシア外務省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85389",
+          "description": "ロシアの治安機関に拘束された北海道新聞の記者についてロシア外務省の報道官は、取材以外の活動を行っていたことが拘束された理由だと主張し、記者への対応は最終的には裁判所が判断すると説明しました。日本側は即…",
+          "pub_date": "2026-12-03T05:30:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "拘束記者「目的外の活動」露当局",
+          "link": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
+          "description": "",
+          "pub_date": "2026-12-03T08:38:50+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85419",
+          "description": "「恐怖新聞」や「うしろの百太郎」など心霊現象をテーマにしたオカルト漫画の第一人者として知られる漫画家のつのだじろうさんが、2日亡くなりました。90歳でした。",
+          "pub_date": "2026-12-03T10:45:03+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "漫画家・つのだじろうさん死去",
+          "link": "https://news.yahoo.co.jp/pickup/6604875?source=rss",
+          "description": "",
+          "pub_date": "2026-12-03T09:36:42+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "免許証流用 10府県の警察で新たに確認 組織犯罪対策部門でも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85432",
+          "description": "神奈川県内の警察署が運転免許更新の業務で回収した古い免許証の個人情報を無断で捜査などに流用していた問題を受けて、警察庁が調査を進めたところ神奈川以外の10府県の警察でも古い免許証を不適正に取り扱ってい…",
+          "pub_date": "2026-12-03T10:24:07+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "失効免許の流用 10府県警でも確認",
+          "link": "https://news.yahoo.co.jp/pickup/6604883?source=rss",
+          "description": "",
+          "pub_date": "2026-12-03T10:55:42+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "片山財務相と米ベッセント財務長官 オンライン会談へ調整",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85370",
+          "description": "外国為替市場でおよそ4か月ぶりの円安水準となるなか、片山財務大臣が3日、アメリカのベッセント財務長官とオンラインで会談する方向で調整していることがわかりました。足もとの為替の動向をめぐり、どのような意…",
+          "pub_date": "2026-12-03T05:22:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日米財務相会談を実施へ 円安焦点",
+          "link": "https://news.yahoo.co.jp/pickup/6604856?source=rss",
+          "description": "",
+          "pub_date": "2026-12-03T06:39:34+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "内視鏡検査後に患者死亡 2審は遺族の逆転敗訴 東京高裁",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85333",
+      "description": "5年前、東京の順天堂大学の病院で内視鏡検査を受けた70代の女性が2日後に亡くなったことをめぐり、遺族が病院側を訴えた裁判で、2審の東京高等裁判所は、あわせて6000万円あまりの賠償を命じた1審の判決を…",
+      "pub_date": "2026-12-02T22:47:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "台湾との窓口機関「日本台湾交流協会」 個人情報約5万件漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85330",
+      "description": "日本の台湾との窓口機関である日本台湾交流協会のホームページが外部から不正アクセスを受け、名前やパスポート番号など、およそ5万件の個人情報が漏えいしたことがわかりました。",
+      "pub_date": "2026-12-02T22:29:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "国会会期末へ 与党“2法案会期内成立を”野党“延長か判断を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85369",
+      "description": "国会の会期末が来週12日に迫るなか、与党側は食料品の消費税減税関連法案と衆議院議員の定数削減法案を参議院で並行して審議し、会期内に成立させたいとしています。これに対して野党側からは丁寧な審議が必要だと…",
+      "pub_date": "2026-12-03T05:03:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北～西日本 落雷や急な強い雨に注意 北海道では積雪増のおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85399",
+      "description": "前線と低気圧が通過する影響で、北日本から西日本の広い範囲で3日は大気の状態が非常に不安定になる見込みで、落雷や竜巻などの突風、急な強い雨に注意が必要です。低気圧が近づく北海道では雪が降って積雪が増える…",
+      "pub_date": "2026-12-03T05:43:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ウクライナ ロシア軍の攻撃で24人死亡 首都では大使館に被害も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85386",
+      "description": "ロシアによる軍事侵攻が続くウクライナでは各地でロシア軍による激しい攻撃があり、あわせて24人が死亡、90人以上がけがをしたほか、首都キーウでは国立歌劇場や大使館などが被害を受けました。",
+      "pub_date": "2026-12-03T06:35:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル賞授賞式に向けそ※合憲三さんが出発",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85371",
+      "description": "ことしのノーベル化学賞を受賞する東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、スウェーデンで開かれる授賞式に出席するため、羽田空港から現地に向けて出発しました。",
+      "pub_date": "2026-12-03T05:05:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「ロックアウト」で大リーグ選手会“ファンは野球求めている”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85383",
+      "description": "大リーグの選手会は、機構側との労使交渉が合意に至らず労使に関わる活動が止まる「ロックアウト」に入ったことを受けて会見を行い、「ファンは野球を求めている。選手会の結束は決してゆるがない」と今後の交渉へ決…",
+      "pub_date": "2026-12-03T07:44:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市氏 21年の関氏パーティー参加",
+      "link": "https://news.yahoo.co.jp/pickup/6604848?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T22:39:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "肥満症治療 初の経口薬を承認へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604840?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T21:51:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "馬喰町駅 中国出身者も相次ぎ献花",
+      "link": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T21:34:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ルフィ事件 なぜ異例の死刑求刑",
+      "link": "https://news.yahoo.co.jp/pickup/6604849?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T22:45:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "販売終了のオバジ横流し疑い 逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6604844?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T22:16:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シャーペン好き大学生 博物館開設",
+      "link": "https://news.yahoo.co.jp/pickup/6604845?source=rss",
+      "description": "",
+      "pub_date": "2026-12-02T22:28:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イノシシと衝突 バイクの男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6604858?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T07:18:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "楽天FAの太田光 広島へ移籍決断",
+      "link": "https://news.yahoo.co.jp/pickup/6604854?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T06:09:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「アンメット」続編に土屋太鳳",
+      "link": "https://news.yahoo.co.jp/pickup/6604859?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T07:24:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フジテレビ竹俣紅アナが退社へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604853?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T06:03:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日銀が追加利上げの公算 1.5%に",
+      "link": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T07:41:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "専属契約巡りウーバー聴取 公取委",
+      "link": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T07:42:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "俳優・沢口愛華 芸能界引退を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6604865?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T08:13:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "九州から東北 突風や強い雨に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T08:14:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "MLBがロックアウト突入 対立激化",
+      "link": "https://news.yahoo.co.jp/pickup/6604863?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T08:11:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広瀬アリス主演映画 キャスト解禁",
+      "link": "https://news.yahoo.co.jp/pickup/6604870?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T09:11:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "文科相巡る問題 野党幕引き許さず",
+      "link": "https://news.yahoo.co.jp/pickup/6604879?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T10:21:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "現役世代の保険料負担軽減へ 調整",
+      "link": "https://news.yahoo.co.jp/pickup/6604877?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T10:14:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米フォード SUV80万台をリコール",
+      "link": "https://news.yahoo.co.jp/pickup/6604871?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T09:07:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小池栄子らを発掘 野田義治氏死去",
+      "link": "https://news.yahoo.co.jp/pickup/6604880?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T10:12:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車に衝突され池に転落 男性が溺死",
+      "link": "https://news.yahoo.co.jp/pickup/6604885?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T11:17:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東京と地方の年収差 最大251万円",
+      "link": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T10:22:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ノーベル賞委員長 事実上の解任",
+      "link": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T10:37:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年間テレビ出演本数 設楽統が連覇",
+      "link": "https://news.yahoo.co.jp/pickup/6604878?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T10:15:53+09:00"
+    }
+  ]
+}
