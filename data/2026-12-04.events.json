@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-04",
+  "matched_at": "2026-12-04T11:45:51.981847+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "エヌビディア フアンCEO 中国へ半導体う回輸出の可能性認める",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
+          "description": "アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOは連邦議会上院の公聴会で、自社の先端半導体が中国にう回輸出されている可能性を認めました。議員からは厳しい追及が相次ぎ、今後も会社の対応への…",
+          "pub_date": "2026-12-04T10:51:45+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "フアン氏 中国に半導体密輸あった",
+          "link": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T07:52:20+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "アメリカでロシア人記者が拘束される ロシアは対抗措置を示唆",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86046",
+          "description": "ロシア政府はアメリカで活動するロシア人の記者が現地の当局に拘束されたと明らかにし、「不当だ」と批判するとともに、即時解放に応じない場合、何らかの対抗措置をとる考えを示唆しました。",
+          "pub_date": "2026-12-04T06:51:45+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米 ロシア政府系テレビ記者を拘束",
+          "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T09:23:56+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福岡県議会 事務局が高額宿泊費隠すため公文書偽造か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86058",
+          "description": "高額な海外活動費用が問題となっていた福岡県議会で、議員が基準を上回る高額なホテルに宿泊したことを隠すため、議会事務局側が旅行会社に依頼し、航空券代を水増しする形で公文書が偽造されていた疑いがあることが…",
+          "pub_date": "2026-12-04T08:42:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "福岡県議会事務局が文書偽造 証言",
+          "link": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T09:35:24+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ロッテ 小園海斗の入団決定を発表 広島を自由契約",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86026",
+          "description": "プロ野球・ロッテは、広島を自由契約になっていた小園海斗選手の入団が決まったと発表しました。",
+          "pub_date": "2026-12-04T10:51:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "小園海斗がロッテ入団 謝罪と決意",
+          "link": "https://news.yahoo.co.jp/pickup/6604997?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T09:44:58+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "中国軍が東シナ海パトロール 詳細は明らかにせず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85979",
+      "description": "中国軍は東シナ海上空で軍用機によるパトロールを行ったと発表しました。 理由について「日本側の挑発行為への必要な対応だ」と主張し、具体的に何が挑発行為にあたるのかや、パトロールをいつ行ったのかなど詳細…",
+      "pub_date": "2026-12-03T22:17:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
+      "description": "外国為替市場で円安が進む中、片山財務大臣は3日夜、アメリカのベッセント財務長官とオンラインで会談し、為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致しました。",
+      "pub_date": "2026-12-04T04:04:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“トランプ大統領 ヘグセス国防長官の後任を検討”米メディア",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85976",
+      "description": "アメリカの有力紙はトランプ大統領がヘグセス国防長官の後任について周辺に意見を求めていると報じました。 ヘグセス長官にはイランへの軍事作戦などをめぐり議会から批判が出ていて、交代すれば今後の国防予算案…",
+      "pub_date": "2026-12-03T21:34:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "運転免許証不正流用 無関係の個人情報を組対システムに入力か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85980",
+      "description": "運転免許更新の手続きで警察が回収した免許証などが不適正に取り扱われていた問題で、こうした行為が確認された11府県の警察のうち、神奈川県警の組織犯罪対策部門では、トクリュウ対策などのためのデータベースに…",
+      "pub_date": "2026-12-04T06:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de86007",
+      "description": "安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維持が重要だという認識を示す方向で調整して…",
+      "pub_date": "2026-12-04T04:41:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "消費税 定数削減 野党は並行審議認めず 会期延長の見方も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86032",
+      "description": "国会の会期末が迫る中、与党側は、参議院で食料品の消費税減税関連法案の審議を積み重ねるとともに、衆議院議員の定数削減法案を早期に審議入りさせ、ともに会期内に成立させたい考えです。 これに対し野党側は、…",
+      "pub_date": "2026-12-04T05:04:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "来年度予算編成の基本方針を閣議決定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86062",
+      "description": "政府は4日の閣議で2027年度の予算編成に向けた基本方針を決定しました。 日本経済は「成長型経済」に移行できるかどうかの分岐点にあるとして、「強い経済」の実現と「財政の持続可能性」の確保の両立を目指…",
+      "pub_date": "2026-12-04T09:17:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アメリカの情報機関が暗号の安全性に懸念 ビットコイン急落",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86065",
+      "description": "アメリカのNSA＝国家安全保障局は、現在使われている暗号システムの一部に安全性の脅威になりうる情報が見つかったとして、より解読されにくい次世代の暗号への移行を急ぐよう勧告しました。投資家の間では暗号技…",
+      "pub_date": "2026-12-04T10:21:19+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "関文科相 問責決議案の否決後に新事実公表を陳謝",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86078",
+      "description": "関文部科学大臣は、防衛省や経済産業省の職員が参加していたことしの2回の政治資金パーティーについて、会費はいずれも9万円だったと明らかにしました。 また、自身に対する問責決議案の否決後にパーティーに関…",
+      "pub_date": "2026-12-04T11:01:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "在留資格「高度専門職」厳格化へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T22:45:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "リニアトンネル掘削完了は25%程度",
+      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T22:36:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "富岳への不正アクセス 理研が謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T22:42:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "記事で被害者住所を詳細記載 批判",
+      "link": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T22:26:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ブラック化は承知 教員志す大学生",
+      "link": "https://news.yahoo.co.jp/pickup/6604974?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T23:22:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1 ファイナリストの9組発表",
+      "link": "https://news.yahoo.co.jp/pickup/6604965?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T21:58:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "TBS山形純菜アナ 第1子妊娠報告",
+      "link": "https://news.yahoo.co.jp/pickup/6604963?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T21:31:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "変わる郵便局「第4の本来業務」",
+      "link": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T23:39:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「最強」培養筋肉 百円玉持ち上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6604973?source=rss",
+      "description": "",
+      "pub_date": "2026-12-03T23:28:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "議会事務局 蔵内氏ら巡る文書偽造",
+      "link": "https://news.yahoo.co.jp/pickup/6604979?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T07:17:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "千葉で住宅火災 8歳と連絡取れず",
+      "link": "https://news.yahoo.co.jp/pickup/6604976?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T06:20:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "カープ戦力外の小園 ロッテ入団へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604975?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T06:08:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映画VIVANT初日 異例の宣伝態勢",
+      "link": "https://news.yahoo.co.jp/pickup/6604977?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T06:32:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "おこめ券採用 わずか35市区町村",
+      "link": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T07:44:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コナン特報映像 山崎さんの声使用",
+      "link": "https://news.yahoo.co.jp/pickup/6604986?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T08:19:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "破綻恐れ 私大へ募集停止勧告可に",
+      "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T08:44:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3歳死亡 しつけ超えていたと父",
+      "link": "https://news.yahoo.co.jp/pickup/6604988?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T08:33:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日韓首脳会談1月に福井開催で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6604996?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T09:48:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「あっすん」容疑者を再逮捕へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604998?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T10:06:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なぜ小園海斗を獲得 ロッテが説明",
+      "link": "https://news.yahoo.co.jp/pickup/6604993?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T09:27:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "全国初「空室税」条例案可決 神戸",
+      "link": "https://news.yahoo.co.jp/pickup/6605003?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T11:13:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "店の壁に女性遺体 拘禁刑20年求刑",
+      "link": "https://news.yahoo.co.jp/pickup/6605004?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T11:20:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "VIVANT 異例のネタバレ回避策",
+      "link": "https://news.yahoo.co.jp/pickup/6605000?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T10:36:05+09:00"
+    }
+  ]
+}
