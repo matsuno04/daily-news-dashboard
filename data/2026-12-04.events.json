@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "matched_at": "2026-12-04T11:45:51.981847+09:00",
+  "matched_at": "2026-12-04T21:45:52.617739+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -50,17 +50,17 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "福岡県議会 事務局が高額宿泊費隠すため公文書偽造か",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86058",
-          "description": "高額な海外活動費用が問題となっていた福岡県議会で、議員が基準を上回る高額なホテルに宿泊したことを隠すため、議会事務局側が旅行会社に依頼し、航空券代を水増しする形で公文書が偽造されていた疑いがあることが…",
-          "pub_date": "2026-12-04T08:42:00+09:00"
+          "title": "関文科相“2021年の政治資金パーティーに高市首相が出席”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86078",
+          "description": "関文部科学大臣は、2021年に開いた政治資金パーティーに当時、自民党の政務調査会長を務めていた高市総理大臣が出席していたと明らかにしました。 これについて関大臣は、親交のある同僚議員には日頃からパー…",
+          "pub_date": "2026-12-04T18:38:10+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "福岡県議会事務局が文書偽造 証言",
-          "link": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
+          "title": "パーティーに高市氏 文科相認める",
+          "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
           "description": "",
-          "pub_date": "2026-12-04T09:35:24+09:00"
+          "pub_date": "2026-12-04T14:00:15+09:00"
         }
       }
     },
@@ -81,6 +81,126 @@
           "link": "https://news.yahoo.co.jp/pickup/6604997?source=rss",
           "description": "",
           "pub_date": "2026-12-04T09:44:58+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "経営破綻おそれの私立大学 学生募集停止の勧告制度導入へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86117",
+          "description": "文部科学省は、経営破綻のおそれがある私立大学について、学生募集の停止を勧告する制度を早ければ再来年度にも導入する方針を固めました。経営破綻で学生に影響が出る前に規模縮小や撤退を促すねらいです。",
+          "pub_date": "2026-12-04T11:23:16+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "破綻恐れ 私大へ募集停止勧告可に",
+          "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T08:44:40+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "静岡 菊川 3人殺害事件で無期懲役の判決 被害者の孫の被告に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86130",
+          "description": "おととし、静岡県菊川市の住宅で80代の夫婦など3人が殺害された事件で、殺人などの罪に問われた29歳の孫に対し、静岡地方裁判所浜松支部は無期懲役の判決を言い渡しました。",
+          "pub_date": "2026-12-04T15:34:38+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "祖父母ら3人殺害 無期懲役の判決",
+          "link": "https://news.yahoo.co.jp/pickup/6605026?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T14:39:28+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "居住実態ないマンションに「空室税」 全国初の条例成立 神戸市",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86251",
+          "description": "投資目的などで購入され、居住実態がないマンションに対する、いわゆる「空室税」を導入する条例が神戸市議会で成立しました。マンションの空室に限定した課税は全国で初めてで、市は2030年度までの導入を目指す…",
+          "pub_date": "2026-12-04T15:43:23+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "全国初「空室税」条例案可決 神戸",
+          "link": "https://news.yahoo.co.jp/pickup/6605003?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T11:13:54+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "“本格導入時 1人最大年10万円程度\"で調整 所得に応じた支援金",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86338",
+          "description": "所得に応じた支援金をめぐり、政府が、2029年度以降に本格導入する際の支給額を、1人あたり最大で年10万円程度とする方向で調整を進めていることがわかりました。",
+          "pub_date": "2026-12-04T16:18:04+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中低所得者支援 最大10万円で調整",
+          "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T12:46:37+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大阪 藤井寺で長屋が焼ける火事 警察“けが人なし”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86419",
+          "description": "4日夕方、大阪・藤井寺市で長屋が焼ける火事があり、火はおよそ3時間後にほぼ消し止められました。警察によりますと、これまでのところ、けが人はいないということです。",
+          "pub_date": "2026-12-04T21:05:20+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "住宅密集地で火災 大阪・藤井寺",
+          "link": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T18:06:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "“ロシア西部の核関連施設で火災 5人死亡” 国営通信",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86536",
+          "description": "ロシアの核開発を担う西部の核関連施設で火災が発生し、5人が死亡したと国営のタス通信が4日、伝えました。外部の環境や住民への影響はないとしています。",
+          "pub_date": "2026-12-04T21:24:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ロシア核研究施設で火災 5人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T19:22:50+09:00"
         }
       }
     }
@@ -140,14 +260,175 @@
       "title": "アメリカの情報機関が暗号の安全性に懸念 ビットコイン急落",
       "link": "https://news.web.nhk/newsweb/na/nd-20261204de86065",
       "description": "アメリカのNSA＝国家安全保障局は、現在使われている暗号システムの一部に安全性の脅威になりうる情報が見つかったとして、より解読されにくい次世代の暗号への移行を急ぐよう勧告しました。投資家の間では暗号技…",
-      "pub_date": "2026-12-04T10:21:19+09:00"
+      "pub_date": "2026-12-04T10:21:00+09:00"
     },
     {
       "source": "NHK",
-      "title": "関文科相 問責決議案の否決後に新事実公表を陳謝",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86078",
-      "description": "関文部科学大臣は、防衛省や経済産業省の職員が参加していたことしの2回の政治資金パーティーについて、会費はいずれも9万円だったと明らかにしました。 また、自身に対する問責決議案の否決後にパーティーに関…",
-      "pub_date": "2026-12-04T11:01:02+09:00"
+      "title": "議長スイートルーム宿泊を航空券代水増して隠蔽か 福岡県議会",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86058",
+      "description": "福岡県議会の議会事務局側が議員が海外活動で高額なホテルに宿泊したことを隠すため、航空券代を水増ししていたとされる問題で、議長が規定では認められないスイートルームに宿泊した際にも同様の方法で隠蔽が行われ…",
+      "pub_date": "2026-12-04T12:44:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "免許証情報 警察が不適正扱い 組織犯罪対策部門でなぜ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86079",
+      "description": "更新手続きされた運転免許証の情報を警察が不適正に取り扱っていた問題で、暴力団やトクリュウなどの捜査を行う「組織犯罪対策部門」ではすでに警察庁が公表した神奈川県警だけでなく、ほかの複数の警察でもデータベ…",
+      "pub_date": "2026-12-04T19:32:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "同性カップルの海外の婚姻 国内で認める判断 家裁尼崎支部",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86027",
+      "description": "フランスで結婚した日本人とフランス人の同性カップルについて、神戸家庭裁判所尼崎支部は「憲法は同性婚を許容しており、婚姻は日本の法律上、有効に成立している」として、兵庫県尼崎市に対して、海外で作成された…",
+      "pub_date": "2026-12-04T11:34:33+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "前橋 市街地のクマ捕獲へ 水路上の土のう取り除きわなに誘導",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86195",
+      "description": "前橋市の市街地に出没し、地下水路にいることが確認された親グマとみられる1頭を捕獲するため、市などは4日、水路をふさいでいた土のうを取り除きました。このあと、水路の出口に設置したわなにエサを置いて誘導し…",
+      "pub_date": "2026-12-04T13:15:35+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "三重 いなべ 遺体遺棄事件 自宅に妻の死亡後の血痕か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86100",
+      "description": "去年12月から行方が分からなくなっている妻の遺体を遺棄したとして夫が逮捕された事件で、三重県いなべ市の夫婦の自宅から、妻が死亡したあとの血液とみられる痕跡が、確認されていたことが捜査関係者への取材で新…",
+      "pub_date": "2026-12-04T17:18:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ルネサス シャープの亀山第2工場買収を検討",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86165",
+      "description": "液晶テレビの「世界の亀山モデル」で知られた三重県亀山市にあるシャープの亀山第2工場について、半導体メーカーのルネサスエレクトロニクスが買収を検討していることが分かりました。AI関連の需要が増加している…",
+      "pub_date": "2026-12-04T12:10:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "千葉豪雨の車両レッカー費用 8割を国が負担 藤井総務相",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86243",
+      "description": "ことし8月の千葉豪雨の際、自治体が支出した車両のレッカー移動などの費用について、藤井総務大臣は、国が8割を負担する方針を決めたとして、特別交付税の算定作業を進める考えを示しました。",
+      "pub_date": "2026-12-04T14:11:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 八女 時速179キロで走行か 死亡事故でドライバー逮捕",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86073",
+      "description": "去年1月、福岡県八女市で乗用車を時速179キロで運転して電柱に激突し、同乗していた2人を死傷させたとして、22歳のドライバーが危険運転致死傷の疑いで逮捕されました。警察によりますと、ドライバーは容疑を…",
+      "pub_date": "2026-12-04T13:40:59+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "個人情報漏えい5億8000万件超に セキュリティー会社調査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86256",
+      "description": "2026年、不正アクセスで漏えいした可能性がある個人情報が、11月末まででのべ5億8000万件余りにのぼっていることがセキュリティー会社のまとめで分かりました。",
+      "pub_date": "2026-12-04T15:11:51+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86181",
+      "description": "4日の東京株式市場、AI・半導体関連の銘柄を中心に売り注文が出て、日経平均株価は一時1800円以上値下がりし、6万円を割り込みました。 ▽日経平均株価、4日の終値は3日と比べて1665円17銭安い5…",
+      "pub_date": "2026-12-04T16:03:16+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "木原長官 首相メイクアップ費“資金管理団体からは問題ない”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86237",
+      "description": "高市総理大臣の資金管理団体の政治資金収支報告書に「メイクアップ費用」などの支出が記載されていることについて、木原官房長官は、公費が入らない資金管理団体から支出することは問題ないという認識を示しました。",
+      "pub_date": "2026-12-04T14:33:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "バスの天井などに「脱出口」の設置を義務化へ 国交省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86229",
+      "description": "2022年に名古屋市の高速道路でバスが横転して炎上し、2人が死亡した事故を受け、国土交通省は、バスが横転した際にも乗客がすぐに逃げられるよう天井などに「脱出口」を設置することを義務づけることになりまし…",
+      "pub_date": "2026-12-04T14:42:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「オートバックスセブン」不正アクセスで個人情報漏えいおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86388",
+      "description": "自動車用品大手の「オートバックスセブン」は、自社のネット通販サイトが不正アクセスを受け、会員の氏名、メールアドレス、住所、電話番号が最大3万8510件漏えいしたおそれがあると発表しました。",
+      "pub_date": "2026-12-04T16:57:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86386",
+      "description": "福岡県の麻生コンクリート工業が製造・出荷したJIS＝日本産業規格に不適合の生コンクリートが、福岡空港の新しい管制塔などの建設現場で使われていたことが国土交通省への取材で分かりました。国などは会社に対し…",
+      "pub_date": "2026-12-04T17:45:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「太平洋・島サミット」準備会合“現状変更の試みに強く反対”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86457",
+      "description": "2027年、横浜市で開催される「太平洋・島サミット」に向けた準備会合がフィジーで開かれ、中国を念頭に一方的な現状変更の試みに強く反対することなどを盛りこんだ議長総括を採択しました。またサミットの日程を…",
+      "pub_date": "2026-12-04T18:00:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ダイソー 不正アクセスで26万件あまり漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86374",
+      "description": "100円ショップの「ダイソー」を展開する大創産業は商品の店舗への取り寄せを管理するシステムが不正アクセスを受け、顧客の氏名や電話番号など26万件あまりが漏えいしたと発表しました。 一方、クレジットカ…",
+      "pub_date": "2026-12-04T16:53:57+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "韓国当局 日本で入手のマンジャロなど転売投稿 92件摘発",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86377",
+      "description": "韓国で糖尿病の治療薬「マンジャロ」などをダイエットの目的で使おうと、価格が安い日本で購入する人が増える中、当局は日本などで入手したこれらの薬をネット上で違法に販売しようとしていたとして、あわせて92件…",
+      "pub_date": "2026-12-04T17:37:04+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ゼレンスキー大統領“ロシアの軍産複合体施設を長距離攻撃”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86564",
+      "description": "ウクライナのゼレンスキー大統領は4日、SNSへの投稿でロシア西部のニジェゴロド州と南部クラスノダール地方にある軍産複合体の施設に対し長距離攻撃を行ったことを明らかにしました。 ロシアがミサイルなどの…",
+      "pub_date": "2026-12-04T19:25:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "健康診断予約システムに不正アクセス 保険証番号など漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86424",
+      "description": "企業に健康管理システムを提供している「バリューHR」は、健康診断の予約システムが不正アクセスを受け、予約者の保険証の番号など12万8000人分あまりが漏えいしたと発表しました。",
+      "pub_date": "2026-12-04T18:28:16+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「線状降水帯直前予測」“的中率”29％ 開始前の想定下回る",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86257",
+      "description": "大雨災害をもたらす線状降水帯について、気象庁は、2026年から3時間以内に発生する可能性が高まった場合に「線状降水帯直前予測」として伝える取り組みを始めました。2026年は、大雨災害が相次ぎましたが「…",
+      "pub_date": "2026-12-04T19:24:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フアンCEO公聴会 疑惑追及相次ぐ“う回輸出拠点”マレーシアは",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86423",
+      "description": "アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOは連邦議会上院の公聴会で、自社の先端半導体が中国にう回輸出されている可能性を認めました。 議員からは厳しい追及が相次ぎ、今後も会社の対応…",
+      "pub_date": "2026-12-04T20:40:43+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日曜からは季節外れの大雨のおそれ 土砂災害や浸水など注意を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86533",
+      "description": "12月になりましたが、6日からは梅雨の時期のような気圧配置になると予想されています。前線や低気圧に向かって暖かく湿った空気が流れ込むため、西日本から東日本では月曜日ごろにかけて総雨量が多くなるおそれが…",
+      "pub_date": "2026-12-04T21:11:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "サッカー選手らの団体 FIFAに理事会の投票権など求める",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86572",
+      "description": "サッカーの選手らで作る国際団体が、FIFA＝国際サッカー連盟に対して、団体を承認した上で、FIFAの理事会での投票権を与えることなどを求める書簡を送りました。",
+      "pub_date": "2026-12-04T20:51:43+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "三重 いなべ 遺体遺棄事件 自宅で妻の財布隠された状態で発見",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86486",
+      "description": "去年12月から行方が分からなくなっている妻の遺体を遺棄したとして夫が逮捕された事件で、警察が三重県いなべ市の夫婦の自宅を捜索した際、妻の財布や車の鍵が隠された状態で見つかっていたことが、警察への取材で…",
+      "pub_date": "2026-12-04T19:50:32+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -256,13 +537,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "破綻恐れ 私大へ募集停止勧告可に",
-      "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
-      "description": "",
-      "pub_date": "2026-12-04T08:44:40+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "3歳死亡 しつけ超えていたと父",
       "link": "https://news.yahoo.co.jp/pickup/6604988?source=rss",
       "description": "",
@@ -274,6 +548,13 @@
       "link": "https://news.yahoo.co.jp/pickup/6604996?source=rss",
       "description": "",
       "pub_date": "2026-12-04T09:48:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡県議会事務局が文書偽造 証言",
+      "link": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T09:35:24+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -291,13 +572,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "全国初「空室税」条例案可決 神戸",
-      "link": "https://news.yahoo.co.jp/pickup/6605003?source=rss",
-      "description": "",
-      "pub_date": "2026-12-04T11:13:54+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "店の壁に女性遺体 拘禁刑20年求刑",
       "link": "https://news.yahoo.co.jp/pickup/6605004?source=rss",
       "description": "",
@@ -309,6 +583,258 @@
       "link": "https://news.yahoo.co.jp/pickup/6605000?source=rss",
       "description": "",
       "pub_date": "2026-12-04T10:36:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SNS「年齢制限」見送り検討 なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T10:53:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ダンプカーと自転車事故 男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605005?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T11:26:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "電車がクマと衝突 周囲にクマ複数",
+      "link": "https://news.yahoo.co.jp/pickup/6605007?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T11:47:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「あっすん」容疑者を再逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605006?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T11:31:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "夫に期待せず済む 前向きな別居婚",
+      "link": "https://news.yahoo.co.jp/pickup/6605017?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T12:14:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ちいかわ 特別企画で「紅白」出場",
+      "link": "https://news.yahoo.co.jp/pickup/6605012?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T12:01:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "核禁条約の「政治宣言」草案判明",
+      "link": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T12:54:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大阪3歳死亡 監禁疑い両親再逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605018?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T12:26:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国がショートドラマ規制へ なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6605014?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T12:43:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1決勝 波乱候補は空前メテオか",
+      "link": "https://news.yahoo.co.jp/pickup/6605016?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T12:58:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "丸亀製麺12/24ディナー休業 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T13:25:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「エスパー魔美」今なぜ新アニメ",
+      "link": "https://news.yahoo.co.jp/pickup/6605015?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T13:33:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "6カ月娘死亡 自宅カメラに衝撃音",
+      "link": "https://news.yahoo.co.jp/pickup/6605025?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T14:12:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "トミカ新ロゴ発表 変更は43年ぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6605027?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T15:03:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Suica新キャラ なぜ酷評から逆転",
+      "link": "https://news.yahoo.co.jp/pickup/6605028?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T15:25:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "神戸で全国初「空室税」可決 解説",
+      "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T15:53:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "109シネマズ 7日は一部除き休館",
+      "link": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:19:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "野球殿堂入り 松坂大輔氏らが候補",
+      "link": "https://news.yahoo.co.jp/pickup/6605032?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:08:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映画VIVANT公開 あなたの関心は?",
+      "link": "https://news.yahoo.co.jp/pickup/6605035?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:11:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "のん アジア最大級アワードで快挙",
+      "link": "https://news.yahoo.co.jp/pickup/6605030?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T15:43:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "愛知で16歳殺害 男に懲役20年判決",
+      "link": "https://news.yahoo.co.jp/pickup/6605040?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:49:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "横須賀市長が辞職願「心身限界」",
+      "link": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:56:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "野球殿堂入り 鳥谷敬氏ら4人候補",
+      "link": "https://news.yahoo.co.jp/pickup/6605042?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:51:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "国民民主党 浅野哲副代表を処分へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T17:52:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都ギフト8422万円分 不正利用被害",
+      "link": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T17:54:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "過熱する「NISAブーム」背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T18:27:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マンジャロ求め対馬に 現場は困惑",
+      "link": "https://news.yahoo.co.jp/pickup/6605037?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T16:46:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロッテ「K.KOZONO」が2人に",
+      "link": "https://news.yahoo.co.jp/pickup/6605045?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T17:48:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "熊谷の男女別学統合案 地元戸惑い",
+      "link": "https://news.yahoo.co.jp/pickup/6605049?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T18:20:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "楽天証券 情報漏れで被害補償検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T18:52:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映画VIVANT初日興収「鬼滅」超え",
+      "link": "https://news.yahoo.co.jp/pickup/6605054?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T19:12:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "FIFA会長選巡り寄付口座開設 JFA",
+      "link": "https://news.yahoo.co.jp/pickup/6605056?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T19:54:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "LINEヤフーで情報流出 最長7年",
+      "link": "https://news.yahoo.co.jp/pickup/6605057?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T21:19:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "尹氏に懲役23年 平壌へ無人機投入",
+      "link": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T20:20:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "公安庁係官 調査巡り刑事裁判へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605062?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T21:21:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ファーストサマーウイカ 妊娠発表",
+      "link": "https://news.yahoo.co.jp/pickup/6605060?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T20:30:51+09:00"
     }
   ]
 }
