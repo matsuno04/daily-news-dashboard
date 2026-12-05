@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "matched_at": "2026-12-05T11:46:10.568979+09:00",
+  "matched_at": "2026-12-05T21:46:08.562204+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -30,22 +30,42 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "【気象解説動画】季節外れの大雨に注意",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
-          "description": "6日・日曜日から前線が停滞して活動が活発に。季節外れの大雨に注意してください。 （※画像をタップして動画をご覧ください。データ放送ではご覧いただけません）",
-          "pub_date": "2026-12-05T08:12:00+09:00"
+          "title": "米エヌビディア「内部統制に重大不備」四半期報告書提出できず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+          "description": "アメリカの半導体大手「エヌビディア」は、ジェンスン・フアンCEOと中国の情報機関の協力者とされる女性との関係や半導体の輸出管理規則に違反していたかどうか調査を継続するなか、「内部統制に重大な不備があっ…",
+          "pub_date": "2026-12-05T12:20:14+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "6-8日 西日本中心に雨量多い予報",
-          "link": "https://news.yahoo.co.jp/pickup/6605072?source=rss",
+          "title": "エヌビディア 内部統制に重大不備",
+          "link": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
           "description": "",
-          "pub_date": "2026-12-04T22:52:05+09:00"
+          "pub_date": "2026-12-05T16:59:35+09:00"
         }
       }
     },
     {
       "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86881",
+          "description": "映画館の「109シネマズ」を運営する東急レクリエーションは、不正アクセスを受けた影響で新たに会員の個人情報、およそ170万件が漏えいした可能性が高いと発表しました。影響を確認するため、今月8日と9日は…",
+          "pub_date": "2026-12-05T21:12:39+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "109シネマズ 8〜9日は全劇場休館",
+          "link": "https://news.yahoo.co.jp/pickup/6605148?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T17:49:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -63,6 +83,186 @@
           "pub_date": "2026-12-05T10:37:28+09:00"
         }
       }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+          "description": "イギリスとフランスの首脳がウクライナでの戦闘の長期化を話し合ったとする記録を、ロシアメディアなどが報じたことについて、両政府は、ロシアによる偽情報だとして強く非難しました。",
+          "pub_date": "2026-12-05T11:15:53+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日本語文書の真偽で露が英仏非難",
+          "link": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T15:00:06+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「ホルムズ海峡付近でアメリカのF16戦闘機 墜落」複数メディア",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86746",
+          "description": "アメリカの複数のメディアは4日、中東のホルムズ海峡付近でアメリカのF16戦闘機が墜落したと伝えました。パイロットはアメリカの無人艇によって救出されたということです。",
+          "pub_date": "2026-12-05T13:46:42+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米戦闘機 ホルムズ海峡付近で墜落",
+          "link": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T09:39:15+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ホンダ 次期社長に49歳の四竈真人取締役で調整",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86774",
+          "description": "ホンダは三部敏宏社長の後任に、開発部門出身で日産自動車との協業を進めてきた49歳の四竈真人取締役を起用する方向で調整を進めていることが分かりました。 来年4月にトップを交代する見通しで、次世代自動車の…",
+          "pub_date": "2026-12-05T15:16:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ホンダ社長に49歳の四竈氏昇格へ",
+          "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T12:07:53+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相“メイク費は総裁選時の支出 公務は自費”SNS投稿",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86800",
+          "description": "高市総理大臣はみずからの資金管理団体の政治資金収支報告書に「メイクアップ費用」などの支出が記載されていることについて、支出は自民党総裁選挙に立候補した際のもので、総理大臣としての公務にあたっては自費で…",
+          "pub_date": "2026-12-05T17:10:46+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "首相 公務含め普段はメイク自費",
+          "link": "https://news.yahoo.co.jp/pickup/6605155?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T18:57:26+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "なでしこジャパン 点の取り合い制してブラジルに勝利",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86816",
+          "description": "サッカー女子の日本代表、「なでしこジャパン」は5日、岡山市で、ブラジルとの強化試合の第2戦に臨み、点の取り合いを制して、4対3で勝ちました。",
+          "pub_date": "2026-12-05T17:17:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "なでしこJ ブラジルとの激闘制す",
+          "link": "https://news.yahoo.co.jp/pickup/6605163?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T20:05:36+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "季節外れの大雨に十分注意を 都心の年間降水量は記録更新か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86794",
+          "description": "6日から、西日本と東日本の日本海側では季節外れの大雨に十分注意が必要です。 上空に9月後半並みの暖かい空気が流れ込んで前線が停滞するため、気象庁は、西日本を中心に8日・火曜日ごろにかけて総雨量が多く…",
+          "pub_date": "2026-12-05T19:55:54+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "都心 88年ぶりに年間最多降水量か",
+          "link": "https://news.yahoo.co.jp/pickup/6605135?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T16:50:40+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米ホワイトハウス新報道官に国連大使のウォルツ氏",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86854",
+          "description": "アメリカのトランプ大統領は、ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表しました。",
+          "pub_date": "2026-12-05T19:00:11+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米大統領報道官にウォルツ氏 発表",
+          "link": "https://news.yahoo.co.jp/pickup/6605130?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T15:49:14+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "三重 遺体遺棄事件 妻は行方不明の日の午前1時すぎまで生存か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86872",
+          "description": "三重県いなべ市の50代の妻の遺体を遺棄したとして夫が逮捕された事件で、妻が行方不明になった日の午前1時すぎまで友人と連絡を取っていたことが警察への取材で分かりました。これまでに妻の遺体は見つかっていま…",
+          "pub_date": "2026-12-05T19:49:22+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
+          "link": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
+          "description": "",
+          "pub_date": "2026-12-04T22:05:20+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "スノーボード平野歩夢 練習中に骨折 今季全大会への出場見送り",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86876",
+          "description": "スノーボード男子ハーフパイプのオリンピック金メダリスト 平野歩夢選手が先月、練習中に鎖骨骨折などのけがを負い、今シーズンすべての大会への出場を見送ることになりました。",
+          "pub_date": "2026-12-05T20:42:25+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "平野歩夢 11月転倒し複数箇所骨折",
+          "link": "https://news.yahoo.co.jp/pickup/6605123?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T14:43:34+09:00"
+        }
+      }
     }
   ],
   "unmatched": [
@@ -77,8 +277,8 @@
       "source": "NHK",
       "title": "イスラエル“アイゼンコット氏の連立協議で進展”現地メディア",
       "link": "https://news.web.nhk/newsweb/na/nd-20261204de86632",
-      "description": "イスラエルで次の政権の樹立に向けて最大野党のアイゼンコット党首がネタニヤフ政権を支えてきた宗教政党の取り込みを図る中、現地メディアは両党の協議で進展があったと伝えました。",
-      "pub_date": "2026-12-04T22:46:58+09:00"
+      "description": "イスラエルで次の政権の樹立に向けて最大野党のアイゼンコット党首がネタニヤフ政権を支えてきた宗教政党の取り込みを図る中、現地メディアは両党の協議で進展があったと伝えました。 アイゼンコット氏はSNSへの…",
+      "pub_date": "2026-12-05T12:25:16+09:00"
     },
     {
       "source": "NHK",
@@ -138,13 +338,6 @@
     },
     {
       "source": "NHK",
-      "title": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
-      "description": "アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOが、連邦議会上院の公聴会で行った証言について、トランプ大統領は「彼が会社を去らなければならないような内容は何もなかった」と述べ、フアン氏が…",
-      "pub_date": "2026-12-05T05:11:06+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "ヨーロッパ各国などがロシアの「影の船団」制裁対象拡大で一致",
       "link": "https://news.web.nhk/newsweb/na/nd-20261205de86677",
       "description": "制裁を回避して原油などを運ぶロシアの「影の船団」をめぐり、ヨーロッパを中心としたおよそ20の国と機関は、制裁の対象を船舶だけでなく、船長や海運業界などに拡大する方針で一致しました。",
@@ -166,6 +359,13 @@
     },
     {
       "source": "NHK",
+      "title": "【気象解説動画】季節外れの大雨に注意",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
+      "description": "6日・日曜日から前線が停滞して活動が活発になる見通しです。季節外れの大雨に注意してください。 画像をタップして動画をご覧ください。 （※5日正午前の「気象情報」で放送。動画は2分08秒、データ放送では…",
+      "pub_date": "2026-12-05T12:24:24+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑",
       "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686",
       "description": "アメリカの1期目のトランプ政権で大統領補佐官を務め、機密情報を違法に取り扱った罪に問われたジョン・ボルトン氏に対し、裁判所は禁錮6か月の実刑判決を言い渡しました。",
@@ -180,10 +380,115 @@
     },
     {
       "source": "NHK",
-      "title": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
-      "description": "イギリスとフランスの首脳がウクライナでの戦闘の長期化を話し合ったとする記録を、ロシアメディアなどが報じたことについて、両政府は、ロシアによる偽情報だとして強く非難しました。",
-      "pub_date": "2026-12-05T11:15:53+09:00"
+      "title": "政府「エッセンシャルサービス」AI導入加速へ 中小企業支援も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+      "description": "社会でのさらなるAIの活用に向けて政府は、今後取り組むべき施策の方向性などをまとめた行動計画を、近く公表します。この中では、特に医療や防災といった社会を維持するのに不可欠な「エッセンシャルサービス」に…",
+      "pub_date": "2026-12-05T16:55:39+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "神奈川 横須賀の住宅で火事 1人暮らしの70歳の男性死亡",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86714",
+      "description": "5日朝、神奈川県横須賀市の住宅で火事があり、この家に住む70歳の男性1人が救助されましたがその後、死亡しました。警察は、火事の原因を調べています。",
+      "pub_date": "2026-12-05T12:02:27+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "群馬 館林 2階建て住宅で火事 1人死亡",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86715",
+      "description": "5日未明、群馬県館林市の住宅で火事があり、焼け跡から1人が遺体で見つかりました。 火事のあとこの家に住む69歳の女性と連絡が取れなくなっているということで、警察が身元の確認を進めるとともに、火事の原因…",
+      "pub_date": "2026-12-05T11:45:57+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "CIAやFBIへのサイバー攻撃 中国系ハッカー集団関与か 米紙報道",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86721",
+      "description": "アメリカの情報機関や捜査機関が相次いでサイバー攻撃を受けたと報じられる中、有力紙「ニューヨーク・タイムズ」は、中国と関係するハッカー集団がサイバー攻撃に関与した可能性が高いとする当局者の見方を伝えまし…",
+      "pub_date": "2026-12-05T12:30:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "パキスタン南西部の鉱山施設で襲撃 外国人含む複数が人質",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86734",
+      "description": "パキスタン南西部で海外の企業などが開発を進める鉱山の関連施設が武装勢力による襲撃を受け、地元政府は外国人を含む複数の人が人質になっているとして、治安部隊などと救出作戦を進めています。",
+      "pub_date": "2026-12-05T12:35:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "全米日系人博物館 再開館前に新しい常設展を報道公開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86732",
+      "description": "日系アメリカ人についての資料を集めたアメリカ西部ロサンゼルスの博物館がリニューアルオープンするのを前に、人種差別や民主主義に焦点をあて日系人の歴史を紹介する新しい常設展が報道公開されました。",
+      "pub_date": "2026-12-05T12:46:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "高松市に全国各地のうどんが集結！全国ご当地うどんサミット",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86733",
+      "description": "全国各地のうどんを集めた「全国ご当地うどんサミット」が5日から高松市で開かれています。",
+      "pub_date": "2026-12-05T14:02:50+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "広島 住宅街にイノシシ 4人けが 猟友会が駆除",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86751",
+      "description": "5日午前、広島市南区の住宅街にイノシシ1頭が現れ、警察によりますと、4人がかまれたり接触したりして軽いけがをしました。イノシシはその後、駆除されたということです。",
+      "pub_date": "2026-12-05T18:38:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ドイツ軍トップ ポーランドへのミサイル落下は\"攻撃\"",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86752",
+      "description": "NATO＝北大西洋条約機構の軍事機関の次のトップに内定しているドイツ連邦軍のブロイアー総監は、先月ポーランドにロシアのミサイルが落下したのはロシアによる攻撃だとする見方を示したうえで、「この戦争がヨー…",
+      "pub_date": "2026-12-05T14:33:51+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アララが調査結果公表 情報流出は約8200万件で確定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86801",
+      "description": "企業向けにメール配信サービスなどを提供している「アララ」は、ことし10月に受けた不正アクセスについて、外部の専門機関による調査が完了したと発表しました。",
+      "pub_date": "2026-12-05T16:43:41+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ホッキョクグマ「ピース」27歳に 人工哺育で国内最高齢 愛媛",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86806",
+      "description": "人工哺育のホッキョクグマとして国内最高齢の愛媛県立とべ動物園の人気者「ピース」が27歳を迎え、5日には大勢のファンなどが集まって誕生日を祝いました。",
+      "pub_date": "2026-12-05T18:04:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "DeNA 新人入団発表 ドラフト1位 星野世那“愛される投手に”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86839",
+      "description": "プロ野球、DeNAの新人選手の入団発表が行われ、ドラフト1位で指名された大阪商業大の星野世那投手は「ファンから愛され、チームを勝たせる投手になりたい」と意気込みを話しました。",
+      "pub_date": "2026-12-05T18:20:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "維新 藤田共同代表“消費税減税と定数削減 いずれも成立を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86779",
+      "description": "終盤国会の対応をめぐり、日本維新の会の藤田共同代表は、野党側が食料品の消費税減税関連法案と衆議院議員の定数削減法案を並行して審議することに応じないのは理解不能な日程闘争だと批判し、いずれの法案も今の国…",
+      "pub_date": "2026-12-05T17:35:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 県議会「スポーツ議連」が補助金を飲食費などに充当",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86868",
+      "description": "不適正な支出が相次いで明らかになっている福岡県議会で、議員でつくる任意団体「スポーツ議員連盟」が去年に中東のカタールを訪問した際、個人が負担すべき飲食費などに補助金を充てていたことが議会事務局への取材…",
+      "pub_date": "2026-12-05T19:07:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北京日本人学校の創立50年式典 在校生は減少傾向",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86805",
+      "description": "中国の首都・北京にある日本人学校が創立50年となり、記念式典が開かれました。駐在員の減少などで、在校生はピーク時のおよそ20年前の3割近くに減少しています。",
+      "pub_date": "2026-12-05T19:01:20+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86785",
+      "description": "アメリカの半導体大手「エヌビディア」をめぐる一連の疑惑では、ジェンスン・フアンCEOが、先端半導体が中国にう回輸出されている可能性を認めました。一方、中国企業が国外のデータセンターにある先端半導体に遠…",
+      "pub_date": "2026-12-05T20:00:00+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -194,17 +499,17 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "6-8日 西日本中心に雨量多い予報",
+      "link": "https://news.yahoo.co.jp/pickup/6605072?source=rss",
+      "description": "",
+      "pub_date": "2026-12-04T22:52:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "備蓄米の保管 3年に短縮する方針",
       "link": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
       "description": "",
       "pub_date": "2026-12-04T22:29:28+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
-      "link": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
-      "description": "",
-      "pub_date": "2026-12-04T22:05:20+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -313,13 +618,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "米戦闘機 ホルムズ海峡付近で墜落",
-      "link": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
-      "description": "",
-      "pub_date": "2026-12-05T09:39:15+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "熱海でサル出没 捕獲にハードル",
       "link": "https://news.yahoo.co.jp/pickup/6605094?source=rss",
       "description": "",
@@ -359,6 +657,223 @@
       "link": "https://news.yahoo.co.jp/pickup/6605106?source=rss",
       "description": "",
       "pub_date": "2026-12-05T11:27:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "プーチン氏 米開催G20出席見送り",
+      "link": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T11:15:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "出産基本単価 50万円台半ばで検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T08:42:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "スーツケース放置に住民怒り 大阪",
+      "link": "https://news.yahoo.co.jp/pickup/6605108?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T12:16:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "まるで梅雨 6日から異例の長雨か",
+      "link": "https://news.yahoo.co.jp/pickup/6605109?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T12:22:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロッテ メジャー32勝パダック獲得",
+      "link": "https://news.yahoo.co.jp/pickup/6605110?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T12:51:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コロッケ モノマネで法相笑わせる",
+      "link": "https://news.yahoo.co.jp/pickup/6605111?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T12:55:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小西真奈美 体調不良に悩んだ40代",
+      "link": "https://news.yahoo.co.jp/pickup/6605115?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T13:16:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フアン氏 議会で138回記憶にない",
+      "link": "https://news.yahoo.co.jp/pickup/6605105?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T11:49:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "子育てしやすい支援 何が必要?",
+      "link": "https://news.yahoo.co.jp/pickup/6605120?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T14:02:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ビットコイン 約3年ぶり安値",
+      "link": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T14:15:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "免許停止中にひき逃げ疑い 男逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605117?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T13:46:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "美容医療巡り財務省提言 医師疑問",
+      "link": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T13:30:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "タクシーにはねられ 歩行者重体",
+      "link": "https://news.yahoo.co.jp/pickup/6605126?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T15:21:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "漫画デッドアカウント 作者育休へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605124?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T14:43:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "インフル「だらだら流行」が続く",
+      "link": "https://news.yahoo.co.jp/pickup/6605128?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T15:35:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "料理人に下積み必要?職人ら見解",
+      "link": "https://news.yahoo.co.jp/pickup/6605132?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T16:05:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "腸活 個人差着目のサービス相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6605127?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T15:32:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "伊藤大海 シカゴで釣りに興味津々",
+      "link": "https://news.yahoo.co.jp/pickup/6605129?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T15:30:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "女性トラック運転手 現場の実情は",
+      "link": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T16:38:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "闘病中のウインバリアシオン急死",
+      "link": "https://news.yahoo.co.jp/pickup/6605143?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T17:19:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3番組固定 テレ東の大みそか戦略",
+      "link": "https://news.yahoo.co.jp/pickup/6605142?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T17:22:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米機墜落は別米機の誤射 イラン軍",
+      "link": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T18:21:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロッククライミング中に滑落 死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T17:39:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "歌声のAI模倣検出 YouTube新技術",
+      "link": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T17:23:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阿部詩ぼう然 まさかの反則負け",
+      "link": "https://news.yahoo.co.jp/pickup/6605159?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T19:18:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ジャパネット 正社員月給15%上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T20:17:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "タフグミに強固な支持 好調の要因",
+      "link": "https://news.yahoo.co.jp/pickup/6605162?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T19:47:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山田涼介 六本木ヒルズ登場に騒然",
+      "link": "https://news.yahoo.co.jp/pickup/6605161?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T19:46:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バイクも駐車可 絵文字で利用促進",
+      "link": "https://news.yahoo.co.jp/pickup/6605171?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T21:11:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "前橋クマ捕獲難航 まだ排水路内か",
+      "link": "https://news.yahoo.co.jp/pickup/6605172?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T21:01:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "カーネーション岡下雅典が結婚",
+      "link": "https://news.yahoo.co.jp/pickup/6605173?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T21:23:41+09:00"
     }
   ]
 }
