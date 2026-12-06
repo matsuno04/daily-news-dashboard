@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-06",
+  "matched_at": "2026-12-06T11:46:13.436858+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86890",
+          "description": "太平洋クロマグロなどの資源管理を話し合う国際会議が日本時間の5日に閉会し、日本の大型魚の漁獲枠についてこれまでより25％増やすことが正式に決まりました。資源量の回復を背景に、国内では漁獲量の上限に迫る…",
+          "pub_date": "2026-12-05T21:51:58+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "大型クロマグロ漁獲枠 25%増決定",
+          "link": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T21:39:32+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イギリス対外情報機関の長官“ロシア軍の死者数 60万人以上”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de86919",
+          "description": "イギリスの対外情報機関の長官は、ロシアによるウクライナへの侵攻が始まって以降、ロシア軍の死者数は60万人以上にのぼるとの見方を明らかにしました。",
+          "pub_date": "2026-12-06T06:45:06+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ウ侵攻で露兵60万人超死亡 英推計",
+          "link": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
+          "description": "",
+          "pub_date": "2026-12-05T23:09:34+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de86942",
+          "description": "前橋市によりますと、地下水路にいることが確認されていたクマがわなにかからず、6日朝までに外に逃げ出したことがわかりました。周辺で相次いで2人がクマに襲われてけがをし、市などが注意を呼びかけています。",
+          "pub_date": "2026-12-06T11:03:14+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "前橋のクマ 排水路出て人襲ったか",
+          "link": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
+          "description": "",
+          "pub_date": "2026-12-06T08:52:12+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de86934",
+          "description": "気象庁は、 ▽福岡県の福岡地方と北九州地方、筑豊地方、筑後地方、 ▽大分県北部、 ▽佐賀県南部では 今後3時間以内に線状降水帯が発生する可能性が高まっているとして、午前7時19分、「線状降水帯直前予測…",
+          "pub_date": "2026-12-06T08:15:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "福岡県などに線状降水帯直前予測",
+          "link": "https://news.yahoo.co.jp/pickup/6605211?source=rss",
+          "description": "",
+          "pub_date": "2026-12-06T10:01:55+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "九州北部で大雨　土砂災害や川の氾濫低い土地の浸水に厳重警戒",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86923",
+      "description": "前線の影響で、九州北部には発達した雨雲がかかり、1時間に80ミリ以上の猛烈な雨が降ったところがあります。これまでの大雨で福岡県と佐賀県ではレベル4の危険警報が発表されている地域があり、土砂災害や低い土…",
+      "pub_date": "2026-12-06T11:20:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86910",
+      "description": "アメリカ連邦議会下院の委員会は、半導体大手 エヌビディアのジェンスン・フアンCEOに対し1日に行った非公開の聞き取りの議事録を公開しました。この中でフアン氏は中国の情報機関とのつながりが疑われる女性と…",
+      "pub_date": "2026-12-06T05:03:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900",
+      "description": "海外のSNSのアカウントから、中国人などを名乗って日本への渡航を取りやめたりためらったりするといった内容の日本語での投稿が相次いで拡散されています。投稿は、東京 中央区のJR馬喰町駅で女子大学生がホー…",
+      "pub_date": "2026-12-06T06:29:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル賞 授賞式に向けそ※合さんがえんび服を試着",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86915",
+      "description": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三さんが、現地時間の5日、市内にある老舗の紳士服店で授賞式で着るえんび服を試着しました。",
+      "pub_date": "2026-12-06T05:01:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アンソロピックとオープンAI 暗号技術にぜい弱性発見 対策強化",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86929",
+      "description": "アメリカのAI企業の「アンソロピック」と「オープンAI」は、インターネットを保護するための暗号技術の一部にぜい弱性を見つけたと明らかにしました。両社は今回発見されたぜい弱性が差し迫った脅威ではないと強…",
+      "pub_date": "2026-12-06T06:51:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【気象解説動画】雷を伴った非常に激しい雨に注意",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86680",
+      "description": "前線や低気圧の影響で、西日本と東日本では大気の状態が非常に不安定になっていて、中国地方では激しい雨が降っています。 気象庁は、▽福岡県の福岡地方と北九州地方、筑豊地方、筑後地方、▽大分県北部、西部、 …",
+      "pub_date": "2026-12-06T07:56:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 朝倉 市内全域に避難指示 危険な場所から全員避難を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86976",
+      "description": "福岡県朝倉市は、レベル4土砂災害危険警報が発表されたことを受けて、午前9時、市内の全域を対象に避難指示を出しました。 5段階の警戒レベルのうちレベル4にあたる情報で、危険な場所から全員避難するよう呼…",
+      "pub_date": "2026-12-06T09:26:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "イスラエル最大野党党首 6日にも「政権樹立可能」と報告か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86943",
+      "description": "イスラエルで次の連立政権の樹立に向けて最大野党のアイゼンコット党首がネタニヤフ政権を支えてきた宗教政党の取り込みを図るなか、現地メディアは、アイゼンコット氏が6日にも、政権を樹立できると大統領に報告す…",
+      "pub_date": "2026-12-06T08:29:39+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【配信中】広い範囲で大気不安定 各地の様子は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86994",
+      "description": "気象庁によりますと、日本海から東日本にのびる低気圧を伴った前線に向かって暖かく湿った空気が流れ込んでいる影響で、西日本と東日本では大気の状態が非常に不安定になっています。各地の様子を配信しています。",
+      "pub_date": "2026-12-06T10:27:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "裏金議員 パーティー再開が相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T21:40:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ドクさん 胎児性水俣病患者と対談",
+      "link": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T22:43:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "へたれガンダム度々受難 守る人々",
+      "link": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T22:37:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DOWNTOWN+生配信 松本が復帰",
+      "link": "https://news.yahoo.co.jp/pickup/6605186?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T23:03:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ファンモンの公演にDJケミカル氏",
+      "link": "https://news.yahoo.co.jp/pickup/6605183?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T23:00:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "15歳の渡辺大睦 スノボW杯初優勝",
+      "link": "https://news.yahoo.co.jp/pickup/6605189?source=rss",
+      "description": "",
+      "pub_date": "2026-12-05T23:54:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "九州-北陸 12月として異例の大雨",
+      "link": "https://news.yahoo.co.jp/pickup/6605194?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T07:45:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元少佐の銃殺刑を執行 アメリカ軍",
+      "link": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T08:03:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "飲食店オーナーを刺した疑い 逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605191?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T07:31:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "気球から落下し死亡 スタッフか",
+      "link": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T07:43:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "前橋市 クマに住民2人襲われけが",
+      "link": "https://news.yahoo.co.jp/pickup/6605197?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T08:01:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "条例違反の不動産広告 悩む自治体",
+      "link": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T08:19:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "上田綺世 PKで公式戦3戦連続得点",
+      "link": "https://news.yahoo.co.jp/pickup/6605200?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T08:17:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映画VIVANT 評価が二分する背景",
+      "link": "https://news.yahoo.co.jp/pickup/6605195?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T07:47:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米国防長官 日本の防衛費増額期待",
+      "link": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T08:32:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AKB再人気けん引 伊藤百花の1年",
+      "link": "https://news.yahoo.co.jp/pickup/6605207?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T09:15:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "建設や医療にAI重点導入 政府案",
+      "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T09:17:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T09:23:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元広陵中井氏 一時家から出られず",
+      "link": "https://news.yahoo.co.jp/pickup/6605209?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T09:38:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "西成の病院で看護師一斉退職 真相",
+      "link": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T10:32:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阿部慎之助氏 松井新監督に言及",
+      "link": "https://news.yahoo.co.jp/pickup/6605217?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T11:04:30+09:00"
+    }
+  ]
+}
