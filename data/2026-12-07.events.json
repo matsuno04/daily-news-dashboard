@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-07",
+  "matched_at": "2026-12-07T11:45:30.781558+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福岡 駐輪場刺殺事件 強盗殺人の疑いで再逮捕へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87406",
+          "description": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、現場から現金がなくなっていたことが捜査関係者への取材で分かりました。警察は、別の暴行事件で逮捕した49歳の容疑者が男性を殺害して現金を奪っ…",
+          "pub_date": "2026-12-07T05:38:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "福岡刺殺 凶器は事務所のハサミか",
+          "link": "https://news.yahoo.co.jp/pickup/6605316?source=rss",
+          "description": "",
+          "pub_date": "2026-12-07T08:08:26+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イスラエル最大野党党首 連立政権できると大統領に報告",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
+          "description": "イスラエルで大統領の要請を受けて、次の政権の樹立に向けた連立協議を行ってきた最大野党「ヤシャル」のアイゼンコット党首が6日、政権を樹立できることを大統領に報告しました。これを受けて近く議会で信任投票が…",
+          "pub_date": "2026-12-07T08:30:54+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イスラエル 新政権の樹立合意",
+          "link": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
+          "description": "",
+          "pub_date": "2026-12-07T06:14:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "前橋 緊急銃猟でクマ1頭を駆除 専門家「他自治体も対策を」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261206de87329",
+          "description": "前橋市の市街地に出没し、地下水路にいることが確認されていたクマが、6日地下水路から逃げ出し、その後、「緊急銃猟」で駆除されました。市はクマが逃げ出した経緯など一連の対応を検証することにしています。",
+          "pub_date": "2026-12-07T05:10:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "前橋市のクマ巡る対応 専門家指摘",
+          "link": "https://news.yahoo.co.jp/pickup/6605297?source=rss",
+          "description": "",
+          "pub_date": "2026-12-06T22:17:46+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "前線の影響で九州北部は大雨 土砂災害に厳重警戒を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de86923",
+      "description": "前線の影響で西日本には発達した雨雲が流れ込み、九州北部は大雨となっていて、熊本県では「レベル4土砂災害危険警報」が発表されている地域があります。気象庁は、土砂災害に厳重に警戒するよう呼びかけています。",
+      "pub_date": "2026-12-06T22:54:33+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル化学賞 そ※合さん ノーベル博物館でいすにサイン",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de87413",
+      "description": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三さんがノーベル博物館を訪れ、カフェのいすにサインする恒例の行事に参加しました。 【※「そ」は…",
+      "pub_date": "2026-12-07T05:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+      "description": "国会の会期末が5日後に迫る中、与党側は食料品の消費税減税関連法案の成立に全力を挙げ、引き続き野党に賛同を呼びかける方針です。これに対して野党側は法案を修正するよう求めるなど、与野党の隔たりは埋まってお…",
+      "pub_date": "2026-12-07T05:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de87372",
+      "description": "安全保障関連の3文書の改定で、与党と防衛省が防衛費そのものを十分に確保したいとする中、政府内では関連経費の対象を拡大することが検討されています。防衛費をめぐる政府・与党内の調整は今週、大詰めを迎える見…",
+      "pub_date": "2026-12-07T05:05:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
+      "description": "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を今週8日から開きます。金融市場では、インフレの再加速を抑えるため利上げを決めるとの見方が大勢を占めていて、会合の参加者が示す来年の政策金利…",
+      "pub_date": "2026-12-07T05:43:46+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "前線は8日にかけて停滞 午後から再び雨が強まるおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de87443",
+      "description": "前線の影響で、6日は九州北部を中心に大雨となりました。7日も広い範囲で大気の状態が不安定になっていて午後からは再び雨が強まる見込みです。前線は8日にかけて停滞する見込みで、大雨となった地域では土砂災害…",
+      "pub_date": "2026-12-07T06:24:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米 日本の防衛費規模に不満伝達",
+      "link": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T21:59:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "半導体対中密輸か 台湾NVIDIA社員",
+      "link": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T21:56:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "妻が事故 小泉進次郎氏「おわび」",
+      "link": "https://news.yahoo.co.jp/pickup/6605302?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T23:21:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "卓球混合団体W杯は銀 中国に完敗",
+      "link": "https://news.yahoo.co.jp/pickup/6605301?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T23:10:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "学童大会にヌートバー登場 大歓声",
+      "link": "https://news.yahoo.co.jp/pickup/6605298?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T22:42:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市内閣支持率55.5%に下落 JNN",
+      "link": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T23:09:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露兵70万人死亡推計 露外相認めず",
+      "link": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T22:20:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "神戸死亡ひき逃げ 降車も救助せず",
+      "link": "https://news.yahoo.co.jp/pickup/6605304?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T23:42:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "卓球混合団体W杯 日本は銀メダル",
+      "link": "https://news.yahoo.co.jp/pickup/6605303?source=rss",
+      "description": "",
+      "pub_date": "2026-12-06T23:29:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死亡ひき逃げ疑い 会社役員を逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605305?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T06:08:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「なりすまし」で血縁ない子出生",
+      "link": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T06:45:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "GACKTが五分刈り姿に 殺人犯役",
+      "link": "https://news.yahoo.co.jp/pickup/6605307?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T06:29:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "西日本中心に季節外れの大雨予想",
+      "link": "https://news.yahoo.co.jp/pickup/6605310?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T07:05:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "外交機密の管理 米英並みに厳格化",
+      "link": "https://news.yahoo.co.jp/pickup/6605313?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T07:35:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小4自由研究 珍しい天文現象発見",
+      "link": "https://news.yahoo.co.jp/pickup/6605317?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T07:58:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "楽天戦力外の伊藤光 引退を決意",
+      "link": "https://news.yahoo.co.jp/pickup/6605314?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T07:47:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マヂラブ野田 M-1会見のMC謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605311?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T07:28:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イオン熊本爆発 ガス遮断不作動か",
+      "link": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T08:10:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "トランプ氏 FRBに大幅利下げ要求",
+      "link": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T08:44:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "闇サイト「楽天会員情報」流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T08:46:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "クリステルさん事故 踏み間違いか",
+      "link": "https://news.yahoo.co.jp/pickup/6605325?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T09:22:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "制服に「パーカー」各地で導入",
+      "link": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T10:27:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DeNA 東に4年総額20億円規模提示",
+      "link": "https://news.yahoo.co.jp/pickup/6605327?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T09:33:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "モデル・藤井夏恋 第1子出産発表",
+      "link": "https://news.yahoo.co.jp/pickup/6605331?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T10:14:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世界の武器収益最高に 日本23%増",
+      "link": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T11:12:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "墜落機は別米機が誤って捕捉 米軍",
+      "link": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T07:53:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "海遊館でラッコ展示 規制の壁越え",
+      "link": "https://news.yahoo.co.jp/pickup/6605330?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T10:04:04+09:00"
+    }
+  ]
+}
