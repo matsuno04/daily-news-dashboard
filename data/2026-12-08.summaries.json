@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "summarized_at": "2026-12-08T11:33:57.698262+09:00",
+  "summarized_at": "2026-12-08T11:46:13.077842+09:00",
   "model": "claude-haiku-5-5",
   "summaries": [
     {
@@ -58,7 +58,7 @@
   ],
   "failed_event_ids": [],
   "usage": {
-    "input_tokens": 5362,
-    "output_tokens": 2404
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }
