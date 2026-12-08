@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-08",
+  "matched_at": "2026-12-08T11:33:51.761760+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "20代の陸自隊員「私的な訓練」参加後に死亡 長野県警が捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88075",
+          "description": "長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称したほかの隊員らとの集まりに参加し、その後、死亡していたことが分かりました。 暴行を受けた疑いがあり、警察が詳しい経緯を調べると…",
+          "pub_date": "2026-12-08T11:26:47+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "陸自隊員ら「私的訓練」3尉死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T07:07:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "消費税減税法案 国民 公明の賛同メド立たず無所属に働きかけも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261207de88022",
+          "description": "食料品の消費税減税関連法案をめぐって、自民党が、国民民主党や公明党に協力を求めているのに対し、両党は法案の修正などが必要だと主張し、賛同を得られるメドは立っていません。 与党側は、無所属議員などにも…",
+          "pub_date": "2026-12-08T04:57:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "消費減税関連法案 野党と隔たり",
+          "link": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T09:57:19+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「急に具合が悪くなる」 「ゴジラ-0.0」 米GG賞 候補作に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88072",
+          "description": "アメリカですぐれた映画やテレビ作品などに贈られるゴールデングローブ賞の各賞の候補が発表され、濱口竜介監督の「急に具合が悪くなる」がドラマ部門の作品賞などに、また、山崎貴監督の「ゴジラ-0.0」が興行成…",
+          "pub_date": "2026-12-08T07:27:24+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "濱口監督作Gグローブ賞5部門候補",
+          "link": "https://news.yahoo.co.jp/pickup/6605434?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T07:44:01+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米誌フォーブス「世界で最も影響力ある女性」1位に高市総理",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88107",
+          "description": "アメリカの経済誌フォーブスの「世界で最も影響力がある女性」の1位に高市総理大臣が選ばれました。ことし2月の衆議院選挙で圧勝し、「自らの強硬路線の信任を得た」などと評価しています。",
+          "pub_date": "2026-12-08T11:04:42+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米誌「パワフルな女性」高市氏1位",
+          "link": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T08:52:52+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "中国 上海市トップを張国清副首相が兼任 最高指導部入りか注目",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de88040",
+      "description": "中国の上海市トップが重大な規律違反の疑いなどで調査を受けていると伝えられていた問題で、国営の新華社通信は張国清副首相が上海市トップを兼任すると伝えました。このポストは習近平国家主席も務めたことがあり、…",
+      "pub_date": "2026-12-07T22:58:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "なでしこジャパンは世界5位 W杯の抽せんは「ポット1」に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de88019",
+      "description": "サッカー女子の最新の世界ランキングが発表され、日本代表「なでしこジャパン」は前回と変わらず5位でした。今月11日に行われるワールドカップブラジル大会の組み合わせ抽せんでは、ランキングの上位8チームが入…",
+      "pub_date": "2026-12-07T21:51:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "花王 パーム油の海外調達先めぐり 第三者機関調査受け見解公表",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de88041",
+      "description": "日用品大手の花王は、香港の投資ファンドが環境や人権上の問題を指摘していた原材料のパーム油などの海外の調達先について、第三者機関による調査結果を受けた見解を公表しました。",
+      "pub_date": "2026-12-07T23:42:14+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "そ※合さん会見「化学は非常に興味深い学問」若い世代にエール",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de88026",
+      "description": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学のそ※合憲三さんが、現地時間の7日、ノーベル財団が主催した記者会見に臨み、「化学はこれまでにない化合物を作り出すこ…",
+      "pub_date": "2026-12-08T05:57:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ICC締約国会議 制裁撤回などアメリカと対話行うグループ設置へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88089",
+      "description": "ICC＝国際刑事裁判所の締約国会議がオランダで開かれ、ICCを制裁の対象としたアメリカとの対話を行うグループを設けて、制裁の撤回を求めていく方針で一致しました。",
+      "pub_date": "2026-12-08T07:19:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88088",
+      "description": "ウクライナのゼレンスキー大統領は、訪問先のイギリスで「ロシアは戦場においてここ数年で最も弱い」と述べ、ウクライナ側が戦場で主導権を握りつつあると強調しました。",
+      "pub_date": "2026-12-08T06:55:53+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 駐輪場刺殺事件 クレカで刃物買えず 金に困った状況か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de88033",
+      "description": "福岡市の駅の駐輪場で管理人の70歳の男性が殺害され現金を奪われた事件で、容疑者が事件前、現場近くで刃物を買おうとしたものの、クレジットカードで購入できなかったことが警察への取材で分かりました。容疑者は…",
+      "pub_date": "2026-12-08T04:40:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "70歳以上窓口負担 3割負担対象拡大の方向 所得基準など焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261207de88024",
+      "description": "70歳以上の医療費の窓口負担の見直しをめぐり、自民・維新両党の実務者は、現役世代と同じ3割負担の対象を拡大する方向で検討を進めていて、3割負担を求める所得の基準をどの程度、引き下げるかが焦点となります…",
+      "pub_date": "2026-12-08T05:37:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アメリカ政府 AIを利用した暗号技術の研究に規制を検討か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88087",
+      "description": "アメリカのNSA＝国家安全保障局は、AIを使って暗号技術を研究する民間企業の研究者に資格の取得を義務づけるなど、新たな規制を検討しているとロイター通信が伝えました。",
+      "pub_date": "2026-12-08T07:36:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "10月家計調査 消費支出 前年同月比1.4％減 11か月連続で減少",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88104",
+      "description": "ことし10月に2人以上の世帯が消費に使った金額は、物価の変動を除いた実質で前の年の同じ月と比べて1.4％減少しました。減少は11か月連続で、総務省は、日々の支出を抑える一方で、旅行などには支出する、い…",
+      "pub_date": "2026-12-08T10:54:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "7-9月期GDP改定値 年率-0.8％ 速報値から下方修正",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88105",
+      "description": "内閣府が8日発表したことし7月から9月までのGDP＝国内総生産の改定値は、前の3か月と比べた実質の伸び率が年率に換算してマイナス0.8％となりました。 11月16日に発表された速報値のマイナス0.1…",
+      "pub_date": "2026-12-08T09:19:50+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "真珠湾攻撃85年で追悼式典 海上幕僚長が米海軍の招待で初出席",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88082",
+      "description": "太平洋戦争の発端となった旧日本軍の真珠湾攻撃から85年となり、ハワイの真珠湾に面した記念公園で、犠牲者を追悼する式典が開かれました。",
+      "pub_date": "2026-12-08T09:27:41+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城 山中で2人の遺体 女子高生の遺体遺棄疑いで容疑者再逮捕",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88140",
+      "description": "先月27日、宮城県の山中で女性2人が遺体で見つかった事件で、このうち横浜市の女子高校生を連れ去った疑いで逮捕されていた雄鹿真容疑者（34）について警察は女子高校生の遺体を遺棄した疑いで8日、再逮捕しま…",
+      "pub_date": "2026-12-08T11:02:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "2027年度の防衛費 10兆円超で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T23:05:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国に過剰納税 共同通信が認める",
+      "link": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T22:05:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "馬喰町駅事件 男に反省の言葉なく",
+      "link": "https://news.yahoo.co.jp/pickup/6605421?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T23:09:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "京都男児殺害 来年1/18に初公判",
+      "link": "https://news.yahoo.co.jp/pickup/6605412?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T21:59:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "万博バスを販売のEVMJ社 破産へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T23:21:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SB新入団の22選手 城島氏と握手",
+      "link": "https://news.yahoo.co.jp/pickup/6605416?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T22:40:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広島ついにFA獲得 転換点なるか",
+      "link": "https://news.yahoo.co.jp/pickup/6605414?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T22:24:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "還暦迎えた鈴木保奈美 老いに持論",
+      "link": "https://news.yahoo.co.jp/pickup/6605418?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T22:48:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "水量調査の大学生 川に転落し死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T23:29:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "永尾柚乃 緊張する本田望結に助言",
+      "link": "https://news.yahoo.co.jp/pickup/6605425?source=rss",
+      "description": "",
+      "pub_date": "2026-12-07T23:53:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都心の年間降水量 最多記録を更新",
+      "link": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T06:26:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "U17W杯 日本は2大会連続8強敗退",
+      "link": "https://news.yahoo.co.jp/pickup/6605426?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T06:12:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Snow Man宮舘 刑事ドラマ初挑戦",
+      "link": "https://news.yahoo.co.jp/pickup/6605430?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T07:21:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "分娩基本単価55万円の方針 厚労省",
+      "link": "https://news.yahoo.co.jp/pickup/6605431?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T07:32:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "免許情報 静岡県警が組対にも流用",
+      "link": "https://news.yahoo.co.jp/pickup/6605435?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T08:03:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米大統領 真珠湾攻撃「忘れない」",
+      "link": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T08:08:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ガザ豪雨 テント浸水など10万張り",
+      "link": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T08:16:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SNSで炎上の小園海斗 記者の思い",
+      "link": "https://news.yahoo.co.jp/pickup/6605442?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T09:04:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福原遥と本田響矢 恋人役で初共演",
+      "link": "https://news.yahoo.co.jp/pickup/6605437?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T08:28:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "長射程弾搭載の潜水艦 建造着手へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T10:08:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "10月の実質賃金 10カ月連続プラス",
+      "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T09:28:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「私的訓練」3尉の遺体は全身に傷",
+      "link": "https://news.yahoo.co.jp/pickup/6605441?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T09:31:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "≠ME新メンバー 元SKE48ら抜擢",
+      "link": "https://news.yahoo.co.jp/pickup/6605444?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T09:50:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "12月に6日連続で夏日を記録 那覇",
+      "link": "https://news.yahoo.co.jp/pickup/6605451?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T11:23:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「私的訓練」隊員死亡 防衛相言及",
+      "link": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T11:26:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "脱絶滅 遺伝子操作の動物計5頭に",
+      "link": "https://news.yahoo.co.jp/pickup/6605448?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T10:40:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロンドン中心部にバンクシー新作",
+      "link": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T10:38:55+09:00"
+    }
+  ]
+}
