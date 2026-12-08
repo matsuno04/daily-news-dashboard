@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "matched_at": "2026-12-08T11:46:07.026896+09:00",
+  "matched_at": "2026-12-08T21:46:02.055853+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -10,10 +10,10 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "20代の陸自隊員「私的な訓練」参加後に死亡 長野県警が捜査",
+          "title": "自衛隊 20代3等陸尉「私的な訓練」参加後に死亡 体に多数の傷",
           "link": "https://news.web.nhk/newsweb/na/nd-20261208de88075",
-          "description": "長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称したほかの隊員らとの集まりに参加し、その後、死亡していたことが分かりました。 暴行を受けた疑いがあり、警察が詳しい経緯を調べると…",
-          "pub_date": "2026-12-08T11:26:47+09:00"
+          "description": "長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称したほかの隊員らとの集まりに参加し、その後死亡していたことが分かりました。体にはむちや竹刀によるものとみられる多数の傷があり、警察…",
+          "pub_date": "2026-12-08T17:37:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -81,6 +81,166 @@
           "link": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
           "description": "",
           "pub_date": "2026-12-08T08:52:52+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "宮城 山中で2人遺体 容疑者再逮捕 専門家「SNSリスク具現化」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88140",
+          "description": "先月27日、宮城県の山中で女性2人が遺体で見つかった事件で、このうち横浜市の女子高校生を連れ去った疑いで逮捕されていた34歳の容疑者について警察は女子高校生の遺体を遺棄した疑いで8日、再逮捕しました。…",
+          "pub_date": "2026-12-08T18:27:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "宮城2遺体 1人遺棄疑いで男再逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6605457?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T11:36:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "小泉防衛相 妻の人身事故で被害者と家族に謝罪 救助に謝意",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88232",
+          "description": "小泉防衛大臣は妻の滝川クリステルさんが人身事故を起こしたことを受けて被害者と家族に謝罪するとともに、救助に当たった人たちに謝意を示しました。",
+          "pub_date": "2026-12-08T14:59:57+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "小泉防衛相 妻の事故を会見で陳謝",
+          "link": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T12:21:10+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "交番襲撃の元自衛官の差し戻しの裁判で主文後回し 富山地裁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88288",
+          "description": "8年前、富山市の交番で警察官を殺害し、奪った拳銃で近くにいた警備員を殺害したとして強盗殺人などの罪に問われた元自衛官の差し戻しの裁判で、富山地方裁判所は、冒頭で結論にあたる主文を述べず、理由の説明から…",
+          "pub_date": "2026-12-08T14:06:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "富山交番襲撃事件 判決主文後回し",
+          "link": "https://news.yahoo.co.jp/pickup/6605477?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T14:19:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "8年前の富山の交番襲撃2人殺害事件で死刑判決 30歳元自衛官に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88332",
+          "description": "8年前、富山市の交番で警察官を殺害し、奪った拳銃で近くにいた警備員を殺害したとして、強盗殺人などの罪に問われた、元自衛官の差し戻しの裁判で、富山地方裁判所は、死刑を言い渡しました。5年前の判決では殺人…",
+          "pub_date": "2026-12-08T18:40:10+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "富山交番襲撃差し戻し審 死刑判決",
+          "link": "https://news.yahoo.co.jp/pickup/6605481?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T15:00:15+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ロンドン中心部にバンクシー新作 マイケル・ケインさんを追悼",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88297",
+          "description": "鋭い社会風刺画で知られる正体不明のアーティスト、バンクシーが手がけた、イギリスを代表する俳優、マイケル・ケインさんを追悼する作品が、ロンドンの中心部に現れました。",
+          "pub_date": "2026-12-08T14:51:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ロンドン中心部にバンクシー新作",
+          "link": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T10:38:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "生後3か月の娘に暴行加え大けがさせたか 40歳父親を逮捕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88340",
+          "description": "都内の自宅で生後3か月の娘を赤ちゃん用のいすごと持ち上げ、上下に揺さぶるなどの暴行を加えて脳に大けがをさせたとして、40歳の父親が傷害の疑いで逮捕されたことが捜査関係者への取材で分かりました。",
+          "pub_date": "2026-12-08T15:09:57+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "3カ月の娘揺さぶり傷害疑い 逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6605468?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T12:34:18+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "JR東社長 馬喰町駅事件に「強い憤り」 ホームドア整備前倒しへ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88176",
+          "description": "JR東日本の喜勢陽一社長は会見で、先月JR馬喰町駅で女性が線路に突き落とされて死亡した事件について「強い憤りを覚えている」と述べました。そのうえで東京近郊を走る在来線の主要路線の駅で進めているホームド…",
+          "pub_date": "2026-12-08T17:10:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "馬喰町駅ドア設置「前倒し」JR東",
+          "link": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T17:59:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "広島からFA権行使の森下暢仁投手 ソフトバンクに移籍で会見",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88477",
+          "description": "プロ野球、広島からFA＝フリーエージェントの権利を行使した森下暢仁投手が、ソフトバンクに移籍することが発表されました。 森下投手は会見し、「日本一の投手陣がいるチームで成長したい」と決意を話しました。",
+          "pub_date": "2026-12-08T18:14:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "SB 広島からFAの森下暢仁を獲得",
+          "link": "https://news.yahoo.co.jp/pickup/6605460?source=rss",
+          "description": "",
+          "pub_date": "2026-12-08T12:03:39+09:00"
         }
       }
     }
@@ -172,10 +332,87 @@
     },
     {
       "source": "NHK",
-      "title": "宮城 山中で2人の遺体 女子高生の遺体遺棄疑いで容疑者再逮捕",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88140",
-      "description": "先月27日、宮城県の山中で女性2人が遺体で見つかった事件で、このうち横浜市の女子高校生を連れ去った疑いで逮捕されていた雄鹿真容疑者（34）について警察は女子高校生の遺体を遺棄した疑いで8日、再逮捕しま…",
-      "pub_date": "2026-12-08T11:02:00+09:00"
+      "title": "井林国交相「空港運用ただちに影響与えず」麻生コンクリ問題で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88193",
+      "description": "福岡県の麻生コンクリート工業の計画書と異なるセメントを使って製造した生コンクリートが、福岡空港の建設現場でも使われていたことについて、井林国土交通大臣は、使用された箇所は排水溝などで空港の運用にただち…",
+      "pub_date": "2026-12-08T12:03:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 駐輪場刺殺事件 奪った現金で逃走時にカーディガン購入か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88207",
+      "description": "福岡市の駐輪場で管理人の男性が殺害された事件で、強盗殺人の疑いで逮捕された容疑者が事件の直後、近くの商業施設でカーディガンなどを購入した際、現金で支払っていたことが警察への取材で分かりました。警察は、…",
+      "pub_date": "2026-12-08T11:57:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トランプ大統領 政府機関閉鎖なら日本も影響 民主党をけん制",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88274",
+      "description": "アメリカでは与野党の対立から予算案が成立せず、いまのつなぎ予算の期限が今月11日に迫っています。トランプ大統領は、新たなつなぎ予算を確保できず政府機関が閉鎖に追い込まれた場合、世界各地に駐留するアメリ…",
+      "pub_date": "2026-12-08T13:29:13+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“新築マンションの短期売買抑制を” 自民 税制調査会会合",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88293",
+      "description": "来年度の税制改正の論点となっている、新築マンションの投機目的の売買を抑制する税制措置について、自民党の税制調査会の会合で意見が交わされ、出席者からは取り引きの抑制を求める意見の一方、一定の配慮が必要だ…",
+      "pub_date": "2026-12-08T13:51:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88251",
+      "description": "東京メトロは、運転士の免許を持たない係員だけでも列車を運行できる新たな自動運転の導入を目指していて、8日、実証試験の様子を公開しました。",
+      "pub_date": "2026-12-08T14:08:53+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "藤井総務相“郵政と郵便の合併検討望ましい 必要な対応行う”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88306",
+      "description": "郵便事業の赤字が続き、郵便サービスの維持が課題となるなか、藤井総務大臣は郵政民営化委員会で行われている日本郵政と子会社の日本郵便の合併の議論について、総務省としては合併の検討を進めることは望ましいとし…",
+      "pub_date": "2026-12-08T14:31:14+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "沖縄 那覇 繁華街火事 延焼のおそれなくなる けが人情報なし",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88473",
+      "description": "8日午後、那覇市の繁華街で火事があり、消防が消火活動を続けています。警察や消防によりますと、午後6時すぎの時点で火の勢いはほぼおさまり、けが人や逃げ遅れの情報は入っていないということです。",
+      "pub_date": "2026-12-08T19:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88330",
+      "description": "著名な写真コンテストの入賞作品をめぐり、SNS上で「AIで生成したのではないか」といった声が相次ぐ異例の事態となり、主催者側は「AIではない」と説明しています。",
+      "pub_date": "2026-12-08T16:44:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 松尾県議 ハワイ訪問中ゴルフ「配慮足りず」返還の考え",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88515",
+      "description": "福岡県議会の海外活動でハワイを訪問した際に、藏内勇夫前議長らとともにゴルフを行っていた、自民党県議団の松尾統章議員は、「配慮が足りなかった」と述べ、不適正な公費の支出が確認されれば、返還する考えを示し…",
+      "pub_date": "2026-12-08T18:16:20+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88373",
+      "description": "「北海道・三陸沖後発地震注意情報」が初めて発表されることとなった青森県東方沖の地震の発生から8日で1年です。 東北の沖合では地震活動が続いていますが、専門家の解析では、プレート境界がゆっくりずれ動く「…",
+      "pub_date": "2026-12-08T17:24:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "小学校の授業で児童に「踏み絵」 岡山市教委が処分など検討",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88599",
+      "description": "先月、岡山市の小学校の授業で江戸時代の鎖国政策などを取り上げた際、教諭が教科書に載っていた「踏み絵」の写真をコピーした紙を児童に1人ずつ踏ませていたことが分かりました。市の教育委員会は「人権への配慮を…",
+      "pub_date": "2026-12-08T19:10:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡 駐輪場刺殺 事件前約1週間に母親から10万円以上振り込み",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88619",
+      "description": "福岡市の駐輪場で管理人の男性が殺害された事件で、強盗殺人の疑いで逮捕された容疑者が、事件までのおよそ1週間に母親から10万円以上の振り込みを受けていたことが、警察への取材で分かりました。事件当日の朝に…",
+      "pub_date": "2026-12-08T20:47:20+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -361,10 +598,262 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "ロンドン中心部にバンクシー新作",
-      "link": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
+      "title": "個人向け社債発行額 初3兆円超え",
+      "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
       "description": "",
-      "pub_date": "2026-12-08T10:38:55+09:00"
+      "pub_date": "2026-12-08T10:11:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "家系ラーメンアプリ 毎月赤字の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6605458?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T11:56:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大谷のアニメカード 1億円超落札",
+      "link": "https://news.yahoo.co.jp/pickup/6605453?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T11:43:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ミルク作り20秒 ベビーテック進化",
+      "link": "https://news.yahoo.co.jp/pickup/6605466?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T12:10:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シュワちゃん来日 サンタ姿で登場",
+      "link": "https://news.yahoo.co.jp/pickup/6605473?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T13:26:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "物価高倒産 初の年間1000件突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T13:51:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パルクローゼット 約960万件流出",
+      "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T14:14:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NY中国系移民殺害の罪で少年起訴",
+      "link": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T11:47:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "京都市バス二重価格へ 条例可決",
+      "link": "https://news.yahoo.co.jp/pickup/6605472?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T13:20:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "実写「笑ゥせぇるすまん」放送へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605474?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T13:50:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "最新宇宙望遠鏡の画像 NASA公開",
+      "link": "https://news.yahoo.co.jp/pickup/6605471?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T13:00:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "竹俣紅アナ 来年2月の退社を報告",
+      "link": "https://news.yahoo.co.jp/pickup/6605480?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T15:08:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「私的訓練」で死亡 陸幕長が言及",
+      "link": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T16:26:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "兵庫県職員の自己都合退職 急増",
+      "link": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T15:30:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "KARTE 情報流出2億件超す可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T15:59:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NewJeans 今後の活動巡り声明",
+      "link": "https://news.yahoo.co.jp/pickup/6605482?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T15:32:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "札幌市ごみ袋変更へ シマエナガ柄",
+      "link": "https://news.yahoo.co.jp/pickup/6605488?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T16:32:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛費巡る攻防 首相は「板挟み」",
+      "link": "https://news.yahoo.co.jp/pickup/6605486?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T16:24:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "交番襲撃死刑判決 被告は無言貫く",
+      "link": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T16:57:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マンション火災 4階から落ち重体",
+      "link": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T17:25:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シンプソンズ 20年ぶり新作映画",
+      "link": "https://news.yahoo.co.jp/pickup/6605489?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T16:45:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "特攻隊員の妹 米兵遺族に謝りたい",
+      "link": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T17:15:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都に税収偏在 隣接3県知事の訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6605479?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T15:10:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ゲームクリエイター 麻枝准氏死去",
+      "link": "https://news.yahoo.co.jp/pickup/6605494?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T17:32:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸尉死亡 精神力鍛える訓練と供述",
+      "link": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T19:18:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "6歳暴行死 獄中の母は取材中に涙",
+      "link": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T18:02:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "はなまるうどん関東1号店 閉店へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T18:51:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ドンキがコラボ募集 飲食店の利点",
+      "link": "https://news.yahoo.co.jp/pickup/6605495?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T18:05:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "9日一気に冬の寒さ 服装選び注意",
+      "link": "https://news.yahoo.co.jp/pickup/6605503?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T19:37:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "情報漏えいが前年の13倍 民間調査",
+      "link": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T18:03:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ピンク・レディー NHK紅白に出場",
+      "link": "https://news.yahoo.co.jp/pickup/6605509?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T20:21:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シュワちゃん金沢に 子どもと交流",
+      "link": "https://news.yahoo.co.jp/pickup/6605506?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T19:51:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "仏で同性婚 家裁の有効判断に喜び",
+      "link": "https://news.yahoo.co.jp/pickup/6605510?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T20:46:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マンション火災 4階から落ち死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605512?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T20:53:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ご当地Suicaを3県で導入へ JR東",
+      "link": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T19:36:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "麻枝准氏死去 ゲーム界の追悼の声",
+      "link": "https://news.yahoo.co.jp/pickup/6605507?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T20:19:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "クリステルさん 運転中の事故謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605513?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T21:09:13+09:00"
     }
   ]
 }
