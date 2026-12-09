@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-09",
+  "matched_at": "2026-12-09T11:46:07.044692+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北海道新聞記者の拘束不服申し立て モスクワの裁判所が却下",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261209de88725",
+          "description": "ロシアの治安機関に拘束されている北海道新聞の記者をめぐって、弁護士が記者の拘束と勾留に対する不服の申し立てを行いましたが、モスクワの裁判所はこれを却下しました。",
+          "pub_date": "2026-12-09T04:49:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "露拘束の記者の不服申し立て 棄却",
+          "link": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
+          "description": "",
+          "pub_date": "2026-12-09T06:38:21+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "皇后さま 63歳の誕生日",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88635",
+          "description": "皇后さまは9日、63歳の誕生日を迎えられました。",
+          "pub_date": "2026-12-09T00:02:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "皇后雅子さま63歳 被災地への思い",
+          "link": "https://news.yahoo.co.jp/pickup/6605532?source=rss",
+          "description": "",
+          "pub_date": "2026-12-09T06:25:58+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "広島 安佐南区 「拳銃で撃たれた」と通報 2人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261209de88760",
+          "description": "警察によりますと、9日午前9時すぎ、広島市安佐南区にある歯科医院で「拳銃で撃たれた」と通報がありました。 建物の中で2人が倒れていて、いずれも死亡が確認されたということです。 現場からは拳銃のよう…",
+          "pub_date": "2026-12-09T11:05:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "広島の歯科医院で発砲か 2人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6605558?source=rss",
+          "description": "",
+          "pub_date": "2026-12-09T11:00:59+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "共同通信20代記者が盗用・ねつ造で諭旨解雇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88678",
+      "description": "共同通信社は、新潟支局の20代の記者がほかの報道機関の記事を盗用したほか、取材相手の発言をねつ造していたとして、諭旨解雇の懲戒処分にしたと発表しました。",
+      "pub_date": "2026-12-08T22:42:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ドイツ東部州「極右」政党から州首相選出 第2次世界大戦後初",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88673",
+      "description": "ドイツ東部ザクセン・アンハルト州の議会で8日、州のトップにあたる首相を決める投票が行われ、一部の州で極右団体に認定されている政党「ドイツのための選択肢」のウルリヒ・ジークムント議員が賛成多数で首相に選…",
+      "pub_date": "2026-12-08T22:13:24+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "JR山手線で自動運転導入へ 2035年頃までに運転士なし目指す",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
+      "description": "JR東日本は、都内を走る山手線について、今後、自動運転の導入を進め、2035年ごろまでに、運転士なしでの運行を目指すと発表しました。 実現すれば、都市部の主要な路線では世界初だとしています。",
+      "pub_date": "2026-12-09T05:08:13+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡 「私的な訓練」後に自分で立つのが難しい状態に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88722",
+      "description": "長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、隊員は集まりのあと自分で立つのが難しい状態になっていたことがわかりました。このため松本駐屯…",
+      "pub_date": "2026-12-09T05:50:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル賞 そ※合さんが記念講演「生命の起源の謎の解明を」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88707",
+      "description": "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが「ノーベルレクチャー」と呼ばれる記念講演を行い、若手の研究者に向けて…",
+      "pub_date": "2026-12-09T06:24:07+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城 山中に女性2人の遺体 容疑者は遺棄した当日も勤務か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88742",
+      "description": "先月、宮城県の山中で女性2人が遺体で見つかった事件で、このうち、横浜市の女子高校生を遺棄した疑いで逮捕された34歳の容疑者が、遺体を遺棄したとみられる日もふだんどおり働いていたことが捜査関係者への取材…",
+      "pub_date": "2026-12-09T06:20:32+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "防衛費の財源 当面は増税せず見通しつける案 政府検討",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88698",
+      "description": "来年度からの防衛費の財源をめぐり、政府内では当面は増税をせず、税収の増加分や歳入・歳出改革などによって見通しをつけたうえで、さらに必要になれば改めて検討する案が出ています。防衛費をめぐって高市総理大臣…",
+      "pub_date": "2026-12-09T06:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88750",
+      "description": "日刊スポーツホールディングスは、日刊スポーツ新聞東京本社の新聞製作システムに障害が発生し、不正アクセスによるランサムウエアの被害が疑われると発表しました。日刊スポーツはほかの新聞社のテレビ・ラジオ番組…",
+      "pub_date": "2026-12-09T09:26:42+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88749",
+      "description": "アメリカ司法省は半導体大手エヌビディアの先端半導体を中国に不正輸出したなどとして、中国人の企業経営者らが起訴されたと明らかにしました。 エヌビディアのフアンCEOと親密な関係にあった女性が幹部を務め…",
+      "pub_date": "2026-12-09T09:56:50+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88753",
+      "description": "アメリカのAI新興企業アンソロピックの数学者が、難問の「ABC予想」をAIを使って証明したと主張しました。専門家による検証で認められれば歴史的な成果となります。",
+      "pub_date": "2026-12-09T10:07:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "名古屋市で住宅火災 男性1人が意識不明で搬送",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de88790",
+      "description": "9日午前、名古屋市千種区の住宅で火事があり、消防が消火活動を行っています。消防によりますと、現場から男性1人が意識がない状態で病院に搬送されたということです。",
+      "pub_date": "2026-12-09T11:02:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関文科相側 寄付金巡り記載不一致",
+      "link": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T22:30:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "立憲 民主改革に再結集呼びかけ",
+      "link": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T23:12:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露で拘束の記者 モニター越しに姿",
+      "link": "https://news.yahoo.co.jp/pickup/6605522?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T22:44:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "交番襲撃 死刑望まぬ妻と望んだ娘",
+      "link": "https://news.yahoo.co.jp/pickup/6605520?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T22:28:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世田谷殺害 長女が不審者巡り相談",
+      "link": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T22:25:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "授業で児童に「踏み絵」させる",
+      "link": "https://news.yahoo.co.jp/pickup/6605516?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T21:49:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T23:03:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ニパウイルス疑い2人死亡 インド",
+      "link": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T23:40:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "冬の夜注意 歩行者の「蒸発現象」",
+      "link": "https://news.yahoo.co.jp/pickup/6605523?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T22:52:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "PASMO Androidへの移行機能停止",
+      "link": "https://news.yahoo.co.jp/pickup/6605526?source=rss",
+      "description": "",
+      "pub_date": "2026-12-08T23:31:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「私的訓練」で陸尉死亡 遺族は涙",
+      "link": "https://news.yahoo.co.jp/pickup/6605535?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T07:05:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「ゲイ狩り」疑い 中高生4人逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T06:19:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "錣山部屋にトリリンガル15歳入門",
+      "link": "https://news.yahoo.co.jp/pickup/6605529?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T06:10:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "麻枝准氏死去 オタク心射抜く天才",
+      "link": "https://news.yahoo.co.jp/pickup/6605534?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T06:52:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フジ生田竜聖アナ退社へ フリーに",
+      "link": "https://news.yahoo.co.jp/pickup/6605528?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T06:04:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「65歳から高齢者」見直し提起へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T07:52:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都税収5千億円程度を地方に配分案",
+      "link": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T08:04:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "産休取得市長にボーナス満額 賛否",
+      "link": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T07:34:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "5秒で声盗まれ悪用 音声詐欺脅威",
+      "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T07:45:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "松本伊代とヒロミ 更年期乗り越え",
+      "link": "https://news.yahoo.co.jp/pickup/6605538?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T07:45:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "事業売却益 税8割繰り延べ容認へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T08:22:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸尉死亡 警察がむちと竹刀を押収",
+      "link": "https://news.yahoo.co.jp/pickup/6605546?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T09:04:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "子のXmasプレゼント交換 悩む親",
+      "link": "https://news.yahoo.co.jp/pickup/6605545?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T08:57:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アメコミのフランクミラー氏 死去",
+      "link": "https://news.yahoo.co.jp/pickup/6605544?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T08:39:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "消費減税 与党「逆転可決」の構え",
+      "link": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T08:26:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "横浜・織田翔希 年内に進路決断へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605547?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T09:25:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "出生数が増加 東京都独自支援の今",
+      "link": "https://news.yahoo.co.jp/pickup/6605552?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T10:12:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ファミマの靴下 なぜ47都道府県別",
+      "link": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T09:49:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イランGDP 1年で25%減ると米試算",
+      "link": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T10:24:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
+      "link": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T11:07:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "江東区に巨大DC計画 住民ら不安",
+      "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
+      "description": "",
+      "pub_date": "2026-12-09T10:40:19+09:00"
+    }
+  ]
+}
