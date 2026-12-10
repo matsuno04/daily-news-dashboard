@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "matched_at": "2026-12-10T11:45:46.078157+09:00",
+  "matched_at": "2026-12-10T12:37:10.624015+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -83,6 +83,86 @@
           "pub_date": "2026-12-10T09:56:25+09:00"
         }
       }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "広島 歯科医院で院長と患者死亡 銃創はそれぞれ1か所",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89457",
+          "description": "9日、広島市の歯科医院で院長と患者が死亡しているのが見つかった事件で、院長の胸と患者の頭に拳銃によるとみられる傷がそれぞれ1か所あったことが、捜査関係者への取材で分かりました。警察は、現場の状況などか…",
+          "pub_date": "2026-12-10T12:09:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "死亡の歯科院長 胸1発撃たれたか",
+          "link": "https://news.yahoo.co.jp/pickup/6605692?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T11:50:24+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "足利事件で再審無罪 菅家利和さん死去 80歳",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89448",
+          "description": "いわゆる足利事件の再審＝やり直しの裁判で無罪が確定した菅家利和さんが肺炎のため亡くなりました。 80歳でした。",
+          "pub_date": "2026-12-10T12:25:26+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "足利事件で無罪 菅家利和さん死去",
+          "link": "https://news.yahoo.co.jp/pickup/6605679?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T10:53:09+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89395",
+          "description": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…",
+          "pub_date": "2026-12-10T11:17:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "NVIDIAフアン氏 基本給年1ドルに",
+          "link": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T09:13:08+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "英ダイアナ元皇太子妃のドレス 過去最高額の約11億円で落札",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89439",
+          "description": "イギリスのダイアナ元皇太子妃の黒いドレスが競売にかけられ、日本円にしておよそ11億6000万円と、ドレスとしては過去最高額で落札されました。 当時の夫で、皇太子だったチャールズ国王が不倫を認めた直後…",
+          "pub_date": "2026-12-10T12:18:31+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ダイアナ元妃ドレス11億円 米競売",
+          "link": "https://news.yahoo.co.jp/pickup/6605660?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T08:09:28+09:00"
+        }
+      }
     }
   ],
   "unmatched": [
@@ -127,6 +207,20 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261210de89360",
       "description": "企業の間で取り引きされるモノの価格を示す先月の企業物価指数は去年の同じ月と比べて7.7％上昇しました。 伸び率は前の月より0.3ポイント拡大していて、中東情勢の影響による石油関連製品の値上がりを反映し…",
       "pub_date": "2026-12-10T09:23:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡“病院に行きたくないと言われた”と参加者が説明",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89460",
+      "description": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと、死亡した事件で、ほかの参加者が「隊員から、家族に訓練参加を反対されているため病院に行きたくないと言われた」と話していることがわかり…",
+      "pub_date": "2026-12-10T12:00:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル賞授賞式 化学賞のそ※合さん出席へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261209de89314",
+      "description": "ことしのノーベル賞の授賞式が現地時間の10日にスウェーデンのストックホルムで行われ、化学賞を受賞する東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんにスウェーデンの国王から記念のメダルと賞状が…",
+      "pub_date": "2026-12-10T07:13:52+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -207,24 +301,10 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "ダイアナ元妃ドレス11億円 米競売",
-      "link": "https://news.yahoo.co.jp/pickup/6605660?source=rss",
-      "description": "",
-      "pub_date": "2026-12-10T08:09:28+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "福岡県議会の視察 行程表改ざんか",
       "link": "https://news.yahoo.co.jp/pickup/6605664?source=rss",
       "description": "",
       "pub_date": "2026-12-10T08:37:26+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "NVIDIAフアン氏 基本給年1ドルに",
-      "link": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
-      "description": "",
-      "pub_date": "2026-12-10T09:13:08+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -253,6 +333,48 @@
       "link": "https://news.yahoo.co.jp/pickup/6605674?source=rss",
       "description": "",
       "pub_date": "2026-12-10T10:10:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "拘束記者の母「とてもショック」",
+      "link": "https://news.yahoo.co.jp/pickup/6605678?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T10:44:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "巨額汚職で異例の死刑執行 中国",
+      "link": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T11:32:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "スギ薬局の課長が死亡 労災認定",
+      "link": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T11:54:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「スクイーズ」巡る事故 注意喚起",
+      "link": "https://news.yahoo.co.jp/pickup/6605687?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T12:09:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "銀杏BOYZ 当日に出演見合わせ",
+      "link": "https://news.yahoo.co.jp/pickup/6605694?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T12:13:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "人気YouTuberまあたそ 活動休止",
+      "link": "https://news.yahoo.co.jp/pickup/6605688?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T11:48:15+09:00"
     }
   ]
 }
