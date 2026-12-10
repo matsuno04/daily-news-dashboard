@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "matched_at": "2026-12-10T12:37:10.624015+09:00",
+  "matched_at": "2026-12-10T21:45:46.703319+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -93,7 +93,7 @@
           "title": "広島 歯科医院で院長と患者死亡 銃創はそれぞれ1か所",
           "link": "https://news.web.nhk/newsweb/na/nd-20261210de89457",
           "description": "9日、広島市の歯科医院で院長と患者が死亡しているのが見つかった事件で、院長の胸と患者の頭に拳銃によるとみられる傷がそれぞれ1か所あったことが、捜査関係者への取材で分かりました。警察は、現場の状況などか…",
-          "pub_date": "2026-12-10T12:09:13+09:00"
+          "pub_date": "2026-12-10T13:29:05+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -112,8 +112,8 @@
           "source": "NHK",
           "title": "足利事件で再審無罪 菅家利和さん死去 80歳",
           "link": "https://news.web.nhk/newsweb/na/nd-20261210de89448",
-          "description": "いわゆる足利事件の再審＝やり直しの裁判で無罪が確定した菅家利和さんが肺炎のため亡くなりました。 80歳でした。",
-          "pub_date": "2026-12-10T12:25:26+09:00"
+          "description": "いわゆる足利事件の再審＝やり直しの裁判で無罪が確定したえん罪被害者の菅家利和さんが肺炎のため亡くなりました。 80歳でした。",
+          "pub_date": "2026-12-10T12:25:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -153,7 +153,7 @@
           "title": "英ダイアナ元皇太子妃のドレス 過去最高額の約11億円で落札",
           "link": "https://news.web.nhk/newsweb/na/nd-20261210de89439",
           "description": "イギリスのダイアナ元皇太子妃の黒いドレスが競売にかけられ、日本円にしておよそ11億6000万円と、ドレスとしては過去最高額で落札されました。 当時の夫で、皇太子だったチャールズ国王が不倫を認めた直後…",
-          "pub_date": "2026-12-10T12:18:31+09:00"
+          "pub_date": "2026-12-10T12:18:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -161,6 +161,126 @@
           "link": "https://news.yahoo.co.jp/pickup/6605660?source=rss",
           "description": "",
           "pub_date": "2026-12-10T08:09:28+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「スクイーズ」加熱によるやけど 消費者庁が注意呼びかけ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89506",
+          "description": "柔らかい触感で、海外でも人気を集めている製品「スクイーズ」を、子どもが誤った使い方をして、やけどをするなどの事故が起きていることがわかり、消費者庁が10日、注意を呼びかけました。",
+          "pub_date": "2026-12-10T12:48:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "「スクイーズ」巡る事故 注意喚起",
+          "link": "https://news.yahoo.co.jp/pickup/6605687?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T12:09:07+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北朝鮮が弾道ミサイルの可能性があるもの発射 防衛省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89623",
+          "description": "防衛省は北朝鮮から弾道ミサイルの可能性があるものが発射されたと発表しました。 日本への影響がないか情報の収集を進めています。",
+          "pub_date": "2026-12-10T16:11:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "北朝鮮が弾道ミサイルを発射か",
+          "link": "https://news.yahoo.co.jp/pickup/6605721?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T16:17:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "青山学院大 原晋監督が来月の箱根駅伝を最後に退任へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89619",
+          "description": "正月の箱根駅伝で9回の総合優勝を果たすなど青山学院大の陸上競技部で黄金時代を築いた原晋監督が来月の箱根駅伝を最後に退任する意向を明らかにしました。",
+          "pub_date": "2026-12-10T19:01:40+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "青学大の原監督 来年箱根で退任へ",
+          "link": "https://news.yahoo.co.jp/pickup/6605717?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T15:56:41+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "100歳 要介護5の母親殺害 80歳息子に拘禁刑5年求刑 【詳しく】",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89442",
+          "description": "去年、東京 町田市の住宅で同居していた100歳の母親を殺害した罪に問われている80歳の息子の裁判員裁判で、検察は拘禁刑5年を求刑しました。これに対し、弁護側は、長年の介護による負担を考慮すべきだとして…",
+          "pub_date": "2026-12-10T20:04:55+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "100歳母を殺害の罪 拘禁刑5年求刑",
+          "link": "https://news.yahoo.co.jp/pickup/6605730?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T17:08:08+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福岡県議会 金銭授受問題 「百条委員会」で初の証人尋問",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89733",
+          "description": "福岡県議会の正副議長ポストをめぐる金銭授受問題で、県議会の「百条委員会」の証人尋問が初めて行われました。議員辞職した中尾正幸前副議長は、金銭の授受はなかったと改めて否定する一方で「議長になるためにはい…",
+          "pub_date": "2026-12-10T19:20:11+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "福岡前副議長 金銭授受改めて否定",
+          "link": "https://news.yahoo.co.jp/pickup/6605714?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T15:45:35+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "エルニーニョ現象 過去最大の強さ更新 一時的に大雪のおそれも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261210de89415",
+          "description": "異常気象の要因の一つとされる「エルニーニョ現象」について、気象庁は、監視している南米・ペルー沖の海面水温が平年よりも高くなり、11月はその差が4.6度となって、過去最大の記録を更新したと発表しました。…",
+          "pub_date": "2026-12-10T19:53:14+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "エルニーニョ 過去最大さらに更新",
+          "link": "https://news.yahoo.co.jp/pickup/6605727?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T16:55:16+09:00"
         }
       }
     }
@@ -221,6 +341,69 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261209de89314",
       "description": "ことしのノーベル賞の授賞式が現地時間の10日にスウェーデンのストックホルムで行われ、化学賞を受賞する東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんにスウェーデンの国王から記念のメダルと賞状が…",
       "pub_date": "2026-12-10T07:13:52+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "食料品の消費税減税法案 あす高市首相に質疑で与野党 正式合意",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
+      "description": "食料品の消費税減税関連法案を審議する参議院の特別委員会は理事懇談会を開き、11日に高市総理大臣に出席を求めて質疑を行うことで与野党が正式に合意しました。 一方、与党側が11日のうちに採決したいと提案…",
+      "pub_date": "2026-12-10T17:55:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "あす参院本会議で昨年度決算質疑で合意 高市首相と全閣僚出席",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89588",
+      "description": "参議院議院運営委員会は理事会を開き、11日に参議院本会議を開き、高市総理大臣とすべての閣僚が出席して、昨年度決算の概要の報告と質疑を行うことで与野党が正式に合意しました。",
+      "pub_date": "2026-12-10T15:26:13+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "出光興産のカーシェアに不正アクセス 氏名など個人情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89574",
+      "description": "石油元売り大手の出光興産は、運営するカーシェアサービスのシステムに不正アクセスを受け、2997件の個人情報が漏えいしたと発表しました。",
+      "pub_date": "2026-12-10T15:10:33+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安全保障3文書の有識者会議 11日に報告書とりまとめへ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89435",
+      "description": "安全保障関連の3文書の改定に向けて、政府の有識者会議は、11日に報告書をとりまとめる方向で調整しています。 防衛費をめぐっては、国債の発行を前提とせず歳出改革などを行って財源の確保を図り、国民の負担…",
+      "pub_date": "2026-12-10T21:11:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89778",
+      "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、ほかの隊員らが今回の「私的な訓練」では頭に袋をかぶせて尋問に耐える訓練が行われていたと話していること…",
+      "pub_date": "2026-12-10T18:33:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "学研に不正アクセス 未成年者含む個人情報のべ約260万件漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89786",
+      "description": "学研ホールディングスは、子会社が運営するポータルサイトが不正アクセスを受け、未成年者を含む利用者の個人情報が、のべでおよそ260万件漏えいしたと発表しました。",
+      "pub_date": "2026-12-10T19:00:13+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "広島 歯科医院で院長と患者死亡 受け付け後診察室で事件か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89722",
+      "description": "9日、広島市の歯科医院で院長と患者が死亡しているのが見つかった事件で、患者は、予約せずに訪れて受け付けを済ませたあと、診察室で院長と2人になったところで拳銃で撃って殺害し、その後、自殺したとみられるこ…",
+      "pub_date": "2026-12-10T19:54:46+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル賞 まもなく授賞式 化学賞受賞のそ※合憲三さんが出席",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89724",
+      "description": "ことしのノーベル賞の授賞式が、現地時間の10日、日本時間の11日午前0時からスウェーデンのストックホルムで行われ、化学賞を受賞する東京理科大学栄誉教授のそ※合憲三さんに、スウェーデンの国王からメダルと…",
+      "pub_date": "2026-12-10T18:48:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フィギュアGPファイナル 男子シングル 三浦佳生は5位発進",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89829",
+      "description": "フィギュアスケートのグランプリファイナルが中国で開幕し、男子シングル前半のショートプログラムが行われ、日本勢で唯一の出場となった三浦佳生選手はジャンプでミスが相次ぎ、82.50で5位発進となりました。…",
+      "pub_date": "2026-12-10T20:48:24+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -357,13 +540,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "「スクイーズ」巡る事故 注意喚起",
-      "link": "https://news.yahoo.co.jp/pickup/6605687?source=rss",
-      "description": "",
-      "pub_date": "2026-12-10T12:09:07+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "銀杏BOYZ 当日に出演見合わせ",
       "link": "https://news.yahoo.co.jp/pickup/6605694?source=rss",
       "description": "",
@@ -375,6 +551,258 @@
       "link": "https://news.yahoo.co.jp/pickup/6605688?source=rss",
       "description": "",
       "pub_date": "2026-12-10T11:48:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ウ大統領は恩知らずな発言 米長官",
+      "link": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T12:17:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世界EV販売台数 11月は今年最高",
+      "link": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T11:55:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "国家公務員にボーナス 平均78万円",
+      "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T12:41:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "盗用や暴力 不祥事相次ぐ共同通信",
+      "link": "https://news.yahoo.co.jp/pickup/6605699?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T12:56:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「М-1審査員への審査」年々激化",
+      "link": "https://news.yahoo.co.jp/pickup/6605700?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T13:07:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮崎県知事選告示 3人が立候補",
+      "link": "https://news.yahoo.co.jp/pickup/6605696?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T12:28:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "積水ハウス 9年ぶりに社長交代へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605705?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T13:43:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "支援「480万円の壁」なぜ不公平感",
+      "link": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T14:03:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "K-POPハマる若者 背景に韓国政策",
+      "link": "https://news.yahoo.co.jp/pickup/6605704?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T13:51:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "西武・渡部聖弥 一般女性と結婚",
+      "link": "https://news.yahoo.co.jp/pickup/6605708?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T14:20:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日村勇紀 段階的な活動再開目指す",
+      "link": "https://news.yahoo.co.jp/pickup/6605707?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T14:07:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イスラエル新政権発足秒読み 焦点",
+      "link": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T13:41:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北にたばこ不正輸出疑い 書類送検",
+      "link": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T15:03:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中谷潤人 来年2月にカルデナス戦",
+      "link": "https://news.yahoo.co.jp/pickup/6605710?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T14:50:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "雛形あきこ 野田義治氏の葬儀で涙",
+      "link": "https://news.yahoo.co.jp/pickup/6605713?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T15:33:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北発射のミサイルはすでに落下か",
+      "link": "https://news.yahoo.co.jp/pickup/6605726?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T16:43:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広島発砲 医院側がトラブル説明",
+      "link": "https://news.yahoo.co.jp/pickup/6605722?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T16:28:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "原監督 最後は「羽ばたけ大作戦」",
+      "link": "https://news.yahoo.co.jp/pickup/6605729?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:21:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北発射のミサイルEEZ外に落下か",
+      "link": "https://news.yahoo.co.jp/pickup/6605745?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T18:25:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "犯罪被害給付金 性差解消し増額へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605720?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T16:19:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ホンダ N-BOXなど1万台リコール",
+      "link": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T18:23:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "飲むどん兵衛の活用法 日清も驚き",
+      "link": "https://news.yahoo.co.jp/pickup/6605733?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:40:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "池の底からコナン 本物のセル画か",
+      "link": "https://news.yahoo.co.jp/pickup/6605737?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:47:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "青学・原監督退任へ 今後は相談役",
+      "link": "https://news.yahoo.co.jp/pickup/6605742?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:53:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "吉井和哉 喉頭がん経て生じた変化",
+      "link": "https://news.yahoo.co.jp/pickup/6605743?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:49:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北 10日も2発以上ミサイル発射か",
+      "link": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T19:06:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "デジタルユーロ導入へEU政治合意",
+      "link": "https://news.yahoo.co.jp/pickup/6605728?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:02:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "くら寿司純利益 前年度から49%減",
+      "link": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T18:40:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "金明輝氏の指導者ライセンス失効",
+      "link": "https://news.yahoo.co.jp/pickup/6605750?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T19:20:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "青学・原監督退任へ みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6605735?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T19:17:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北九州中3殺傷2年 遺族がコメント",
+      "link": "https://news.yahoo.co.jp/pickup/6605752?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T19:46:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "青森の高3行方不明 母親が心境",
+      "link": "https://news.yahoo.co.jp/pickup/6605753?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T19:54:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北村総一朗さん死去 膵臓がん解説",
+      "link": "https://news.yahoo.co.jp/pickup/6605734?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T17:48:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北村総一朗さん死去 膵臓がんとは",
+      "link": "https://news.yahoo.co.jp/pickup/6605756?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T20:26:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "オタフク 天かす167万個自主回収",
+      "link": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T19:33:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "有馬 ダノンデサイル歴代最多得票",
+      "link": "https://news.yahoo.co.jp/pickup/6605759?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T21:05:34+09:00"
     }
   ]
 }
