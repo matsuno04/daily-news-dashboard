@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "matched_at": "2026-12-11T11:45:45.624706+09:00",
+  "matched_at": "2026-12-11T15:08:41.567577+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -112,8 +112,8 @@
           "source": "NHK",
           "title": "サントリー システム障害はサイバー攻撃 きょうは出荷できず",
           "link": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
-          "description": "10日からグループの商品の出荷管理システムで障害が発生しているサントリーホールディングスは、システムの障害がサイバー攻撃によるものだと明らかにしました。 会社によりますと、この影響で11日は酒類や食…",
-          "pub_date": "2026-12-11T09:53:00+09:00"
+          "description": "10日からグループの商品の出荷管理システムで障害が発生しているサントリーホールディングスは、システム障害がサイバー攻撃によるものだと明らかにしました。この影響で、11日は酒類や清涼飲料の出荷作業ができ…",
+          "pub_date": "2026-12-11T11:58:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -130,10 +130,30 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "コカイン密輸疑い ペルー国籍容疑者逮捕 7億8000万円相当押収",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89953",
+          "description": "羽田空港で、スーツケースに隠されたコカインの粉末32キロ余り、末端の密売価格でおよそ7億8000万円相当が押収されたことが警視庁への取材で分かりました。警視庁などはペルー国籍の38歳の容疑者を逮捕し、…",
+          "pub_date": "2026-12-11T10:54:08+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "コカイン32.8キロ密輸疑い 男逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6605831?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T12:59:54+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "宮城 山中で女性2人遺体 身元不明の1人は静岡県の大学生と判明",
           "link": "https://news.web.nhk/newsweb/na/nd-20261211de89960",
-          "description": "先月、宮城県七ヶ宿町の山中で横浜市の高校1年の女子生徒ら女性2人が遺体で見つかった事件で、警察によりますと身元が分かっていなかったもう1人の女性は静岡県掛川市の19歳の大学1年生と確認されたということ…",
-          "pub_date": "2026-12-11T11:04:24+09:00"
+          "description": "先月、宮城県の山中で横浜市の高校1年の女子生徒ら女性2人が遺体で見つかった事件で、身元が分かっていなかったもう1人の女性は静岡県の19歳の大学1年生と分かりました。警察は横浜市の女子生徒の遺体を遺棄し…",
+          "pub_date": "2026-12-11T11:54:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -141,6 +161,46 @@
           "link": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
           "description": "",
           "pub_date": "2026-12-11T11:09:27+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大分発の3人乗り小型機 九州四国沖で連絡取れず 訓練で飛行か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90024",
+          "description": "11日午前、パイロットの訓練のため3人を乗せた小型機が、大分空港を離陸したあと九州と四国の間の沖合で連絡が取れなくなり、海上保安庁などが捜索にあたっています。",
+          "pub_date": "2026-12-11T13:49:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "大分空港離陸の小型機 消息絶つ",
+          "link": "https://news.yahoo.co.jp/pickup/6605827?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T12:01:28+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福岡県 知事ら県執行部の海外活動でも不適正な経理処理4件判明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90102",
+          "description": "福岡県は、知事ら県執行部が実施した4件の海外活動で、本来、個人で負担すべき飲食費の一部を通訳などの業務委託費に計上したり、宿泊費の一部を航空券代に上乗せしたりするなどの不適正な経理処理があったと発表し…",
+          "pub_date": "2026-12-11T13:26:46+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "福岡 副知事ら海外視察でも水増し",
+          "link": "https://news.yahoo.co.jp/pickup/6605812?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T10:58:18+09:00"
         }
       }
     }
@@ -204,10 +264,10 @@
     },
     {
       "source": "NHK",
-      "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
+      "title": "食料品の消費税減税法案 午後の採決でぎりぎりの調整続く",
       "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
-      "description": "国会は、会期末を12日に控え、与党側が11日に参議院の特別委員会と本会議で食料品の消費税減税関連法案の採決をしたいとしているのに対し、野党側は応じない姿勢を崩しておらず、ぎりぎりの調整が続いています。…",
-      "pub_date": "2026-12-11T07:15:05+09:00"
+      "description": "国会の会期末を12日に控え、与党側は午後、参議院の特別委員会と本会議で食料品の消費税減税関連法案を採決したい考えです。 これに対して、野党側は、審議が尽くされていないなどとして応じない姿勢を崩しておら…",
+      "pub_date": "2026-12-11T12:47:03+09:00"
     },
     {
       "source": "NHK",
@@ -218,10 +278,38 @@
     },
     {
       "source": "NHK",
-      "title": "コカイン密輸疑い ペルー国籍容疑者逮捕 7億8000万円相当押収",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89953",
-      "description": "羽田空港で、スーツケースに隠されたコカインの粉末32キロ余り、末端の密売価格でおよそ7億8000万円相当が押収されたことが警視庁への取材で分かりました。警視庁などはペルー国籍の38歳の容疑者を逮捕し、…",
-      "pub_date": "2026-12-11T10:54:08+09:00"
+      "title": "首相“防衛費 財源の議論進める”“関大臣は引き続き職務に\"",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89962",
+      "description": "高市総理大臣は、参議院本会議で、安全保障関連の3文書改定で焦点の1つとなる防衛費について、必要な積み上げを行っているとした上で、財源のあり方の議論も進める考えを示しました。また、政治資金パーティーをめ…",
+      "pub_date": "2026-12-11T13:20:08+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "エヌビディア フアンCEO“半導体の所在把握など対策強化する”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89968",
+      "description": "アメリカの半導体大手「エヌビディア」の先端半導体が中国に不正に流出した疑惑を受け、会社は、一部の顧客に提供する半導体の所有権を会社側が保持し所在や利用者を常に把握するなど対策を強化すると明らかにしまし…",
+      "pub_date": "2026-12-11T11:30:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "小泉防衛相 陸自隊員死亡事件受け 実態把握を陸幕長に指示",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90086",
+      "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は、ほかにも同じような活動に参加したくないにもかかわらず断れないでいる自衛隊員がい…",
+      "pub_date": "2026-12-11T13:52:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "非核三原則“考え方”明記に否定的意見 自民 安保調査会",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90006",
+      "description": "安全保障関連の3文書の改定に向けて自民党の安全保障調査会が幹部会合を開き、非核三原則の扱いなどをめぐって意見を交わしました。出席した議員からは「持ち込ませず」をめぐる政府の考え方を3文書に明記すること…",
+      "pub_date": "2026-12-11T14:21:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アイゼンコット新首相“ガザ和平計画を尊重し完全に実施する”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
+      "description": "イスラエルの新しい首相に就任したアイゼンコット氏は、議会演説で、ネタニヤフ前政権のもと実施が遅れていたガザ地区の和平計画について「尊重し完全な実施に向けて取り組む」と述べ、政権交代によってガザ地区の深…",
+      "pub_date": "2026-12-11T12:18:00+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -379,10 +467,66 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "福岡 副知事ら海外視察でも水増し",
-      "link": "https://news.yahoo.co.jp/pickup/6605812?source=rss",
+      "title": "米大統領 イスラエル新首相に祝意",
+      "link": "https://news.yahoo.co.jp/pickup/6605810?source=rss",
       "description": "",
-      "pub_date": "2026-12-11T10:58:18+09:00"
+      "pub_date": "2026-12-11T10:21:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸尉死亡 検視要請で事件発覚",
+      "link": "https://news.yahoo.co.jp/pickup/6605816?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T11:32:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "生徒が暴力 教師1人退職5人休養",
+      "link": "https://news.yahoo.co.jp/pickup/6605826?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T12:14:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「おばさん」忘年会で受けた暴言",
+      "link": "https://news.yahoo.co.jp/pickup/6605815?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T11:34:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "正気でない トランプ氏がFRB批判",
+      "link": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T11:52:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "風俗店性交で妊娠 言えず2度出産",
+      "link": "https://news.yahoo.co.jp/pickup/6605829?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T12:39:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "頭に袋かぶせ尋問に耐える訓練か",
+      "link": "https://news.yahoo.co.jp/pickup/6605838?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T14:11:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国車輸出 初の1000万台突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T09:08:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "くら寿司苦戦 回転寿司2強時代か",
+      "link": "https://news.yahoo.co.jp/pickup/6605839?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T14:23:13+09:00"
     }
   ]
 }
