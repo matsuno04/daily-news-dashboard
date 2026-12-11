@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-11",
+  "matched_at": "2026-12-11T11:45:45.624706+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ノーベル賞授賞式 そ※合憲三さんにメダル授与",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
+          "description": "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王から記念のメダルと賞状を受け取りました。 ※…",
+          "pub_date": "2026-12-11T09:17:05+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "硤合さん メダル授与に「感激」",
+          "link": "https://news.yahoo.co.jp/pickup/6605786?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T07:39:20+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イスラエル議会が新政権を信任 ネタニヤフ首相退任",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
+          "description": "イスラエルの議会は10日、最大野党のアイゼンコット党首を首相とする新政権の信任投票を行い、賛成多数で信任しました。新政権はただちに発足し、中東情勢に大きな影響を与えてきたネタニヤフ首相は退任しました。",
+          "pub_date": "2026-12-11T10:29:29+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イスラエル ネタニヤフ氏が退陣",
+          "link": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T06:14:29+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "防衛費60兆円台後半 2031年度にGDP3％程度の案を軸に調整",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
+          "description": "安全保障関連の3文書の改定で、政府は、来年度からの5年間の防衛費を60兆円台後半とし、安全保障関連経費をあわせた総額の水準を2031年度にGDPの3％程度とする案を軸に調整に入りました。防衛費のあり方…",
+          "pub_date": "2026-12-11T07:26:37+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "安保関連費5年総額80兆円超 調整",
+          "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
+          "description": "",
+          "pub_date": "2026-12-10T23:37:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米タイム誌「ことしの人」にアンソロピックのアモデイCEO",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
+          "description": "アメリカの雑誌「タイム」は、世界に最も影響を与えた「ことしの人」に、AI開発企業「アンソロピック」のCEO、ダリオ・アモデイ氏を選びました。",
+          "pub_date": "2026-12-11T07:57:04+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米誌・今年の人 AnthropicのCEO",
+          "link": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T08:05:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "日経平均株価 一時2000円以上値下がり NY市場の下落受け",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+          "description": "11日の東京株式市場、取引開始直後から売り注文が広がり、日経平均株価は一時2000円以上、値下がりしています。 10日のニューヨーク株式市場で、AI向けのデータセンターを手がける企業が資金調達の遅れ…",
+          "pub_date": "2026-12-11T09:21:53+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日経平均株価 一時2000円超下落",
+          "link": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T09:21:36+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "サントリー システム障害はサイバー攻撃 きょうは出荷できず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
+          "description": "10日からグループの商品の出荷管理システムで障害が発生しているサントリーホールディングスは、システムの障害がサイバー攻撃によるものだと明らかにしました。 会社によりますと、この影響で11日は酒類や食…",
+          "pub_date": "2026-12-11T09:53:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "サントリー障害 11日出荷業務停止",
+          "link": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T10:26:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "宮城 山中で女性2人遺体 身元不明の1人は静岡県の大学生と判明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89960",
+          "description": "先月、宮城県七ヶ宿町の山中で横浜市の高校1年の女子生徒ら女性2人が遺体で見つかった事件で、警察によりますと身元が分かっていなかったもう1人の女性は静岡県掛川市の19歳の大学1年生と確認されたということ…",
+          "pub_date": "2026-12-11T11:04:24+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "宮城2遺体 もう1人は19歳大学生",
+          "link": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T11:09:27+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "フィギュアGPファイナル 女子シングルSP 島田トップ 中井２位",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89829",
+      "description": "フィギュアスケートのグランプリファイナルが10日、中国で開幕し、女子シングル前半のショートプログラムでは、シニア1年目で初出場の島田麻央選手が今シーズンの世界最高得点をマークしてトップに立ちました。 …",
+      "pub_date": "2026-12-10T22:49:38+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "兵庫 淡路 ブランドふぐ偽装事件で店主を略式起訴 母親不起訴",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89860",
+      "description": "兵庫県淡路市の懐石料理店で地域ブランドのふぐと偽って認定されていない養殖ふぐを客に提供したとして逮捕された51歳の店主について、検察は10日までに不正競争防止法違反の罪で略式起訴しました。 ともに逮…",
+      "pub_date": "2026-12-10T22:24:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米消費者物価指数 上昇率3.7％ 市場予想どおり",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89884",
+      "description": "為替相場や株価に影響を及ぼすアメリカの消費者物価指数が発表され、先月は去年の同じ月と比べて3.7％の上昇となりました。 伸び率は、市場予想どおりとなりました。 アメリカのFRB＝連邦準備制度理事会…",
+      "pub_date": "2026-12-10T23:07:53+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安全保障3文書の有識者会議 11日に報告書とりまとめへ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89435",
+      "description": "安全保障関連の3文書の改定に向けて、政府の有識者会議は、11日に報告書をとりまとめる方向で調整しています。 防衛費をめぐっては、国債の発行を前提とせず歳出改革などを行って財源の確保を図り、国民の負担…",
+      "pub_date": "2026-12-10T21:58:07+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "プーチン大統領 管理下の外国企業は“ウクライナ軍を支援”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89811",
+      "description": "ロシアのプーチン大統領が年末の記者会見とあわせて国民からの質問に答える恒例のイベントが10日行われ、プーチン大統領は、ウクライナ侵攻をめぐり最優先課題としているウクライナ東部ドネツク州全域の掌握に自信…",
+      "pub_date": "2026-12-10T22:27:04+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ダウ平均5万ドル割れ 約2週間ぶり FRB早期追加利上げ警戒",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
+      "description": "10日のニューヨーク株式市場では、アメリカのFRB＝連邦準備制度理事会が来年早期に追加の利上げを決めるのではないかとの警戒感に加え、AIをめぐる巨額投資の先行きへの懸念から売り注文が膨らみ、ダウ平均株…",
+      "pub_date": "2026-12-11T07:17:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "広島 歯科医院で院長と患者死亡 強い口調のやりとり後に殺害か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89917",
+      "description": "9日、広島市の歯科医院で院長と患者が死亡し近くから拳銃が見つかった事件で、当時院内にいた関係者の話などから、強い口調のやりとりのあと患者が拳銃で院長を撃って殺害し、自殺したとみられることが、捜査関係者…",
+      "pub_date": "2026-12-11T07:45:26+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89915",
+      "description": "ノーベル平和賞の授賞式が行われ、ICC＝国際刑事裁判所の裁判官などを務めたナビ・ピレイ氏が「私は生涯を正義の追求にささげてきた。正義こそが平和に不可欠だ」と演説し、法の支配の重要性を強調するとともに、…",
+      "pub_date": "2026-12-11T06:06:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+      "description": "国会は、会期末を12日に控え、与党側が11日に参議院の特別委員会と本会議で食料品の消費税減税関連法案の採決をしたいとしているのに対し、野党側は応じない姿勢を崩しておらず、ぎりぎりの調整が続いています。…",
+      "pub_date": "2026-12-11T07:15:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "中国 来年の経済方針示す “内需拡大・AIの雇用への影響注視”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89913",
+      "description": "中国の習近平指導部は、来年の経済運営の方針を決める重要会議で「内需拡大と雇用優先の戦略を重要な位置に据える」と強調し、所得の増加に取り組むとともに、普及が進むAIが雇用に及ぼす影響を注視していく方針を…",
+      "pub_date": "2026-12-11T06:23:11+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "コカイン密輸疑い ペルー国籍容疑者逮捕 7億8000万円相当押収",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89953",
+      "description": "羽田空港で、スーツケースに隠されたコカインの粉末32キロ余り、末端の密売価格でおよそ7億8000万円相当が押収されたことが警視庁への取材で分かりました。警視庁などはペルー国籍の38歳の容疑者を逮捕し、…",
+      "pub_date": "2026-12-11T10:54:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "首相 記者勾留延長「極めて遺憾」",
+      "link": "https://news.yahoo.co.jp/pickup/6605770?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T22:05:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高齢者の定義 働く現場に見る論点",
+      "link": "https://news.yahoo.co.jp/pickup/6605774?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T22:56:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡県議3人 韓国視察中カジノへ",
+      "link": "https://news.yahoo.co.jp/pickup/6605765?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T22:15:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "全銀協 借り入れ情報など流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T22:46:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「落とし物」3羽 飼い主探す警察",
+      "link": "https://news.yahoo.co.jp/pickup/6605777?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T23:21:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SNS発達 芸能界「禊」働きにくく",
+      "link": "https://news.yahoo.co.jp/pickup/6605773?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T22:52:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "原晋監督 退任理由は「体制確立」",
+      "link": "https://news.yahoo.co.jp/pickup/6605769?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T22:02:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "就活前倒しへ 選考3月、内定7月に",
+      "link": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T07:18:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3羽の鳥が「落とし物」 警察保護",
+      "link": "https://news.yahoo.co.jp/pickup/6605779?source=rss",
+      "description": "",
+      "pub_date": "2026-12-10T23:45:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "久保建英2G1A チーム救う大活躍",
+      "link": "https://news.yahoo.co.jp/pickup/6605785?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T07:23:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "川栄李奈 テレ朝連ドラ初主演",
+      "link": "https://news.yahoo.co.jp/pickup/6605782?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T06:39:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イスラエル新政権 今後の焦点は",
+      "link": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T08:09:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "芥川賞候補5作発表 19歳大学生ら",
+      "link": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T07:50:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "田中圭3年ぶり連ドラ主演 金髪姿",
+      "link": "https://news.yahoo.co.jp/pickup/6605792?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T08:12:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ポール・サイモン 4月に来日公演",
+      "link": "https://news.yahoo.co.jp/pickup/6605788?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T07:49:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小沢氏系新党 年内結成で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605798?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T09:03:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "いじめのよう 陸尉死亡現場の隊員",
+      "link": "https://news.yahoo.co.jp/pickup/6605800?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T09:04:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "好きな女性アナTBS田村アナ3連覇",
+      "link": "https://news.yahoo.co.jp/pickup/6605796?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T08:44:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "楽天証券 情報最大163万件漏えい",
+      "link": "https://news.yahoo.co.jp/pickup/6605806?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T10:13:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "MS製品脆弱性 政府更新呼びかけ",
+      "link": "https://news.yahoo.co.jp/pickup/6605808?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T09:54:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ジャングリア最低でも1者買収提案",
+      "link": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T09:38:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "久保建英 全3得点に絡む大活躍",
+      "link": "https://news.yahoo.co.jp/pickup/6605809?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T09:58:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡 副知事ら海外視察でも水増し",
+      "link": "https://news.yahoo.co.jp/pickup/6605812?source=rss",
+      "description": "",
+      "pub_date": "2026-12-11T10:58:18+09:00"
+    }
+  ]
+}
