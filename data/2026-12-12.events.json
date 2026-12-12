@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "matched_at": "2026-12-12T15:08:07.552731+09:00",
+  "matched_at": "2026-12-12T21:45:45.261213+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -90,6 +90,26 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "宮城 山中に2人の遺体 女子大学生は行方不明後まもなく死亡か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90492",
+          "description": "宮城県の山中で女性2人が遺体で見つかった事件で、新たに身元が確認された静岡県の女子大学生は、死後数か月がたっていて、ことし9月に行方不明になって以降まもなく死亡したとみられることが、警察への取材で分か…",
+          "pub_date": "2026-12-12T05:32:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "山に遺体 大学生は不明直後死亡か",
+          "link": "https://news.yahoo.co.jp/pickup/6605978?source=rss",
+          "description": "",
+          "pub_date": "2026-12-12T16:54:21+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
           "link": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
           "description": "アメリカのトランプ大統領はロシアのプーチン大統領と電話で会談し、ロシアが軍事侵攻を続けるウクライナをめぐり、年末年始とロシア正教のクリスマスにあわせて、プーチン大統領が一時的な停戦を行うことで合意した…",
@@ -105,7 +125,7 @@
       }
     },
     {
-      "event_id": "evt-0006",
+      "event_id": "evt-0007",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -113,7 +133,7 @@
           "title": "めおと漫才コンビ「宮川大助・花子」の宮川花子さん死去 72歳",
           "link": "https://news.web.nhk/newsweb/na/nd-20261212de90517",
           "description": "軽快な「めおと漫才」で知られる漫才コンビ「宮川大助・花子」で活躍し、血液のがんで闘病を続けていた、宮川花子さんが、今月11日、奈良県内の病院で亡くなりました。72歳でした。",
-          "pub_date": "2026-12-12T11:59:00+09:00"
+          "pub_date": "2026-12-12T17:22:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -125,15 +145,35 @@
       }
     },
     {
-      "event_id": "evt-0007",
+      "event_id": "evt-0008",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "子ザル「パンチ」 突然の死に多くの人が別れ惜しむ 千葉",
+          "title": "宮城 山中に2人の遺体 静岡の大学生のスマホ見つからず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90543",
+          "description": "11月、宮城県の山中で女性2人が遺体で見つかった事件で、新たに身元が確認された静岡県の19歳の大学生のスマートフォンが見つかっていないことが捜査関係者への取材で分かりました。 大学生は2026年9月…",
+          "pub_date": "2026-12-12T11:57:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "2遺体 大学生のスマホ見つからず",
+          "link": "https://news.yahoo.co.jp/pickup/6605959?source=rss",
+          "description": "",
+          "pub_date": "2026-12-12T14:52:37+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "子ザル「パンチ」 突然の死に別れ惜しむ 海外でも相次ぎ報道",
           "link": "https://news.web.nhk/newsweb/na/nd-20261212de90532",
           "description": "ぬいぐるみを母親代わりとする姿が人気となっていたニホンザルのパンチが11日に死にました。千葉県市川市の動植物園には12日朝、献花台が設けられ、多くの人が突然の別れを惜しんでいます。",
-          "pub_date": "2026-12-12T13:05:23+09:00"
+          "pub_date": "2026-12-12T17:19:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -141,6 +181,66 @@
           "link": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
           "description": "",
           "pub_date": "2026-12-11T22:48:25+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "愛媛 佐田岬沖で行方不明の小型機とみられる機体見つかる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90639",
+          "description": "11日、大分空港を離陸した小型機が墜落した事故で、海上保安庁が愛媛県の佐田岬の沖合で調査を行ったところ、海底から小型機とみられる機体が見つかりました。海上保安庁は引き続き、搭乗していた3人の行方を捜索…",
+          "pub_date": "2026-12-12T18:40:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "小型機墜落 海保が海底で機体発見",
+          "link": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
+          "description": "",
+          "pub_date": "2026-12-12T18:01:03+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "東京 足立区 アパートで女性が刺され死亡 殺人事件として捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90642",
+          "description": "12日午前、東京・足立区のアパートの1室で住人の20代とみられる女性が血を流して倒れているのが見つかり、その場で死亡が確認されました。 刃物による刺し傷があったということで、警視庁は現場の状況などか…",
+          "pub_date": "2026-12-12T18:01:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "足立区の住宅に外傷ある女性遺体",
+          "link": "https://news.yahoo.co.jp/pickup/6605982?source=rss",
+          "description": "",
+          "pub_date": "2026-12-12T17:26:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "セルビア 防衛産業工場で大規模な爆発 死傷者多数か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
+          "description": "ヨーロッパ南東部のセルビアにある防衛産業の工場で大規模な爆発が起き、地元メディアは死者のほか、およそ700人のけが人が出ていると伝えています。",
+          "pub_date": "2026-12-12T20:59:54+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "セルビアの工場で爆発 600人負傷",
+          "link": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
+          "description": "",
+          "pub_date": "2026-12-12T18:50:35+09:00"
         }
       }
     }
@@ -159,13 +259,6 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261212de90493",
       "description": "安全保障関連の3文書の改定で、高市総理大臣は、来年度からの5年間の防衛費を66兆3000億円程度とし、安全保障関連経費をあわせた総額を2031年度にGDPのおよそ3％とする方針を表明しました。防衛費の…",
       "pub_date": "2026-12-12T05:30:00+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "宮城 山中に2人の遺体 女子大学生は行方不明後まもなく死亡か",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90492",
-      "description": "宮城県の山中で女性2人が遺体で見つかった事件で、新たに身元が確認された静岡県の女子大学生は、死後数か月がたっていて、ことし9月に行方不明になって以降まもなく死亡したとみられることが、警察への取材で分か…",
-      "pub_date": "2026-12-12T05:32:00+09:00"
     },
     {
       "source": "NHK",
@@ -190,13 +283,6 @@
     },
     {
       "source": "NHK",
-      "title": "宮城 山中に2人の遺体 静岡の大学生のスマホ見つからず",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90543",
-      "description": "11月、宮城県の山中で女性2人が遺体で見つかった事件で、新たに身元が確認された静岡県の19歳の大学生のスマートフォンが見つかっていないことが捜査関係者への取材で分かりました。 大学生は2026年9月…",
-      "pub_date": "2026-12-12T11:57:00+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
       "link": "https://news.web.nhk/newsweb/na/nd-20261212de90540",
       "description": "サントリーホールディングスは、サイバー攻撃の影響でシステムに障害が発生し、11日、酒類や清涼飲料の出荷を停止しましたが、代替のシステムを構築し、12日朝から出荷を再開しました。",
@@ -214,7 +300,77 @@
       "title": "世田谷一家殺害事件からまもなく26年 情報提供呼びかけ 警視庁",
       "link": "https://news.web.nhk/newsweb/na/nd-20261212de90551",
       "description": "東京 世田谷区の住宅で一家4人が殺害された事件からまもなく26年になります。現場近くでは12日、警視庁の捜査員がチラシを配るなどして情報の提供を呼びかけました。",
-      "pub_date": "2026-12-12T12:56:16+09:00"
+      "pub_date": "2026-12-12T14:42:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
+      "description": "高市総理大臣が来年度からの5年間の防衛費に関する方針を表明したことについて、アメリカ国防総省の当局者は「日本が安全保障環境を現実的に捉えていると示すことを期待する」とコメントしました。",
+      "pub_date": "2026-12-12T15:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "木原官房長官“拉致問題の解決へ あらゆる手段を尽くす”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90607",
+      "description": "北朝鮮の拉致問題に関するシンポジウムで、木原官房長官は、拉致被害者や家族が高齢となる中、解決には一刻の猶予もないとして、あらゆる手段を尽くす決意を強調しました。",
+      "pub_date": "2026-12-12T16:20:46+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "国連事務総長の後任が決まらない いったいなぜ？",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90526",
+      "description": "国連のグテーレス事務総長の任期満了まで残り1か月を切るなか、安全保障理事会では後任を選ぶための投票が、延期される状況が続いています。 背景には何があるのか。そしてこのまま決まらなければどうなってしま…",
+      "pub_date": "2026-12-12T19:24:48+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
+      "description": "アメリカで連邦政府の当面の資金を確保する新たな「つなぎ予算案」が議会上院で可決され、政府機関の一部が閉鎖される事態は回避される見通しとなりました。",
+      "pub_date": "2026-12-12T16:46:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“異常な状態 怒りの気持ちを持って”拉致被害者の家族が訴え",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90646",
+      "description": "北朝鮮による拉致問題の解決に向けたシンポジウムが都内で開かれ、拉致被害者の家族が、一刻も早いすべての被害者の救出を求めました。",
+      "pub_date": "2026-12-12T18:25:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "紀子さま 佳子さま 悠仁さま 沖縄の伝統芸能を鑑賞",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90668",
+      "description": "秋篠宮妃の紀子さまと、次女の佳子さま、それに長男の悠仁さまは、横浜市で琉球舞踊など、沖縄の伝統芸能の公演を鑑賞されました。",
+      "pub_date": "2026-12-12T19:09:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フィギュアGPファイナル 初出場の長岡森口ペアは5位",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90681",
+      "description": "フィギュアスケートのグランプリファイナルは、ペア後半のフリーが行われ、初出場の長岡柚奈選手と森口澄士選手のペアはフリーで123.96、合計で193.28として、6組中、5位となりました。 優勝は、オ…",
+      "pub_date": "2026-12-12T20:01:26+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フィギュアGPファイナル 女子シングル 日本選手が表彰台独占",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
+      "description": "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、島田麻央選手が優勝し、中井亜美選手が2位、千葉百音選手が3位に入って、日本選手が初めて表彰台を独占しました。",
+      "pub_date": "2026-12-12T21:24:27+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "国民 榛葉幹事長 消費税減税法案“委員会否決受けとめ判断を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90680",
+      "description": "食料品の消費税減税関連法案をめぐり、国民民主党の榛葉幹事長は、委員会で否決されたにもかかわらず本会議で可決を目指すのは異例だとして、与党の議員には委員会の結果を受けとめ、参議院本会議での賛否を判断して…",
+      "pub_date": "2026-12-12T20:26:34+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ラグビーリーグワン開幕 連覇狙う神戸が黒星スタート",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90656",
+      "description": "ラグビーのリーグワンが開幕し、1部にあたるディビジョン1は4試合が行われ、2連覇を狙うコベルコ神戸スティーラーズがトヨタヴェルブリッツに敗れました。",
+      "pub_date": "2026-12-12T20:38:36+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -446,6 +602,202 @@
       "link": "https://news.yahoo.co.jp/pickup/6605952?source=rss",
       "description": "",
       "pub_date": "2026-12-12T14:03:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パンチくん最期 静かに息引き取る",
+      "link": "https://news.yahoo.co.jp/pickup/6605956?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T14:41:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "張本智和まさかの敗退 連覇ならず",
+      "link": "https://news.yahoo.co.jp/pickup/6605958?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T14:54:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮川花子さん 大阪府警に勤務歴も",
+      "link": "https://news.yahoo.co.jp/pickup/6605955?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T14:25:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡の蔵内前議長 証人尋問出頭へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605957?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T14:55:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "搬送の患者 13分間酸素供給されず",
+      "link": "https://news.yahoo.co.jp/pickup/6605964?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T15:46:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "がん発信 寛解後に中傷され罪悪感",
+      "link": "https://news.yahoo.co.jp/pickup/6605966?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T15:52:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "桑田氏 母校に言及「最悪の事態」",
+      "link": "https://news.yahoo.co.jp/pickup/6605968?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T15:59:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "花子さん 最後の舞台は場内喝采",
+      "link": "https://news.yahoo.co.jp/pickup/6605967?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T15:58:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "医療費 3割負担へ段階的拡大案",
+      "link": "https://news.yahoo.co.jp/pickup/6605961?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T15:11:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "子の体に複数あざ IgA血管炎とは",
+      "link": "https://news.yahoo.co.jp/pickup/6605975?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T16:50:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "サウナでととのう 科学で解明へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605977?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T16:58:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "客が「止まれ」パドックで馬停止",
+      "link": "https://news.yahoo.co.jp/pickup/6605979?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T17:05:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パンチくん 担当飼育員らは憔悴",
+      "link": "https://news.yahoo.co.jp/pickup/6605984?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T17:43:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮川花子さん死去 骨髄移植は拒否",
+      "link": "https://news.yahoo.co.jp/pickup/6605980?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T17:17:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸自再編案 4個方面隊14個師団に",
+      "link": "https://news.yahoo.co.jp/pickup/6605991?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T18:59:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "工藤会本部跡「希望のまち」開所",
+      "link": "https://news.yahoo.co.jp/pickup/6605994?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T19:18:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "楽天証券 露呈した事後対応の不備",
+      "link": "https://news.yahoo.co.jp/pickup/6605976?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T16:57:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "箱根駅伝シューズ競争 ミズノ逆襲",
+      "link": "https://news.yahoo.co.jp/pickup/6605993?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T19:06:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コンゴのエボラ感染者1.3万人超",
+      "link": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T17:21:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住宅で女性死亡 自殺の男性関与か",
+      "link": "https://news.yahoo.co.jp/pickup/6605997?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T19:33:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "介護崩壊 カメラに入居者からSOS",
+      "link": "https://news.yahoo.co.jp/pickup/6605996?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T19:47:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "若者8割生成AI利用「大事な存在」",
+      "link": "https://news.yahoo.co.jp/pickup/6606001?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T19:58:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "彼女いますか 子供→朗希に質問",
+      "link": "https://news.yahoo.co.jp/pickup/6606004?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T20:15:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "唐田えりか 後輩俳優の撮影を担当",
+      "link": "https://news.yahoo.co.jp/pickup/6605995?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T19:25:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "賃上げでも生活苦 見えない負担",
+      "link": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T20:26:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛力巡り 米中間で板挟みの日本",
+      "link": "https://news.yahoo.co.jp/pickup/6606005?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T20:44:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "闘病の子ら メタバースで修学旅行",
+      "link": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T20:56:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "暴行され選手報復 花園近鉄が謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6606009?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T21:16:48+09:00"
     }
   ]
 }
