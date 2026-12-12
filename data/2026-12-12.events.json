@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "matched_at": "2026-12-12T11:45:48.249393+09:00",
+  "matched_at": "2026-12-12T15:08:07.552731+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -90,26 +90,6 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "愛媛 佐田岬沖で小型機墜落 3人不明 部品発見の海域中心に捜索",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90482",
-          "description": "11日、パイロットの訓練のため3人が搭乗して大分空港を離陸したあと、愛媛県の佐田岬の沖合で行方が分からなくなっている小型機について、海上保安庁は機体の一部とみられる部品が見つかった海域を中心に3人の捜…",
-          "pub_date": "2026-12-12T05:36:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "3人搭乗の不明小型機 墜落と断定",
-          "link": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
-          "description": "",
-          "pub_date": "2026-12-12T09:12:42+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0006",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
           "title": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
           "link": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
           "description": "アメリカのトランプ大統領はロシアのプーチン大統領と電話で会談し、ロシアが軍事侵攻を続けるウクライナをめぐり、年末年始とロシア正教のクリスマスにあわせて、プーチン大統領が一時的な停戦を行うことで合意した…",
@@ -125,7 +105,7 @@
       }
     },
     {
-      "event_id": "evt-0007",
+      "event_id": "evt-0006",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -133,7 +113,7 @@
           "title": "めおと漫才コンビ「宮川大助・花子」の宮川花子さん死去 72歳",
           "link": "https://news.web.nhk/newsweb/na/nd-20261212de90517",
           "description": "軽快な「めおと漫才」で知られる漫才コンビ「宮川大助・花子」で活躍し、血液のがんで闘病を続けていた、宮川花子さんが、今月11日、奈良県内の病院で亡くなりました。72歳でした。",
-          "pub_date": "2026-12-12T09:17:00+09:00"
+          "pub_date": "2026-12-12T11:59:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -141,6 +121,26 @@
           "link": "https://news.yahoo.co.jp/pickup/6605928?source=rss",
           "description": "",
           "pub_date": "2026-12-12T09:06:13+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "子ザル「パンチ」 突然の死に多くの人が別れ惜しむ 千葉",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90532",
+          "description": "ぬいぐるみを母親代わりとする姿が人気となっていたニホンザルのパンチが11日に死にました。千葉県市川市の動植物園には12日朝、献花台が設けられ、多くの人が突然の別れを惜しんでいます。",
+          "pub_date": "2026-12-12T13:05:23+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "パンチくん死ぬ 世界各国で速報",
+          "link": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
+          "description": "",
+          "pub_date": "2026-12-11T22:48:25+09:00"
         }
       }
     }
@@ -169,6 +169,13 @@
     },
     {
       "source": "NHK",
+      "title": "愛媛 佐田岬沖の小型機墜落 特殊救難隊が潜水などで3人を捜索",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90482",
+      "description": "11日、パイロットの訓練のため3人が搭乗して大分空港を離陸したあと愛媛県の佐田岬の沖合に墜落した小型機について、海上保安庁は12日午前中から特殊救難隊による潜水を行うなどして3人の捜索を続けています。",
+      "pub_date": "2026-12-12T12:09:00+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "サイバー攻撃で出荷停止 サントリー 代替システムで出荷再開へ",
       "link": "https://news.web.nhk/newsweb/na/nd-20261211de90434",
       "description": "サントリーホールディングスは、サイバー攻撃の影響で商品の出荷管理システムに障害が発生し、11日、酒類や清涼飲料の出荷ができませんでした。会社では代替のシステムを構築し、12日から通常どおり出荷を再開す…",
@@ -180,6 +187,34 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261212de90513",
       "description": "11日のニューヨーク原油市場では、イスラエルのネタニヤフ政権が退陣し、中東情勢の緊張が緩和するという見方などから、国際的な取り引きの指標となるWTIの先物価格が一時、1バレル＝75ドル台まで下落しまし…",
       "pub_date": "2026-12-12T08:21:51+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宮城 山中に2人の遺体 静岡の大学生のスマホ見つからず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90543",
+      "description": "11月、宮城県の山中で女性2人が遺体で見つかった事件で、新たに身元が確認された静岡県の19歳の大学生のスマートフォンが見つかっていないことが捜査関係者への取材で分かりました。 大学生は2026年9月…",
+      "pub_date": "2026-12-12T11:57:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90540",
+      "description": "サントリーホールディングスは、サイバー攻撃の影響でシステムに障害が発生し、11日、酒類や清涼飲料の出荷を停止しましたが、代替のシステムを構築し、12日朝から出荷を再開しました。",
+      "pub_date": "2026-12-12T11:46:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "FIFA会長選 田嶋氏 本田圭佑氏の仲介で選手団体と会談へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90528",
+      "description": "FIFA＝国際サッカー連盟の会長選挙に挑む日本サッカー協会の田嶋幸三名誉会長が、元日本代表の本田圭佑氏の仲介で近く選手らで作る国際団体と会談する見通しを明かしました。",
+      "pub_date": "2026-12-12T11:26:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "世田谷一家殺害事件からまもなく26年 情報提供呼びかけ 警視庁",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90551",
+      "description": "東京 世田谷区の住宅で一家4人が殺害された事件からまもなく26年になります。現場近くでは12日、警視庁の捜査員がチラシを配るなどして情報の提供を呼びかけました。",
+      "pub_date": "2026-12-12T12:56:16+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -222,13 +257,6 @@
       "link": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
       "description": "",
       "pub_date": "2026-12-11T22:22:45+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "パンチくん死ぬ 世界各国で速報",
-      "link": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
-      "description": "",
-      "pub_date": "2026-12-11T22:48:25+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -278,6 +306,13 @@
       "link": "https://news.yahoo.co.jp/pickup/6605915?source=rss",
       "description": "",
       "pub_date": "2026-12-12T07:41:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3人搭乗の不明小型機 墜落と断定",
+      "link": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T09:12:42+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -341,6 +376,76 @@
       "link": "https://news.yahoo.co.jp/pickup/6605938?source=rss",
       "description": "",
       "pub_date": "2026-12-12T11:20:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "横浜市で水道管破裂か 水10m噴出",
+      "link": "https://news.yahoo.co.jp/pickup/6605943?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T12:25:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パンチくん悼む 献花台でファン涙",
+      "link": "https://news.yahoo.co.jp/pickup/6605941?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T11:54:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "本離れでも 紀伊国屋書店なぜ好調",
+      "link": "https://news.yahoo.co.jp/pickup/6605940?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T11:36:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮川花子さん死去 後輩芸人が追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6605942?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T12:02:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小型機捜索 新たな手掛かりなし",
+      "link": "https://news.yahoo.co.jp/pickup/6605944?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T12:29:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "静岡県職員 定年1年前まで受験可",
+      "link": "https://news.yahoo.co.jp/pickup/6605939?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T12:05:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "俳優・川上麻衣子「再婚します」",
+      "link": "https://news.yahoo.co.jp/pickup/6605949?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T13:28:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市内閣の若者支持急落 JNN調査",
+      "link": "https://news.yahoo.co.jp/pickup/6605950?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T13:42:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "旅行業の倒産 前年の1.4倍に増加",
+      "link": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T14:01:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日本ハム 清宮虎多朗と育成再契約",
+      "link": "https://news.yahoo.co.jp/pickup/6605952?source=rss",
+      "description": "",
+      "pub_date": "2026-12-12T14:03:45+09:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "summarized_at": "2026-12-12T11:45:53.951928+09:00",
+  "summarized_at": "2026-12-12T15:08:14.834965+09:00",
   "model": "claude-haiku-5-5",
   "summaries": [
     {
@@ -58,19 +58,6 @@
     {
       "event_id": "evt-0005",
       "representative_source": "Yahoo!ニュース",
-      "representative_title": "3人搭乗の不明小型機 墜落と断定",
-      "representative_link": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
-      "body_url": "https://news.yahoo.co.jp/articles/3a70483b43160bcc977733ec45b207f89b9d1765",
-      "body_excerpt": "\"男性3人乗り小型機 国交省「墜落」と断定 離陸後10分で消息不明に\"（All Nippon NewsNetwork(ANN)）男性3人が乗り、大分空港を離陸した民間の小型機と連絡が取れなくなり、国土交通省は墜落したと断定しました。 国交省などによりますと、小型機は11日午前8時すぎに大分空港を離陸しました。 パイロットを養成するための訓練で愛媛方面に向かっていたということです。 小型機には20代と50代、60代の男性3人が乗っていました。 訓練の空域に入ったことは分かっていますが、離陸からおよそ10分後の通信を最後に連絡が取れなくなったということです。 飛行計画では1時間15分ほどで大分空港に戻る予定でした。 国交省は小型機が墜落したと断定し、運輸安全委員会は、12日、調査官を大分に派遣するということです。テレビ朝日",
-      "thin_body": false,
-      "refused": false,
-      "headline": "3人搭乗の小型機が消息不明、国交省が墜落と断定",
-      "summary": "男性3人が乗って大分空港を離陸した小型機と連絡が取れなくなり、国土交通省は墜落したと断定した。小型機は11日午前8時すぎに離陸し、パイロット養成の訓練で愛媛方面に向かっていた。離陸から約10分後の通信を最後に連絡が途絶えた。運輸安全委員会は12日、調査官を大分に派遣する。",
-      "category": "社会"
-    },
-    {
-      "event_id": "evt-0006",
-      "representative_source": "Yahoo!ニュース",
       "representative_title": "米露首脳 年末年始のウ停戦で一致",
       "representative_link": "https://news.yahoo.co.jp/pickup/6605920?source=rss",
       "body_url": "https://news.yahoo.co.jp/articles/99404fe6a8051143585e9772377de0e9119d6b86",
@@ -82,7 +69,7 @@
       "category": "国際"
     },
     {
-      "event_id": "evt-0007",
+      "event_id": "evt-0006",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "漫才師・宮川花子さん死去 72歳",
       "representative_link": "https://news.yahoo.co.jp/pickup/6605928?source=rss",
@@ -93,11 +80,24 @@
       "headline": "漫才師・宮川花子さん死去 72歳",
       "summary": "血液がん「多発性骨髄腫」と闘っていた漫才師の宮川花子（本名・松下美智代）さんが11日午前10時23分、入院先の奈良県内の病院で亡くなった。72歳だった。夫の大助とともに夫婦漫才の第一人者として上方漫才をけん引し、2019年にがんを公表した後も漫才復帰を目指して闘病していた。通夜は13日、葬儀・告別式は14日に大阪府内で行われ、一般の参列は辞退する。喪主は夫の宮川大助。",
       "category": "エンタメ"
+    },
+    {
+      "event_id": "evt-0007",
+      "representative_source": "Yahoo!ニュース",
+      "representative_title": "パンチくん死ぬ 世界各国で速報",
+      "representative_link": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
+      "body_url": "https://news.yahoo.co.jp/articles/d801fae80a092089401bc93203509d367a5adaf7",
+      "body_excerpt": "FNNプライムオンラインニホンザルのパンチくんの一報を世界各国のメディアが速報で次々と伝えています。ロイター通信は日本時間の11日、「パンチ・ザ・モンキー死す」と速報で世界に伝えました。また、欧米やロシア、タイ、フィリピンなどアジアの主要メディアもぬいぐるみを抱えるパンチくんの写真とともにパンチくんの死を次々と伝えています。パンチくんについてはアメリカ・ホワイトハウスの公式Xが今年2月、パンチくんを描いたビンゴカードを投稿、「アメリカ政府の公式SNSに取り上げられた」として話題になりました。その後、CNNやBBCなどの海外主要メディアで度々取り上げられ世界で注目されていました。フジテレビ,外信部",
+      "thin_body": false,
+      "refused": false,
+      "headline": "パンチくん死ぬ 世界各国で速報",
+      "summary": "ニホンザルのパンチくんの死が、世界各国のメディアで速報として伝えられた。ロイター通信は「パンチ・ザ・モンキー死す」と世界に発信した。パンチくんは今年2月にアメリカ・ホワイトハウスの公式Xがビンゴカードを投稿して話題になり、その後CNNやBBCなどの海外主要メディアでも度々取り上げられ、世界で注目されていた。",
+      "category": "エンタメ"
     }
   ],
   "failed_event_ids": [],
   "usage": {
-    "input_tokens": 9324,
-    "output_tokens": 3023
+    "input_tokens": 1019,
+    "output_tokens": 770
   }
 }
