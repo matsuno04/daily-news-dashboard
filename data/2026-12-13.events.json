@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "matched_at": "2026-12-13T13:53:43.338129+09:00",
+  "matched_at": "2026-12-13T21:46:05.460964+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -72,8 +72,8 @@
           "source": "NHK",
           "title": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
           "link": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
-          "description": "アメリカのホワイトハウスはトランプ大統領と中国の習近平国家主席が今月15日に夕食を交えた会談を行うと明らかにしました。 南部フロリダ州で開かれるG20＝主要20か国の首脳会議にあわせて行われ、両首脳…",
-          "pub_date": "2026-12-13T05:07:47+09:00"
+          "description": "アメリカのホワイトハウスはトランプ大統領と中国の習近平国家主席が今月15日に夕食を交えた会談を行うと明らかにしました。南部フロリダ州で開かれるG20＝主要20か国の首脳会議にあわせて行われ、両首脳によ…",
+          "pub_date": "2026-12-13T05:07:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -130,10 +130,30 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "兵庫 佐用町 養鶏場で火事 ひな約2万羽焼ける",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90761",
+          "description": "13日朝早く、兵庫県佐用町の養鶏場から火が出て鶏舎1棟が全焼し、飼われていた鶏のひなおよそ2万羽が焼けました。",
+          "pub_date": "2026-12-13T10:15:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "養鶏場で火災 ひな2万羽焼ける",
+          "link": "https://news.yahoo.co.jp/pickup/6606082?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T14:57:47+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
           "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
           "description": "全日空は、会社が運営するマイレージサービスのシステムで不正なアクセスが確認され、航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました。これまでのところ運航に大きな影響は…",
-          "pub_date": "2026-12-13T10:41:12+09:00"
+          "pub_date": "2026-12-13T10:41:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -145,7 +165,7 @@
       }
     },
     {
-      "event_id": "evt-0008",
+      "event_id": "evt-0009",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -165,22 +185,62 @@
       }
     },
     {
-      "event_id": "evt-0009",
+      "event_id": "evt-0010",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
-          "description": "12日、東京・足立区のアパートの1室で住人の20代の女性が死亡しているのが見つかった事件で、女性には刃物による刺し傷などがあわせて11か所あったことが警視庁への取材で分かりました。女性の知人とみられる…",
-          "pub_date": "2026-12-13T11:43:49+09:00"
+          "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+          "description": "先月行われたアメリカの中間選挙で、連邦議会下院のすべての議席が確定し、野党・民主党が1990年以来となる260議席を獲得しました。今後、トランプ政権への圧力を強める構えです。",
+          "pub_date": "2026-12-13T16:14:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "集合住宅の女性遺体は28歳の住人",
-          "link": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
+          "title": "米中間選挙 下院の全議席が確定",
+          "link": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
           "description": "",
-          "pub_date": "2026-12-13T12:09:37+09:00"
+          "pub_date": "2026-12-13T12:54:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "愛媛沖 小型機墜落 水中カメラ“機内に3人の人影らしきもの”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90901",
+          "description": "大分空港を離陸した小型機が愛媛県の佐田岬の沖合に墜落し搭乗していた3人の行方が分からなくなっている事故で、第6管区海上保安本部は、小型機の運航会社から水中カメラの調査で機内に3人の人影らしきものが写っ…",
+          "pub_date": "2026-12-13T21:02:33+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "墜落 カメラに「人影らしきもの」",
+          "link": "https://news.yahoo.co.jp/pickup/6606110?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T19:13:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イスラエルで新政権への抗議集会 一部で混乱も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90909",
+          "description": "4年ぶりに政権が交代したイスラエルで新政権に抗議する集会が行われ、退任したばかりのネタニヤフ前首相は「ともにイスラエルを救おう」と呼びかけ、政権奪還を目指す姿勢を改めて強調しました。",
+          "pub_date": "2026-12-13T18:46:16+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イスラエル 新政権へ大規模デモ",
+          "link": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T09:59:10+09:00"
         }
       }
     }
@@ -230,10 +290,45 @@
     },
     {
       "source": "NHK",
-      "title": "兵庫 佐用町 養鶏場で火事 ひな約2万羽焼ける",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90761",
-      "description": "13日朝早く、兵庫県佐用町の養鶏場から火が出て鶏舎1棟が全焼し、飼われていた鶏のひなおよそ2万羽が焼けました。",
-      "pub_date": "2026-12-13T10:15:31+09:00"
+      "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
+      "description": "12日、東京・足立区のアパートの1室で住人の20代の女性が死亡しているのが見つかった事件で、女性には刃物による刺し傷などがあわせて11か所あったことが警視庁への取材で分かりました。女性の知人とみられる…",
+      "pub_date": "2026-12-13T11:43:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自分のことしを表す漢字は？ 展示会 三重 鈴鹿",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90804",
+      "description": "三重県鈴鹿市で、市民などから募集したことし1年を表す漢字の展示会が開かれました。",
+      "pub_date": "2026-12-13T14:38:37+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "高市首相 G20出席でアメリカに出発 “日本の取り組みを発信\"",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90781",
+      "description": "高市総理大臣は、アメリカで開催されるG20サミットに出席するため、日本を出発しました。 これに先立ち、主要な議題となる、経済成長やエネルギー、イノベーションの分野で日本の立場と取り組みを発信する考え…",
+      "pub_date": "2026-12-13T18:32:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "相続人なき国庫帰属の財産1285億円 2年連続で1200億円超に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90787",
+      "description": "亡くなった人が残した財産のうち相続人がいないために国庫に納められた昨年度（2025年度）の金額が2年連続で1200億円を超えたことがわかりました。",
+      "pub_date": "2026-12-13T17:49:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
+      "description": "国会の会期が延長されたことを踏まえ、自民党の鈴木幹事長は、食料品の消費税減税関連法案や衆議院議員の定数削減法案は、先の衆議院選挙で国民に約束した公約だとして、確実に成立させたいという考えを示しました。",
+      "pub_date": "2026-12-13T17:53:34+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "南岸低気圧 九州南部と伊豆諸島で非常に激しい雨のおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90928",
+      "description": "本州の南岸を進む前線を伴った低気圧の影響で、九州南部と奄美地方、それに伊豆諸島では14日にかけて局地的に非常に激しい雨が降るおそれがあります。土砂災害などに十分注意してください。",
+      "pub_date": "2026-12-13T19:23:00+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -384,13 +479,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "イスラエル 新政権へ大規模デモ",
-      "link": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
-      "description": "",
-      "pub_date": "2026-12-13T09:59:10+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "「退職給付金」ビジネス 問題点は",
       "link": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
       "description": "",
@@ -405,6 +493,13 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "集合住宅の女性遺体は28歳の住人",
+      "link": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T12:09:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "小5いじめ自殺未遂 判断悔やむ父",
       "link": "https://news.yahoo.co.jp/pickup/6606062?source=rss",
       "description": "",
@@ -416,13 +511,6 @@
       "link": "https://news.yahoo.co.jp/pickup/6606064?source=rss",
       "description": "",
       "pub_date": "2026-12-13T12:22:22+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "米中間選挙 下院の全議席が確定",
-      "link": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
-      "description": "",
-      "pub_date": "2026-12-13T12:54:57+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -444,6 +532,230 @@
       "link": "https://news.yahoo.co.jp/pickup/6606070?source=rss",
       "description": "",
       "pub_date": "2026-12-13T12:51:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "九州南部や沖縄など 竜巻に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606071?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T13:16:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "6人搬送 運転手らアルコール検出",
+      "link": "https://news.yahoo.co.jp/pickup/6606076?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T14:08:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "肉12800円→2250円 訳は賞味期限",
+      "link": "https://news.yahoo.co.jp/pickup/6606078?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T14:10:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮川花子さん死去 貫き続けた矜持",
+      "link": "https://news.yahoo.co.jp/pickup/6606077?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T14:09:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小3で不登校 あの日の僕を作品に",
+      "link": "https://news.yahoo.co.jp/pickup/6606080?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T14:49:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イチロー氏から3安打 生徒の秘策",
+      "link": "https://news.yahoo.co.jp/pickup/6606079?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T14:34:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "南京事件式典 演説で日本批判が増",
+      "link": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T15:44:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ふたご座流星群 14日夜に極大",
+      "link": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T15:00:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "俵さん SNSで素敵なことシェアを",
+      "link": "https://news.yahoo.co.jp/pickup/6606084?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T15:07:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ファンの大声で馬が停止 JRA声明",
+      "link": "https://news.yahoo.co.jp/pickup/6606089?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T15:55:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "張本美和 世界5位に敗れ決勝逃す",
+      "link": "https://news.yahoo.co.jp/pickup/6606088?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T15:51:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "花子さん死去 上沼恵美子が追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6606085?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T15:33:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露大統領 オンラインでG20参加へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606090?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T16:24:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米副大統領 グローバリズムは終焉",
+      "link": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T16:37:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映像 北海道の無人島にトドの大群",
+      "link": "https://news.yahoo.co.jp/pickup/6606093?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T16:50:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "女性調教師初JRA・G1制覇 阪神JF",
+      "link": "https://news.yahoo.co.jp/pickup/6606096?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T17:17:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大泉洋 東京コミコンに現れ騒然",
+      "link": "https://news.yahoo.co.jp/pickup/6606091?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T16:24:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "香港ファンド 永守重信氏らを提訴",
+      "link": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T17:48:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ボート転覆し救助 1人心肺停止",
+      "link": "https://news.yahoo.co.jp/pickup/6606100?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T17:47:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "臨時国会延長 高市政権の先行きは",
+      "link": "https://news.yahoo.co.jp/pickup/6606111?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T19:08:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NYで中国系移民死亡 全米で抗議",
+      "link": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T17:08:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "事故で6人けが ひき逃げ疑い逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6606107?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T18:33:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SB栗原 契約交渉に「ドキドキ」",
+      "link": "https://news.yahoo.co.jp/pickup/6606106?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T18:32:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "豊臣兄弟!が最終回 みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6606103?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T19:07:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東や北日本 14日は真冬並み寒さ",
+      "link": "https://news.yahoo.co.jp/pickup/6606114?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T19:34:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "飛鳥IIが一時漂流 怖かったと乗客",
+      "link": "https://news.yahoo.co.jp/pickup/6606112?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T19:34:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Agoda CCOが語る生成AIの戦略",
+      "link": "https://news.yahoo.co.jp/pickup/6606105?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T18:44:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関原さんを追悼 10カウントゴング",
+      "link": "https://news.yahoo.co.jp/pickup/6606116?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T20:02:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露 新型ICBMを2カ月前に実戦配備",
+      "link": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T19:33:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小型機墜落 海底の機体に乗員3人",
+      "link": "https://news.yahoo.co.jp/pickup/6606122?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T21:02:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関原翔さん死去 対戦相手に父言及",
+      "link": "https://news.yahoo.co.jp/pickup/6606123?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T21:23:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "花子さん通夜 桂文枝涙こらえ思い",
+      "link": "https://news.yahoo.co.jp/pickup/6606119?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T21:03:58+09:00"
     }
   ]
 }
