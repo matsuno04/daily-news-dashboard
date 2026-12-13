@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "matched_at": "2026-12-13T11:45:47.328926+09:00",
+  "matched_at": "2026-12-13T13:53:43.338129+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -30,26 +30,6 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
-          "description": "ヨーロッパ南東部のセルビアにある防衛産業の工場で起きた大規模な爆発で、これまでに11人が死亡し、1700人以上がけがをしました。",
-          "pub_date": "2026-12-13T05:42:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "セルビアの工場で爆発 11人死亡",
-          "link": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
-          "description": "",
-          "pub_date": "2026-12-13T07:12:49+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0003",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
           "title": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
           "link": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
           "description": "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、18歳の島田麻央選手が優勝し、18歳の中井亜美選手が2位、21歳の千葉百音選手が3位に入って、日本選手が初めて表彰台を独…",
@@ -61,6 +41,26 @@
           "link": "https://news.yahoo.co.jp/pickup/6606018?source=rss",
           "description": "",
           "pub_date": "2026-12-12T22:37:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+          "description": "ヨーロッパ南東部のセルビアにある防衛産業の工場で起きた大規模な爆発で、これまでに11人が死亡し、1700人以上がけがをしました。",
+          "pub_date": "2026-12-13T05:42:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "セルビアの工場で爆発 11人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T07:12:49+09:00"
         }
       }
     },
@@ -113,7 +113,7 @@
           "title": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
           "link": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
           "description": "アメリカのトランプ大統領は、11日のウクライナのゼレンスキー大統領との電話会談で、ロシアのプーチン大統領と直接、交渉するためモスクワを訪れるよう促したとイギリスのメディアが報じました。",
-          "pub_date": "2026-12-13T07:44:40+09:00"
+          "pub_date": "2026-12-13T07:44:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -130,6 +130,26 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
+          "description": "全日空は、会社が運営するマイレージサービスのシステムで不正なアクセスが確認され、航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました。これまでのところ運航に大きな影響は…",
+          "pub_date": "2026-12-13T10:41:12+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "全日空 会員サービスを一時停止",
+          "link": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T11:29:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "富山 砺波 車に3人はねられ2人意識不明",
           "link": "https://news.web.nhk/newsweb/na/nd-20261213de90766",
           "description": "12日夜、富山県砺波市で道路を横断していた3人が乗用車にはねられ、このうち30代の男性2人が意識不明の重体となっています。",
@@ -141,6 +161,26 @@
           "link": "https://news.yahoo.co.jp/pickup/6606046?source=rss",
           "description": "",
           "pub_date": "2026-12-13T08:42:16+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
+          "description": "12日、東京・足立区のアパートの1室で住人の20代の女性が死亡しているのが見つかった事件で、女性には刃物による刺し傷などがあわせて11か所あったことが警視庁への取材で分かりました。女性の知人とみられる…",
+          "pub_date": "2026-12-13T11:43:49+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "集合住宅の女性遺体は28歳の住人",
+          "link": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T12:09:37+09:00"
         }
       }
     }
@@ -194,13 +234,6 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261213de90761",
       "description": "13日朝早く、兵庫県佐用町の養鶏場から火が出て鶏舎1棟が全焼し、飼われていた鶏のひなおよそ2万羽が焼けました。",
       "pub_date": "2026-12-13T10:15:31+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
-      "description": "全日空は、会社が運営するマイレージサービスのシステムで不正なアクセスが確認され、航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました。これまでのところ運航に大きな影響は…",
-      "pub_date": "2026-12-13T10:41:12+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -369,6 +402,48 @@
       "link": "https://news.yahoo.co.jp/pickup/6606058?source=rss",
       "description": "",
       "pub_date": "2026-12-13T10:38:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小5いじめ自殺未遂 判断悔やむ父",
+      "link": "https://news.yahoo.co.jp/pickup/6606062?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T11:51:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DeNA メジャー193登板の剛腕獲得",
+      "link": "https://news.yahoo.co.jp/pickup/6606064?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T12:22:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米中間選挙 下院の全議席が確定",
+      "link": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T12:54:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新潜水艦に極超音速弾を配備 調整",
+      "link": "https://news.yahoo.co.jp/pickup/6606060?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T11:20:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車が蛇行 歩道に乗り上げ2人死傷",
+      "link": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T13:14:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "妻が義実家への不満訴えたら 解説",
+      "link": "https://news.yahoo.co.jp/pickup/6606070?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T12:51:16+09:00"
     }
   ]
 }
