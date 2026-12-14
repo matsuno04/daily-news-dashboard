@@ -1,31 +1,11 @@
 {
   "date": "2026-12-14",
-  "matched_at": "2026-12-14T12:58:50.846723+09:00",
+  "matched_at": "2026-12-14T21:46:06.072951+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
     {
       "event_id": "evt-0001",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "米マイアミでG20開幕へ 高市首相到着 AIやエネルギーなど議論",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
-          "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰り広げられる見通しです。",
-          "pub_date": "2026-12-14T08:50:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "首相が米到着 G20サミット出席へ",
-          "link": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
-          "description": "",
-          "pub_date": "2026-12-14T11:53:17+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0002",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -45,7 +25,47 @@
       }
     },
     {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
+          "description": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。 与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…",
+          "pub_date": "2026-12-14T07:20:26+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "消費減税法案 きょう本会議で採決",
+          "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T07:39:23+09:00"
+        }
+      }
+    },
+    {
       "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "日銀短観 大企業の製造業は7期連続の改善",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
+          "description": "日銀が14日発表した短観＝企業短期経済観測調査で、大企業の製造業の景気判断を示す指数は、プラス27ポイントと、前回の調査を3ポイント上回り、7期連続の改善となりました。",
+          "pub_date": "2026-12-14T11:01:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "大企業製造業 景況感35年ぶり水準",
+          "link": "https://news.yahoo.co.jp/pickup/6606160?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T09:39:10+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -65,15 +85,55 @@
       }
     },
     {
-      "event_id": "evt-0004",
+      "event_id": "evt-0005",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "巨人 松井監督がドラフト1位の織田翔希と面談",
+          "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
+          "description": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。 …",
+          "pub_date": "2026-12-14T11:16:28+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "硤合さん帰国「大変ハッピー」",
+          "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T12:09:50+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【詳しく】消費税減税関連法 参議院本会議で可決・成立",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+          "description": "食料品の消費税減税関連法は、14日の参議院本会議で採決が行われ、自民・維新両党などの賛成多数で可決・成立しました。来年4月から2年間、食料品の消費税率は1％に引き下げられることになります。",
+          "pub_date": "2026-12-14T20:02:34+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "消費減税法案 参院で可決・成立",
+          "link": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T14:17:39+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "巨人 松井監督がドラフト1位横浜高校の織田投手と面談",
           "link": "https://news.web.nhk/newsweb/na/nd-20261214de91113",
-          "description": "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。",
-          "pub_date": "2026-12-14T12:13:31+09:00"
+          "description": "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。14日の面談で、結論は出なかったということですが、松井監督は「とにかく、ご縁があることを願っている」…",
+          "pub_date": "2026-12-14T16:09:57+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -85,22 +145,142 @@
       }
     },
     {
-      "event_id": "evt-0005",
+      "event_id": "evt-0008",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "日銀短観 大企業の製造業は7期連続の改善",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
-          "description": "日銀が14日発表した短観＝企業短期経済観測調査で、大企業の製造業の景気判断を示す指数は、プラス27ポイントと、前回の調査を3ポイント上回り、7期連続の改善となりました。",
-          "pub_date": "2026-12-14T11:01:00+09:00"
+          "title": "中国 内陸部の甘粛省で地震 39人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91148",
+          "description": "中国国営の新華社通信などによりますと、内陸部の甘粛省で日本時間の14日午前6時すぎ、現地時間の午前5時すぎにマグニチュード5.8の地震が発生しました。",
+          "pub_date": "2026-12-14T12:20:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "大企業製造業 景況感35年ぶり水準",
-          "link": "https://news.yahoo.co.jp/pickup/6606160?source=rss",
+          "title": "中国北西部でM5.8地震 39人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6606193?source=rss",
           "description": "",
-          "pub_date": "2026-12-14T09:39:10+09:00"
+          "pub_date": "2026-12-14T13:39:41+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "小泉防衛相「特別防衛監察」表明「私的訓練」後に自衛官死亡で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91212",
+          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は、実態を調べるため特別防衛監察を行うことを明らかにしました。",
+          "pub_date": "2026-12-14T20:49:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "特別防衛監察を実施へ 防衛相表明",
+          "link": "https://news.yahoo.co.jp/pickup/6606225?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T17:08:27+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "中国で拘束の製薬会社社員が刑期終え帰国 日本大使館",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91081",
+          "description": "3年前に中国の北京で拘束され、「スパイ活動を行った」として懲役3年6か月の判決を受けた大手製薬会社の日本人男性社員が刑期を終えて出所し、14日に日本に帰国しました。",
+          "pub_date": "2026-12-14T17:24:31+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中国で拘束の邦人製薬社員が帰国",
+          "link": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T12:59:20+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "今年の漢字は「嵐」 アイドル活動終了や災害受け",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+          "description": "ことし1年の世相を漢字ひと文字で表す「今年の漢字」が京都の清水寺で発表され、「嵐」の文字が選ばれました。",
+          "pub_date": "2026-12-14T20:21:35+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "今年の漢字は「嵐」",
+          "link": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T14:08:14+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "愛媛 佐田岬沖の小型機墜落事故 搭乗者3人の捜索続く",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91206",
+          "description": "愛媛県の佐田岬沖で起きた小型機の墜落事故で、海上保安庁は搭乗していた3人の捜索を続けるとともに、海底で見つかった機体を引き揚げる方法などについて検討を進めることにしています。",
+          "pub_date": "2026-12-14T13:23:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "墜落の小型機 引き揚げめど立たず",
+          "link": "https://news.yahoo.co.jp/pickup/6606194?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T13:48:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "“ルフィ”事件で詐欺グループトップに死刑判決 東京地裁",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91080",
+          "description": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われた特殊詐欺グループのトップ、渡邉優樹被告に対し、東京地方裁判所は「既存の強盗致死事件の枠組みでは捉えきれないような極めて卑劣…",
+          "pub_date": "2026-12-14T19:15:28+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ルフィ事件 リーダー格に死刑判決",
+          "link": "https://news.yahoo.co.jp/pickup/6606209?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T15:59:08+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "常陸宮さま 脳梗塞で入院",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91263",
+          "description": "上皇さまの弟の常陸宮さまが脳梗塞と診断され、入院されました。会話はでき、体調は落ち着いているということです。",
+          "pub_date": "2026-12-14T18:45:33+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "常陸宮さまが入院 脳梗塞と診断",
+          "link": "https://news.yahoo.co.jp/pickup/6606207?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T15:45:09+09:00"
         }
       }
     }
@@ -108,17 +288,17 @@
   "unmatched": [
     {
       "source": "NHK",
+      "title": "G20開幕へ トランプ氏「貿易や戦争と平和について話し合う」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+      "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれます。トランプ大統領は「特に貿易や戦争と平和について話し合う」と意欲を示しました。",
+      "pub_date": "2026-12-14T18:17:33+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "バンコク チャオプラヤ川 フェリーが桟橋に衝突 日本人5人けが",
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
       "description": "タイの首都バンコクを流れるチャオプラヤ川で外国人観光客らを乗せたフェリーが桟橋に衝突する事故があり、警察などによりますと、日本人5人を含む24人がけがをしました。 運輸当局は観光客の利用が増える年末…",
       "pub_date": "2026-12-14T04:40:58+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
-      "description": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。 与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…",
-      "pub_date": "2026-12-14T07:20:26+09:00"
     },
     {
       "source": "NHK",
@@ -164,24 +344,31 @@
     },
     {
       "source": "NHK",
-      "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
-      "description": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。 …",
-      "pub_date": "2026-12-14T11:16:28+09:00"
+      "title": "食料品の消費税率1％に 来年4月から2年間　影響は？",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91174",
+      "description": "来年4月から食料品の消費税率が1％に引き下げられますが、外食は税率が10％と変わらないことから、客足への影響を懸念する声が出ています。",
+      "pub_date": "2026-12-14T18:02:11+09:00"
     },
     {
       "source": "NHK",
-      "title": "食料品の消費税減税法案 まもなく採決へ 審議はヤマ場に",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
-      "description": "食料品の消費税減税関連法案はこのあと参議院本会議で採決が行われます。参議院で少数の与党側は、一部の野党や無所属議員の賛同を得て可決・成立させたいとしているのに対し、野党側は、委員会で否決された法案を本…",
-      "pub_date": "2026-12-14T12:12:05+09:00"
+      "title": "高市内閣支持率51％ 不支持34％ NHK世論調査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91071",
+      "description": "NHKの世論調査によりますと、高市内閣を「支持する」と答えた人は、11月の調査から2ポイント下がって51％だったのに対し、「支持しない」と答えた人は2ポイント上がって34％でした。",
+      "pub_date": "2026-12-14T19:00:00+09:00"
     },
     {
       "source": "NHK",
-      "title": "中国 内陸部の甘粛省で地震 39人死亡",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91148",
-      "description": "中国国営の新華社通信などによりますと、内陸部の甘粛省で日本時間の14日午前6時すぎ、現地時間の午前5時すぎにマグニチュード5.8の地震が発生しました。",
-      "pub_date": "2026-12-14T12:20:06+09:00"
+      "title": "防衛財源 法人税の租税特別措置見直しも充てる方向で調整",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
+      "description": "安全保障関連の3文書の改定に伴って追加で確保する必要のある財源について、政府は、来年度の税制改正大綱に、法人税の租税特別措置の見直しによる増収分を充てることを盛り込む方向で与党と調整に入りました。",
+      "pub_date": "2026-12-14T19:56:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県議会と県の海外活動 日付偽り契約書締結 県が監査実施へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91483",
+      "description": "福岡県議会の海外活動をめぐる不正支出問題で、議会事務局が帳尻を合わせるために水増しした契約を帰国後に旅行会社と結び、締結日を出発前に偽る不正を繰り返していたことが事務局への取材で分かりました。 同様…",
+      "pub_date": "2026-12-14T20:30:13+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -266,13 +453,6 @@
       "link": "https://news.yahoo.co.jp/pickup/6606146?source=rss",
       "description": "",
       "pub_date": "2026-12-14T07:21:05+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "消費減税法案 きょう本会議で採決",
-      "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
-      "description": "",
-      "pub_date": "2026-12-14T07:39:23+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -374,6 +554,13 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "首相が米到着 G20サミット出席へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T11:53:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "中国で服役の邦人製薬社員が出所",
       "link": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
       "description": "",
@@ -399,6 +586,244 @@
       "link": "https://news.yahoo.co.jp/pickup/6606173?source=rss",
       "description": "",
       "pub_date": "2026-12-14T11:32:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なかよし 連載中作品の中止を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6606188?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T12:39:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "非核三原則の例外明記 見送り検討",
+      "link": "https://news.yahoo.co.jp/pickup/6606192?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T13:40:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練参加者 病院搬送に難色か",
+      "link": "https://news.yahoo.co.jp/pickup/6606190?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T13:12:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ルフィ事件指示役判決 主文後回し",
+      "link": "https://news.yahoo.co.jp/pickup/6606204?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T15:17:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Meta インスタやMuseなど障害か",
+      "link": "https://news.yahoo.co.jp/pickup/6606199?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T14:50:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "松井氏訪問 横浜高監督涙声で思い",
+      "link": "https://news.yahoo.co.jp/pickup/6606203?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T15:23:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なぜ「ちいかわ」が紅白に 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6606182?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T13:51:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "賃金伸びない日本 労使交渉の現状",
+      "link": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T16:30:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なかよしで中止の連載 2話で終了",
+      "link": "https://news.yahoo.co.jp/pickup/6606205?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T15:50:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "VIVANT興収105億円 10日間で大台",
+      "link": "https://news.yahoo.co.jp/pickup/6606200?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T15:00:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都心12月に9日連続降水 78年ぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T15:12:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死刑判決 渡辺優樹被告身動きせず",
+      "link": "https://news.yahoo.co.jp/pickup/6606216?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T16:38:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "今年の漢字は「嵐」あなたの1字は",
+      "link": "https://news.yahoo.co.jp/pickup/6606214?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T16:34:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "子どもに付き添い入院 過酷な実態",
+      "link": "https://news.yahoo.co.jp/pickup/6606222?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:12:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ヨドバシ 顧客メアド1043万件流出",
+      "link": "https://news.yahoo.co.jp/pickup/6606218?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T16:40:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国北西部でM5.8地震 61人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606215?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T16:34:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "セパレート帰省 変わる家族観",
+      "link": "https://news.yahoo.co.jp/pickup/6606240?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T18:21:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バックカントリーで遭難 どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606230?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:56:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日産 新型スカイラインを先行公開",
+      "link": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:32:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東ブクロ「身バレ」して時計購入",
+      "link": "https://news.yahoo.co.jp/pickup/6606233?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:48:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なぜ「今年の漢字」の5位に「旺」",
+      "link": "https://news.yahoo.co.jp/pickup/6606241?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T18:37:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なぜ織田が巨人と再交渉 背景解説",
+      "link": "https://news.yahoo.co.jp/pickup/6606237?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T18:14:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "VIVANT 東宝宣伝部長語る舞台裏",
+      "link": "https://news.yahoo.co.jp/pickup/6606232?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:57:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "成田空港会社「土地収用」を申請",
+      "link": "https://news.yahoo.co.jp/pickup/6606235?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T18:03:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露がタイ人を前線投入か 死亡例も",
+      "link": "https://news.yahoo.co.jp/pickup/6606234?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:49:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "消費減税の財源 確保可能と財務相",
+      "link": "https://news.yahoo.co.jp/pickup/6606247?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T19:58:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "4年生の7月から内定解禁へ 懸念は",
+      "link": "https://news.yahoo.co.jp/pickup/6606227?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T17:45:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ルフィ事件 桁外れの犯罪と裁判長",
+      "link": "https://news.yahoo.co.jp/pickup/6606245?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T19:29:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "虐待相次ぎ1人死亡 代表がおわび",
+      "link": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T19:08:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "吉田麻也 去就「どうしましょう」",
+      "link": "https://news.yahoo.co.jp/pickup/6606244?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T19:20:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "VIVANTヒット 堺雅人「想定外」",
+      "link": "https://news.yahoo.co.jp/pickup/6606246?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T19:38:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "タマホームに報告徴求命令 金融庁",
+      "link": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T21:14:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3尉死亡「格闘イベ」と大臣に報告",
+      "link": "https://news.yahoo.co.jp/pickup/6606251?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T20:58:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "6億円の海自ドローン 訓練中沈没",
+      "link": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T19:16:17+09:00"
     }
   ]
 }
