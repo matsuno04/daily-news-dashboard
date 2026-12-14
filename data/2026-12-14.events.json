@@ -1,11 +1,31 @@
 {
   "date": "2026-12-14",
-  "matched_at": "2026-12-14T11:46:02.435884+09:00",
+  "matched_at": "2026-12-14T12:58:50.846723+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
     {
       "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米マイアミでG20開幕へ 高市首相到着 AIやエネルギーなど議論",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+          "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰り広げられる見通しです。",
+          "pub_date": "2026-12-14T08:50:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "首相が米到着 G20サミット出席へ",
+          "link": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T11:53:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -25,27 +45,47 @@
       }
     },
     {
-      "event_id": "evt-0002",
+      "event_id": "evt-0003",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
-          "description": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。 与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…",
-          "pub_date": "2026-12-14T07:20:26+09:00"
+          "title": "熊本 九州道下り宮原SA付近で車6台の事故 4人搬送",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
+          "description": "14日朝、熊本県氷川町の九州自動車道の下り線でトラックやワゴン車など6台が関係する事故があり、警察によりますと4人が病院に搬送されました。いずれも意識はあるということで、警察が事故の詳しい状況を調べて…",
+          "pub_date": "2026-12-14T12:03:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "消費減税法案 きょう本会議で採決",
-          "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
+          "title": "九州自動車道で6台が事故 4人搬送",
+          "link": "https://news.yahoo.co.jp/pickup/6606181?source=rss",
           "description": "",
-          "pub_date": "2026-12-14T07:39:23+09:00"
+          "pub_date": "2026-12-14T12:20:43+09:00"
         }
       }
     },
     {
-      "event_id": "evt-0003",
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "巨人 松井監督がドラフト1位の織田翔希と面談",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91113",
+          "description": "プロ野球、巨人の松井秀喜監督が横浜高校を訪れ、ドラフト1位で指名した織田翔希投手と面談を行いました。",
+          "pub_date": "2026-12-14T12:13:31+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "松井監督 横浜高・織田を電撃訪問",
+          "link": "https://news.yahoo.co.jp/pickup/6606184?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T12:06:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -68,17 +108,17 @@
   "unmatched": [
     {
       "source": "NHK",
-      "title": "米マイアミでG20開幕へ 高市首相到着 AIやエネルギーなど議論",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
-      "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰り広げられる見通しです。",
-      "pub_date": "2026-12-14T08:50:00+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "バンコク チャオプラヤ川 フェリーが桟橋に衝突 日本人5人けが",
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
       "description": "タイの首都バンコクを流れるチャオプラヤ川で外国人観光客らを乗せたフェリーが桟橋に衝突する事故があり、警察などによりますと、日本人5人を含む24人がけがをしました。 運輸当局は観光客の利用が増える年末…",
       "pub_date": "2026-12-14T04:40:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
+      "description": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。 与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…",
+      "pub_date": "2026-12-14T07:20:26+09:00"
     },
     {
       "source": "NHK",
@@ -117,17 +157,10 @@
     },
     {
       "source": "NHK",
-      "title": "熊本 九州道下り宮原SA付近で車6台の事故 5人搬送",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
-      "description": "14日、熊本県氷川町の九州自動車道で車6台が関係する事故があり、警察によりますとこれまでに5人が病院に搬送されました。いずれも搬送時に意識はあったということで、警察が事故の詳しい状況を調べています。",
-      "pub_date": "2026-12-14T10:13:00+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
       "link": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
       "description": "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。中には、わざとわかりにくくしてい…",
-      "pub_date": "2026-12-14T07:28:50+09:00"
+      "pub_date": "2026-12-14T07:28:00+09:00"
     },
     {
       "source": "NHK",
@@ -135,6 +168,20 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
       "description": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。 …",
       "pub_date": "2026-12-14T11:16:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "食料品の消費税減税法案 まもなく採決へ 審議はヤマ場に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+      "description": "食料品の消費税減税関連法案はこのあと参議院本会議で採決が行われます。参議院で少数の与党側は、一部の野党や無所属議員の賛同を得て可決・成立させたいとしているのに対し、野党側は、委員会で否決された法案を本…",
+      "pub_date": "2026-12-14T12:12:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "中国 内陸部の甘粛省で地震 39人死亡",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91148",
+      "description": "中国国営の新華社通信などによりますと、内陸部の甘粛省で日本時間の14日午前6時すぎ、現地時間の午前5時すぎにマグニチュード5.8の地震が発生しました。",
+      "pub_date": "2026-12-14T12:20:06+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -219,6 +266,13 @@
       "link": "https://news.yahoo.co.jp/pickup/6606146?source=rss",
       "description": "",
       "pub_date": "2026-12-14T07:21:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "消費減税法案 きょう本会議で採決",
+      "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:39:23+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -317,6 +371,34 @@
       "link": "https://news.yahoo.co.jp/pickup/6606175?source=rss",
       "description": "",
       "pub_date": "2026-12-14T11:28:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国で服役の邦人製薬社員が出所",
+      "link": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T11:16:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Microsoft Azure障害 日本も影響",
+      "link": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T11:46:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "豊臣兄弟!視聴率 戦国大河で最低",
+      "link": "https://news.yahoo.co.jp/pickup/6606183?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T12:00:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "猫の「もちまる」YouTubeを引退",
+      "link": "https://news.yahoo.co.jp/pickup/6606173?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T11:32:37+09:00"
     }
   ]
 }
