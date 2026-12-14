@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-14",
+  "matched_at": "2026-12-14T11:46:02.435884+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "宮川花子さんの通夜営まれる 夫の大助さん「いとおしい」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90955",
+          "description": "血液のがんで闘病の末、亡くなった漫才コンビ「宮川大助・花子」の宮川花子さんの通夜が13日夜、大阪・寝屋川市内で営まれました。 相方として、そして夫として支えた宮川大助さんは、花子さんへの感謝の気持ち…",
+          "pub_date": "2026-12-13T23:15:46+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "宮川大助 花子さん通夜で涙あふれ",
+          "link": "https://news.yahoo.co.jp/pickup/6606129?source=rss",
+          "description": "",
+          "pub_date": "2026-12-13T22:25:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974",
+          "description": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。 与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…",
+          "pub_date": "2026-12-14T07:20:26+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "消費減税法案 きょう本会議で採決",
+          "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T07:39:23+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "日銀短観 大企業の製造業は7期連続の改善",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91033",
+          "description": "日銀が14日発表した短観＝企業短期経済観測調査で、大企業の製造業の景気判断を示す指数は、プラス27ポイントと、前回の調査を3ポイント上回り、7期連続の改善となりました。",
+          "pub_date": "2026-12-14T11:01:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "大企業製造業 景況感35年ぶり水準",
+          "link": "https://news.yahoo.co.jp/pickup/6606160?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T09:39:10+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "米マイアミでG20開幕へ 高市首相到着 AIやエネルギーなど議論",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+      "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰り広げられる見通しです。",
+      "pub_date": "2026-12-14T08:50:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "バンコク チャオプラヤ川 フェリーが桟橋に衝突 日本人5人けが",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+      "description": "タイの首都バンコクを流れるチャオプラヤ川で外国人観光客らを乗せたフェリーが桟橋に衝突する事故があり、警察などによりますと、日本人5人を含む24人がけがをしました。 運輸当局は観光客の利用が増える年末…",
+      "pub_date": "2026-12-14T04:40:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「ルフィ」広域強盗事件 詐欺グループトップにきょう判決",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90946",
+      "description": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われている特殊詐欺グループのトップの渡邉優樹被告に14日、判決が言い渡されます。 検察が殺意を認定していない強盗致死事件として…",
+      "pub_date": "2026-12-14T07:18:25+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書 与党議論本格化の見通し 非核三原則など集約焦点に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90970",
+      "description": "安全保障関連の3文書の年内の改定に向けて、自民党と日本維新の会の作業チームが14日も協議を行うなど今週、与党内の議論が本格化する見通しです。 非核三原則の扱いをめぐっては自民と維新の間で温度差が出る…",
+      "pub_date": "2026-12-14T07:21:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ゼレンスキー大統領「和平妨げるのはロシア」 G20各国をけん制",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91010",
+      "description": "ウクライナのゼレンスキー大統領は、G20＝主要20か国の首脳会議を前にロシアが常に和平プロセスを妨げてきたと指摘したうえで「ロシアを国際舞台で歓迎しようとする際に、この明白な事実を忘れるべきではない」…",
+      "pub_date": "2026-12-14T06:56:37+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米で中国系移民襲撃死を受けアジア系への暴力に抗議する集会",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90962",
+      "description": "アメリカでは中国人の移民の男性がニューヨークの地下鉄で襲われ、その後、死亡した事件をきっかけに、アジア系の人たちに対する差別や暴力に抗議する動きが広がっています。",
+      "pub_date": "2026-12-14T07:37:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "仏大統領選 急伸する右派リスナール氏が初の大規模集会",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91034",
+      "description": "来年春のフランス大統領選挙をめぐり、最近の世論調査で急速に支持を伸ばしているカンヌ市長のリスナール氏が初めて大規模な集会を開き、経済面での規制緩和や移民政策の厳格化の必要性などを訴えました。",
+      "pub_date": "2026-12-14T08:17:14+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "熊本 九州道下り宮原SA付近で車6台の事故 5人搬送",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91045",
+      "description": "14日、熊本県氷川町の九州自動車道で車6台が関係する事故があり、警察によりますとこれまでに5人が病院に搬送されました。いずれも搬送時に意識はあったということで、警察が事故の詳しい状況を調べています。",
+      "pub_date": "2026-12-14T10:13:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
+      "description": "スマートフォンの画面に表示された広告の閉じ方がわかりにくいなど、「消せない広告」に対する苦情が近年、急増していることがJARO＝日本広告審査機構のまとめでわかりました。中には、わざとわかりにくくしてい…",
+      "pub_date": "2026-12-14T07:28:50+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91062",
+      "description": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。 …",
+      "pub_date": "2026-12-14T11:16:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "この苦しみは長すぎる ガザの住民",
+      "link": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T22:55:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NY中国人死亡遺族に寄付19億円超",
+      "link": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T23:06:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "利上げ公算大 住宅ローン負担は",
+      "link": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T22:22:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "施設葬 新しい葬儀の形として注目",
+      "link": "https://news.yahoo.co.jp/pickup/6606132?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T22:57:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中井亜美の活躍 本田紗来に刺激",
+      "link": "https://news.yahoo.co.jp/pickup/6606135?source=rss",
+      "description": "",
+      "pub_date": "2026-12-13T23:46:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東は真冬のような寒さに 対策を",
+      "link": "https://news.yahoo.co.jp/pickup/6606141?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T06:31:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "茨城県議選 自民は10人が落選",
+      "link": "https://news.yahoo.co.jp/pickup/6606143?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T06:49:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マンション12階で火事 84歳死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606142?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T06:40:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マクドナルド 鬼滅の刃とコラボ",
+      "link": "https://news.yahoo.co.jp/pickup/6606144?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:08:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神・及川雅貴 結婚していた",
+      "link": "https://news.yahoo.co.jp/pickup/6606145?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:21:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "久保建英がフル出場 勝利に貢献",
+      "link": "https://news.yahoo.co.jp/pickup/6606140?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T06:26:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "さくらももこ氏息子 作家デビュー",
+      "link": "https://news.yahoo.co.jp/pickup/6606146?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:21:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米イスラエル 来週にも首脳会談か",
+      "link": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:51:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "上司から無理やりキス 女性の怒り",
+      "link": "https://news.yahoo.co.jp/pickup/6606148?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:39:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DeNA MLB通算37発の大砲獲得へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606151?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T08:08:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "篠原涼子 ドラマで6人の子の母役",
+      "link": "https://news.yahoo.co.jp/pickup/6606147?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T07:26:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡県議 視察中ピラミッド観光か",
+      "link": "https://news.yahoo.co.jp/pickup/6606155?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T08:45:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "孤独死懸念 高齢者入居拒否相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606153?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T08:17:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "財源説明「十分でない」8割 ANN",
+      "link": "https://news.yahoo.co.jp/pickup/6606156?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T08:46:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ボーナス受け取って退職 どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606165?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T10:04:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新INFOBAR 誰が予約している?",
+      "link": "https://news.yahoo.co.jp/pickup/6606158?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T09:12:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "セルビアで工場爆発 献血に長い列",
+      "link": "https://news.yahoo.co.jp/pickup/6606164?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T10:02:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "釣りに向かったボート転覆 死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606161?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T10:01:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "企業が選ぶ今年の漢字 1位「変」",
+      "link": "https://news.yahoo.co.jp/pickup/6606169?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T10:59:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ボーナスに不満で退職 どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T10:30:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パンチくん献花台巡り 園がお願い",
+      "link": "https://news.yahoo.co.jp/pickup/6606175?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T11:28:57+09:00"
+    }
+  ]
+}
