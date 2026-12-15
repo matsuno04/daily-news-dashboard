@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-15",
+  "matched_at": "2026-12-15T11:46:06.080615+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "小泉防衛相「特別防衛監察」表明「私的訓練」後に自衛官死亡で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261214de91212",
+          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は、実態を調べるため特別防衛監察を行うことを明らかにしました。",
+          "pub_date": "2026-12-14T21:50:46+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "3尉死亡の私的訓練 別隊員も負傷",
+          "link": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T06:51:52+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "G20首脳会議始まる トランプ大統領は「平和」に意欲",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91564",
+          "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで始まりました。 議長を務めるトランプ大統領は初日の会合の冒頭「主に平和について話し合いたい」と述べ、ウクライナ情勢の解決に向けて取…",
+          "pub_date": "2026-12-15T11:20:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "G20開幕 貿易やAI巡る宣言注目",
+          "link": "https://news.yahoo.co.jp/pickup/6606271?source=rss",
+          "description": "",
+          "pub_date": "2026-12-14T23:50:18+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "国際ハッカー集団「AKIRA」に関連か 国際共同捜査で身柄確保",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91557",
+          "description": "警察庁は、世界中の企業にサイバー攻撃を仕掛けて身代金を要求していた国際ハッカー集団の資金の流れを解析し、国際共同捜査の結果、犯罪の実行に必要なサーバーを提供するなどしていた重要人物の身柄をルーマニアで…",
+          "pub_date": "2026-12-15T05:16:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ハッカー協力者拘束 日本警察貢献",
+          "link": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T07:58:15+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "“ルフィ”事件で詐欺グループトップに死刑判決 東京地裁",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91080",
+      "description": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われた特殊詐欺グループのトップ、渡邉優樹被告に対し、東京地方裁判所は「既存の強盗致死事件の枠組みでは捉えきれないような極めて卑劣…",
+      "pub_date": "2026-12-14T21:41:56+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "政府「核融合発電」に5年で最大1兆円投資へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91509",
+      "description": "次世代のエネルギー源として各国が開発を加速している核融合発電の実用化に向けて、政府は、来年度からの5年間で、最大1兆円を投資する方針を固めました。 必要な技術開発や発電実証プラントの建設などを進めて…",
+      "pub_date": "2026-12-14T22:26:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日産 開発期間を半分以下に短縮する自動車の新モデル公開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91489",
+      "description": "経営再建中の日産自動車は、顧客ニーズの変化に迅速に対応しようと、自動車の開発期間を従来の半分以下に短縮する取り組みの第1弾となる新しいモデルを公開しました。 自動車業界では中国メーカーの台頭を背景に…",
+      "pub_date": "2026-12-14T22:32:24+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "食料品の消費税減税関連法 異例の逆転可決で成立 8％から1％に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91500",
+      "description": "史上初の消費税率引き下げが決まりました。 食料品の消費税減税関連法は異例の逆転可決で成立しました。 2027年4月から2年間、食料品の消費税率は8％から1％に引き下げられます。 私たちの暮らしは…",
+      "pub_date": "2026-12-14T22:49:11+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "食料品の消費税減税 円滑な実施や政策効果が焦点",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
+      "description": "食料品の消費税減税関連法の成立を受けて、政府はレジの改修や影響が懸念される業界への支援など準備を加速させる方針です。消費税で初めてとなる税率引き下げを円滑に実施し、物価高対策としての効果を十分に実現で…",
+      "pub_date": "2026-12-15T04:57:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "与党“定数削減法案成立を”野党“企業団体献金の審議優先を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91539",
+      "description": "国会で食料品の消費税減税関連法が成立したことを受けて、与党側は、衆議院議員の定数削減法案など残る法案の成立に全力を挙げることにしています。 これに対し、野党側は、企業・団体献金の規制強化に向けた法案…",
+      "pub_date": "2026-12-15T06:58:43+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "イギリス ロシア機関のサイバー攻撃関与「ほぼ確実」で制裁",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91562",
+      "description": "イギリスの首相官邸は、ロシアがことし6月、イギリスのエネルギー部門にサイバー攻撃を行ったのは「ほぼ確実」だとして、ロシアの治安機関の一部の組織に対して制裁を科したことを明らかにしました。",
+      "pub_date": "2026-12-15T05:59:55+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "クマ被害対策 環境省 ガバメントハンターの人材像を初めて示す",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91270",
+      "description": "クマ被害の対策などを担う職員として全国の自治体で導入が進んでいる「ガバメントハンター」について、環境省は、捕獲だけでなく防除対策なども担えることが望ましいとする人材像を初めて明示しました。",
+      "pub_date": "2026-12-15T06:02:48+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日伊首脳会談 EV優遇措置について強い懸念伝達か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91565",
+      "description": "高市総理大臣は、訪問先のアメリカで、イタリアのメローニ首相と会談しました。 EU＝ヨーロッパ連合が検討する域内生産のEV＝電気自動車への優遇措置について、強い懸念を伝えたものとみられます。",
+      "pub_date": "2026-12-15T06:19:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "人口増加は全国186市区町村 半数は外国人住民増加で 都市部も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91527",
+      "description": "人口減少が進む中、全国の市区町村のうち、2026年の人口が2025年よりも増えたのは180余りで、そのおよそ半数では日本人住民が減少した一方、外国人住民が増加したことで総人口が増えたことがNHKのまと…",
+      "pub_date": "2026-12-15T07:35:11+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "新潟市の神社全焼の火事は放火か 警察が防犯カメラ映像を公開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91578",
+      "description": "2026年5月、新潟市の神社が全焼する火事があり、警察は放火された疑いがあるとして、関与したとみられる人物が写った防犯カメラの映像を公開して情報提供を呼びかけています。",
+      "pub_date": "2026-12-15T08:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ICC第1副所長 法に基づく国際秩序守る重要性を強調",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91569",
+      "description": "民主主義などの擁護に尽力したとして、EU＝ヨーロッパ連合の議会からICC＝国際刑事裁判所に賞が贈られるのを前にICCの第1副所長がNHKの単独インタビューに応じ、法に基づく国際秩序を守る重要性を強調し…",
+      "pub_date": "2026-12-15T07:39:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "リード切れた犬が女性かみ大けが 飼い主逮捕 去年も通行人かむ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91576",
+      "description": "神奈川県大和市で、散歩中の30代の女性がリードの切れた大型犬にかまれて大けがをし、警察は、管理を怠ったとして飼い主を重過失傷害の疑いで逮捕しました。",
+      "pub_date": "2026-12-15T08:31:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "イタリア産生ハム 2027年にも輸入再開へ 農林水産省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91595",
+      "description": "ブタの伝染病、ASF＝アフリカ豚熱の発生で輸入が停止されていたイタリア産の生ハムについて、農林水産省はイタリア政府と協議を行い、輸入を再開する条件に合意したと発表しました。400日以上熟成させることな…",
+      "pub_date": "2026-12-15T11:20:06+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "選挙中のSNS偽情報対策 収益化・AI対応など指針公表 総務省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91611",
+      "description": "選挙期間中にSNSで偽情報が拡散することなどへの対策として、総務省は、運営事業者に対し、閲覧数に応じて収益を得られる仕組みの厳格化や、AIで作成したコンテンツの明示などを推奨する指針をまとめました。",
+      "pub_date": "2026-12-15T10:55:52+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "全日空 不正アクセスで停止の会員向けサービスを再開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91608",
+      "description": "全日空は、不正アクセスで停止していた航空便のオンラインでのチェックインなど会員向けサービスを再開したと発表しました。これに伴う運航への影響は出ておらず、会員の個人情報などの外部への流出は確認されていな…",
+      "pub_date": "2026-12-15T10:34:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "殺人など10の罪 男に無期懲役求刑",
+      "link": "https://news.yahoo.co.jp/pickup/6606263?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T22:22:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "引っ越し手続きの一元化 課題も",
+      "link": "https://news.yahoo.co.jp/pickup/6606268?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T23:11:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "TDLで地面から水が噴出 運営謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6606259?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T21:56:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フィリピンでウミガメ大量死 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T21:53:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ドラムがスマホ持たず登壇 話さず",
+      "link": "https://news.yahoo.co.jp/pickup/6606267?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T22:45:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「なかよし」で連載中止 作者声明",
+      "link": "https://news.yahoo.co.jp/pickup/6606260?source=rss",
+      "description": "",
+      "pub_date": "2026-12-14T22:08:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市氏 中国の地震受け哀悼の書簡",
+      "link": "https://news.yahoo.co.jp/pickup/6606273?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T06:23:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "G自由契約ウィットリー SB獲得へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606276?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T07:13:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "加藤あい 10年ぶりドラマ出演決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606272?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T06:07:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大森元貴&浜辺美波 映像で夫婦役",
+      "link": "https://news.yahoo.co.jp/pickup/6606274?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T06:34:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新潟のトキエア 民事再生法申請へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T07:34:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車とトラックが正面衝突 男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606280?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T07:55:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映画1リットルの涙 新キャスト5人",
+      "link": "https://news.yahoo.co.jp/pickup/6606283?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T08:23:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "VIVANTさらなる続編に堺が言及",
+      "link": "https://news.yahoo.co.jp/pickup/6606278?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T07:36:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市首相が習主席と握手 G20",
+      "link": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:00:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年賀状引受日 カレンダー表記注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606287?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:06:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "C大阪が監督解任へ J2降格圏迫る",
+      "link": "https://news.yahoo.co.jp/pickup/6606288?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:00:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "月に休み「ほぼない」若手首長4割",
+      "link": "https://news.yahoo.co.jp/pickup/6606289?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:40:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年賀状引き受け12/20から 注意を",
+      "link": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:32:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ツクルバ 新卒33人内定取り消しへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606295?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T10:04:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "森保氏 ベルギー1部で指揮現実味",
+      "link": "https://news.yahoo.co.jp/pickup/6606294?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:58:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "貴島明日香 第1子出産を報告",
+      "link": "https://news.yahoo.co.jp/pickup/6606296?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T10:16:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "情報共有 文民統制に課題と防衛相",
+      "link": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T10:58:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "内閣府の車暴走 運転手を書類送検",
+      "link": "https://news.yahoo.co.jp/pickup/6606305?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:22:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ツクルバ 新卒内定合意解約協議へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T10:51:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鳥インフル防げるか ダチョウ研究",
+      "link": "https://news.yahoo.co.jp/pickup/6606291?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T09:28:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Netflix 60歳以上の恋リア制作へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606302?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:23:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "田口淳之介 ポーカーアジア大会V",
+      "link": "https://news.yahoo.co.jp/pickup/6606307?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:21:04+09:00"
+    }
+  ]
+}
