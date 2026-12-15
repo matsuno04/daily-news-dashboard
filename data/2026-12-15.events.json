@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "matched_at": "2026-12-15T11:46:06.080615+09:00",
+  "matched_at": "2026-12-15T19:18:11.756400+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -30,6 +30,26 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "陸自隊員死亡 報告内容めぐり 小泉防衛相「情報共有に課題」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91678",
+          "description": "陸上自衛隊の25歳の隊員が、長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、小泉防衛大臣は防衛省・自衛隊の情報共有のあり方に課題があるとして、特別防衛監察を行う中で改善…",
+          "pub_date": "2026-12-15T17:24:34+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "情報共有 文民統制に課題と防衛相",
+          "link": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T10:58:39+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "G20首脳会議始まる トランプ大統領は「平和」に意欲",
           "link": "https://news.web.nhk/newsweb/na/nd-20261215de91564",
           "description": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで始まりました。 議長を務めるトランプ大統領は初日の会合の冒頭「主に平和について話し合いたい」と述べ、ウクライナ情勢の解決に向けて取…",
@@ -45,7 +65,7 @@
       }
     },
     {
-      "event_id": "evt-0003",
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -61,6 +81,126 @@
           "link": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
           "description": "",
           "pub_date": "2026-12-15T07:58:15+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イタリア産生ハム 2027年にも輸入再開へ 農林水産省",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91595",
+          "description": "ブタの伝染病、ASF＝アフリカ豚熱の発生で輸入が停止されていたイタリア産の生ハムについて、農林水産省はイタリア政府と協議を行い、輸入を再開する条件に合意したと発表しました。400日以上熟成させることな…",
+          "pub_date": "2026-12-15T11:20:06+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イタリア産生ハム 輸入条件で合意",
+          "link": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T11:49:40+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "円相場 一時1ドル＝162円に迫る 米の追加利上げ観測で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91727",
+          "description": "15日の東京外国為替市場は、アメリカの追加の利上げ観測が高まりドルを買って円を売る動きが出て、円相場は一時1ドル＝162円台に迫る水準まで円安が進みました。",
+          "pub_date": "2026-12-15T12:17:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "円相場が下落 一時1ドル162円台",
+          "link": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T16:59:15+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "多摩動物公園 オオカミが一時逃走も捕獲 けが人なし 東京 日野",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91758",
+          "description": "15日午前、東京 日野市の多摩動物公園で飼育しているタイリクオオカミ1頭が展示場所から逃走し、およそ1時間半後に捕獲されました。園では去年12月にもオオカミが逃走していて、今回の原因について詳しく調べ…",
+          "pub_date": "2026-12-15T15:34:47+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "多摩動物公園で逃走 オオカミ捕獲",
+          "link": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T13:32:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「トキエア」民事再生法の適用を申請 新潟拠点の地域航空会社",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91797",
+          "description": "新潟空港を拠点とする地域航空会社「トキエア」は、経営に行き詰まり自力での再建が難しくなったとして、15日、東京地方裁判所に民事再生法の適用を申請しました。 申請は国内の航空会社としては2015年の「…",
+          "pub_date": "2026-12-15T15:27:08+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "トキエア 民事再生法の適用申請",
+          "link": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T15:32:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「タイムズカー」のパーク24 西川社長辞任へ 情報漏えいで引責",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91907",
+          "description": "子会社が運営する「タイムズカー」のシステムが不正アクセスを受け、運転免許証の画像などの個人情報が外部に漏えいしたパーク24は、経営上の責任をとって来月、西川光一社長が辞任し、代表権のない会長に退く人事…",
+          "pub_date": "2026-12-15T18:13:06+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "免許画像流出 パーク24社長が辞任",
+          "link": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T17:44:23+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "不動産仲介会社が新卒内定者に解約協議へ「市況停滞」理由に",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261215de91841",
+          "description": "「住宅ローン金利の上昇などを背景とした不動産市況の停滞」を理由に、中古マンションの仲介などを行う会社が来年度の新卒採用の内定者に対し、解約に向けて個別に協議すると発表しました。あわせて120人程度の希…",
+          "pub_date": "2026-12-15T15:26:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ツクルバ 新卒内定合意解約協議へ",
+          "link": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
+          "description": "",
+          "pub_date": "2026-12-15T10:51:16+09:00"
         }
       }
     }
@@ -159,17 +299,10 @@
     },
     {
       "source": "NHK",
-      "title": "イタリア産生ハム 2027年にも輸入再開へ 農林水産省",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91595",
-      "description": "ブタの伝染病、ASF＝アフリカ豚熱の発生で輸入が停止されていたイタリア産の生ハムについて、農林水産省はイタリア政府と協議を行い、輸入を再開する条件に合意したと発表しました。400日以上熟成させることな…",
-      "pub_date": "2026-12-15T11:20:06+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "選挙中のSNS偽情報対策 収益化・AI対応など指針公表 総務省",
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de91611",
       "description": "選挙期間中にSNSで偽情報が拡散することなどへの対策として、総務省は、運営事業者に対し、閲覧数に応じて収益を得られる仕組みの厳格化や、AIで作成したコンテンツの明示などを推奨する指針をまとめました。",
-      "pub_date": "2026-12-15T10:55:52+09:00"
+      "pub_date": "2026-12-15T18:02:37+09:00"
     },
     {
       "source": "NHK",
@@ -177,6 +310,69 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261215de91608",
       "description": "全日空は、不正アクセスで停止していた航空便のオンラインでのチェックインなど会員向けサービスを再開したと発表しました。これに伴う運航への影響は出ておらず、会員の個人情報などの外部への流出は確認されていな…",
       "pub_date": "2026-12-15T10:34:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "G20 “戦争やめろ”ロシアに非難相次ぐ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91617",
+      "description": "アメリカで開かれているG20＝主要20か国の首脳会議ではウクライナ情勢が議題に上がり、ヨーロッパなどの首脳が、オンラインで出席したロシアのプーチン大統領に恒久的な停戦などを迫りました。",
+      "pub_date": "2026-12-15T16:56:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "マンジャロ問題 対馬に大量発送の医療機関にヒアリングへ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91682",
+      "description": "長崎県の対馬市で、韓国人観光客が糖尿病の治療薬「マンジャロ」をダイエット目的で受け取るケースが問題となる中、厚生労働省は、市内の運送会社に医薬品とみられる荷物を多く送っている5つの医療機関に対し、適切…",
+      "pub_date": "2026-12-15T12:10:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "避難所の“TKBB”48時間で一定確保 目標設定で調整 防災庁",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91643",
+      "description": "災害関連死の対策を進める防災庁は、避難所の「トイレ・キッチン・ベッド・入浴」を示す「TKBB」について、災害の発生から48時間で一定の環境を整えるという、国として初めての目標を掲げる方向で調整している…",
+      "pub_date": "2026-12-15T11:54:18+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「ルフィ」事件 特殊詐欺グループトップ死刑判決 控訴意向示す",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91748",
+      "description": "「ルフィ」などと名乗る指示役らによる広域強盗事件で強盗致死などの罪に問われ、14日、死刑判決を受けた特殊詐欺グループのトップ、渡邉優樹被告が15日、NHKの記者との接見に応じ、判決を不服として控訴する…",
+      "pub_date": "2026-12-15T13:07:35+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "原子力潜水艦保有の是非検討し結論 政府 自民の会合で方針示す",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91764",
+      "description": "安全保障関連の3文書の年内の改定に向けて、自民党の安全保障調査会の幹部会合が開かれ、政府側は原子力潜水艦の保有の是非について検討したうえで結論を得るという趣旨の内容を3文書に記載する方針を示しました。",
+      "pub_date": "2026-12-15T13:48:23+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "防衛費の追加財源 5年間で16兆円程度を確保へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91862",
+      "description": "政府は来年度から5年間の防衛費について追加財源の確保に向けた案をまとめ、予算編成改革の取り組みや補助金の見直しなどにより5年間の総額で16兆円程度を確保するとしています。",
+      "pub_date": "2026-12-15T16:01:52+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "就職活動内定日 3か月前倒し7月1日以降に ガイドライン公表",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91733",
+      "description": "大学生の就職活動のルールについて、政府は、正式な内定日を現在よりも3か月前倒しして7月1日以降とすることなどを盛り込んだガイドラインを策定し公表しました。",
+      "pub_date": "2026-12-15T15:37:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "長年介護の100歳母親を殺害の罪 80歳息子に執行猶予の判決",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91620",
+      "description": "去年、東京 町田市の住宅で長年介護していた100歳の母親を殺害した罪に問われていた80歳の息子の裁判で、東京地方裁判所立川支部は「介護の負担は相当重く、同情の余地が大きい」として、執行猶予の付いた有罪…",
+      "pub_date": "2026-12-15T16:59:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県 服部知事 海外活動の不正支出 議員に返還請求の考え",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91965",
+      "description": "福岡県議会の海外活動をめぐる不正支出問題で、福岡県の服部知事は、不正な公費の支出の対象や金額を確定させた上で議員に返還を求める考えを示しました。",
+      "pub_date": "2026-12-15T18:05:00+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -334,24 +530,10 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "情報共有 文民統制に課題と防衛相",
-      "link": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
-      "description": "",
-      "pub_date": "2026-12-15T10:58:39+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "内閣府の車暴走 運転手を書類送検",
       "link": "https://news.yahoo.co.jp/pickup/6606305?source=rss",
       "description": "",
       "pub_date": "2026-12-15T11:22:40+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "ツクルバ 新卒内定合意解約協議へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
-      "description": "",
-      "pub_date": "2026-12-15T10:51:16+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -373,6 +555,195 @@
       "link": "https://news.yahoo.co.jp/pickup/6606307?source=rss",
       "description": "",
       "pub_date": "2026-12-15T11:21:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「陰謀系」起用 政府広報の問題点",
+      "link": "https://news.yahoo.co.jp/pickup/6606309?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:40:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バフェット氏が従業員に遺産 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6606315?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T12:25:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "売れる「トイレ個室広告」出稿増",
+      "link": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:54:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "多摩動物公園 オオカミ1頭が脱走",
+      "link": "https://news.yahoo.co.jp/pickup/6606317?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T12:56:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「未就学児のいじめ」現実と課題",
+      "link": "https://news.yahoo.co.jp/pickup/6606308?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:55:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "宮崎美穂 西武・長谷川信哉と結婚",
+      "link": "https://news.yahoo.co.jp/pickup/6606316?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T12:55:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大地震時に子どもだけ どう命守る",
+      "link": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T11:15:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国の地震「建物が一瞬で倒壊」",
+      "link": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T13:51:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山本祐大 10億円超契約までの歩み",
+      "link": "https://news.yahoo.co.jp/pickup/6606320?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T14:19:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "女子ゴルフ界の大変化 改革の背景",
+      "link": "https://news.yahoo.co.jp/pickup/6606303?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T14:16:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "海外同性婚の有効判断 市即時抗告",
+      "link": "https://news.yahoo.co.jp/pickup/6606322?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T15:10:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "17年前の女性殺害事件 2審も無罪",
+      "link": "https://news.yahoo.co.jp/pickup/6606321?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T14:26:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "人手不足倒産 退職止められぬ中小",
+      "link": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T15:14:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JAL 2歳から座席購入が必要に",
+      "link": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T15:19:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日米中首脳が貿易巡り応酬 G20",
+      "link": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T15:56:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DeNA加入の宗佑磨 背番号「1」",
+      "link": "https://news.yahoo.co.jp/pickup/6606328?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T15:43:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NYの中国人殺害 被告が無罪主張",
+      "link": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T16:19:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "夫婦はねられ 車いす押す妻が重体",
+      "link": "https://news.yahoo.co.jp/pickup/6606332?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T16:31:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Bleu Bleuet 会社更生法適用申請",
+      "link": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T16:38:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "湘南乃海 佐田の海の妹と結婚へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606333?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T16:49:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "夫婦はねられ 車いす押す妻が死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T17:17:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逃走オオカミ 昨年脱走した母の子",
+      "link": "https://news.yahoo.co.jp/pickup/6606336?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T17:05:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "二階堂ふみ 50年前の祖母の服愛用",
+      "link": "https://news.yahoo.co.jp/pickup/6606335?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T17:02:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コーセー 顧客3千人の顔写真流出",
+      "link": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T17:48:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ルネサス SHARP亀山第2工場買収",
+      "link": "https://news.yahoo.co.jp/pickup/6606338?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T17:45:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元AKB48 2026年に続々と結婚発表",
+      "link": "https://news.yahoo.co.jp/pickup/6606348?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T18:20:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "漫画家・近藤和久さん死去",
+      "link": "https://news.yahoo.co.jp/pickup/6606345?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T17:59:43+09:00"
     }
   ]
 }
