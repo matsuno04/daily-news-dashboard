@@ -1,36 +1,10 @@
 {
   "date": "2026-12-15",
-  "summarized_at": "2026-12-15T19:18:19.751154+09:00",
+  "summarized_at": "2026-12-15T21:46:14.286675+09:00",
   "model": "claude-haiku-5-5",
   "summaries": [
     {
       "event_id": "evt-0001",
-      "representative_source": "Yahoo!ニュース",
-      "representative_title": "3尉死亡の私的訓練 別隊員も負傷",
-      "representative_link": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
-      "body_url": "https://news.yahoo.co.jp/articles/ab98bd5af8f3bb53529f67c47444a92840031bff",
-      "body_excerpt": "陸上自衛隊の3等陸尉が長野県松本市の山中での私的な訓練に参加した後、死亡した事件で、3尉と共に「受講者」として参加した別の隊員も負傷していたことが15日、捜査関係者への取材で分かった。命に別条はない。県警は、私的訓練を主催した陸自OBらから暴行されたとみて、裏付けを進めている。 長野県警によると、亡くなった3尉は9月19～22日に暴行されたとみられる。関係者によると、3尉は袋をかぶせられたり、むちや竹刀で殴られたりしたとみられる。県警はむちと竹刀を押収した。 私的訓練は兵庫県尼崎市の会社代表の陸自OBが主催し、松本駐屯地の3等陸曹2人、板妻駐屯地（静岡県）と信太山駐屯地（大阪府）の2曹が「指導役」として参加。受講者は亡くなった3尉と負傷した隊員の2人だった。 参加者の一部は、長野県警の任意の調べに「精神力を鍛えるための訓練だった」と供述。「いじめのようだった」との話もしている。 3尉の遺族によると、3尉は同様の活動に複数回参加。考え方が違うとして家族に「やめたい」と伝えていた。",
-      "thin_body": false,
-      "refused": false,
-      "headline": "3尉死亡の私的訓練 別隊員も負傷",
-      "summary": "陸上自衛隊の3等陸尉が長野県松本市の山中での私的な訓練に参加した後に死亡した事件で、受講者として参加した別の隊員も負傷していたことが分かった。命に別条はない。県警は、私的訓練を主催した陸自OBらから暴行されたとみて裏付けを進めている。参加者の一部は「精神力を鍛えるための訓練だった」と供述し、「いじめのようだった」との話もしている。",
-      "category": "社会"
-    },
-    {
-      "event_id": "evt-0002",
-      "representative_source": "Yahoo!ニュース",
-      "representative_title": "情報共有 文民統制に課題と防衛相",
-      "representative_link": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
-      "body_url": "https://news.yahoo.co.jp/articles/d3fdf93565eb5d12cdf27600a35bdc76cc2b2e2c",
-      "body_excerpt": "長野県松本市の山中で行われた陸上自衛隊員らによる私的な「訓練」後に20歳代の3等陸尉の男性が死亡した事件で、小泉進次郎防衛相は15日の記者会見で「（報道が出た後の）12月8日に受けたような報告が（当初から）あれば対応は違った。情報共有、連絡体制に不備があったと思う」と省みた。「シビリアンコントロール（文民統制）の課題があったかもしれない」とも述べた。 小泉氏は14日の臨時記者会見で、3等陸尉が亡くなった翌日の9月25日、「隊員が、隊外の格闘技イベントに参加した後に亡くなった」という内容の報告を受けたと説明していた。 小泉氏は全防衛省職員と自衛官を対象に、類似の「私的訓練」も含めた実態解明や事件後の防衛省対応の検証などを目指す特別防衛監察を指示している。【宮城裕也】",
-      "thin_body": false,
-      "refused": false,
-      "headline": "情報共有に文民統制の課題、防衛相が認める",
-      "summary": "長野県松本市の山中で陸上自衛隊員らによる私的な「訓練」後に20歳代の3等陸尉の男性が死亡した事件で、小泉進次郎防衛相は15日の記者会見で、情報共有と連絡体制に不備があったと省みて、文民統制の課題があったかもしれないと述べた。小泉氏は全防衛省職員と自衛官を対象に、類似の「私的訓練」も含めた実態解明や事件後の防衛省対応の検証などを目指す特別防衛監察を指示している。",
-      "category": "社会"
-    },
-    {
-      "event_id": "evt-0003",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "G20開幕 貿易やAI巡る宣言注目",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606271?source=rss",
@@ -43,7 +17,7 @@
       "category": "国際"
     },
     {
-      "event_id": "evt-0004",
+      "event_id": "evt-0002",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "ハッカー協力者拘束 日本警察貢献",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
@@ -56,7 +30,7 @@
       "category": "社会"
     },
     {
-      "event_id": "evt-0005",
+      "event_id": "evt-0003",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "イタリア産生ハム 輸入条件で合意",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
@@ -69,7 +43,7 @@
       "category": "経済"
     },
     {
-      "event_id": "evt-0006",
+      "event_id": "evt-0004",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "円相場が下落 一時1ドル162円台",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
@@ -82,7 +56,7 @@
       "category": "経済"
     },
     {
-      "event_id": "evt-0007",
+      "event_id": "evt-0005",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "多摩動物公園で逃走 オオカミ捕獲",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
@@ -95,7 +69,7 @@
       "category": "社会"
     },
     {
-      "event_id": "evt-0008",
+      "event_id": "evt-0006",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "トキエア 民事再生法の適用申請",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
@@ -108,7 +82,20 @@
       "category": "経済"
     },
     {
-      "event_id": "evt-0009",
+      "event_id": "evt-0007",
+      "representative_source": "Yahoo!ニュース",
+      "representative_title": "ツクルバ 新卒内定合意解約協議へ",
+      "representative_link": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
+      "body_url": "https://news.yahoo.co.jp/articles/b90a830edee1457b86081ab6ca8dedb97a189273",
+      "body_excerpt": "中古やリノベーション住宅の流通プラットフォーム「ｃｏｗｃａｍｏ（カウカモ）」を展開する「ツクルバ」は１４日、新卒採用の内定者に合意解約の協議を申し入れる方針を発表した。 発表によると、新卒採用内定者３３人に、個別に労働契約の合意解約協議を申し入れる予定で、補償金の支給や就職支援を提示するという。また同社では、１２０人程度の希望退職も募集する。 有価証券報告書などによると、２０２６年７月期の連結売上高は前期比３９・７％増の１１３億円、最終利益は１９・５％増の１億円、従業員数は２８９人だった。２７年７月期は１億円の最終赤字を見込んでいる。 同社は、「住宅ローン金利の上昇などを背景とした不動産市況の停滞で、組織規模に応じた収益獲得が実現できていない」としている。",
+      "thin_body": false,
+      "refused": false,
+      "headline": "ツクルバ、新卒内定者33人に合意解約の協議を申し入れへ",
+      "summary": "ツクルバは新卒採用の内定者33人に、個別に労働契約の合意解約協議を申し入れる方針を発表した。補償金の支給や就職支援を提示するという。同社は120人程度の希望退職も募集する。同社は「住宅ローン金利の上昇などを背景とした不動産市況の停滞で、組織規模に応じた収益獲得が実現できていない」としている。",
+      "category": "経済"
+    },
+    {
+      "event_id": "evt-0008",
       "representative_source": "Yahoo!ニュース",
       "representative_title": "免許画像流出 パーク24社長が辞任",
       "representative_link": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
@@ -121,22 +108,22 @@
       "category": "経済"
     },
     {
-      "event_id": "evt-0010",
+      "event_id": "evt-0009",
       "representative_source": "Yahoo!ニュース",
-      "representative_title": "ツクルバ 新卒内定合意解約協議へ",
-      "representative_link": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
-      "body_url": "https://news.yahoo.co.jp/articles/b90a830edee1457b86081ab6ca8dedb97a189273",
-      "body_excerpt": "中古やリノベーション住宅の流通プラットフォーム「ｃｏｗｃａｍｏ（カウカモ）」を展開する「ツクルバ」は１４日、新卒採用の内定者に合意解約の協議を申し入れる方針を発表した。 発表によると、新卒採用内定者３３人に、個別に労働契約の合意解約協議を申し入れる予定で、補償金の支給や就職支援を提示するという。また同社では、１２０人程度の希望退職も募集する。 有価証券報告書などによると、２０２６年７月期の連結売上高は前期比３９・７％増の１１３億円、最終利益は１９・５％増の１億円、従業員数は２８９人だった。２７年７月期は１億円の最終赤字を見込んでいる。 同社は、「住宅ローン金利の上昇などを背景とした不動産市況の停滞で、組織規模に応じた収益獲得が実現できていない」としている。",
+      "representative_title": "JAL 2歳から座席購入が必要に",
+      "representative_link": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
+      "body_url": "https://news.yahoo.co.jp/articles/500593e4981815c0559acd208104c56b6b116b6b",
+      "body_excerpt": "日本航空（JAL）は15日、国内線で、これまで座席を利用しない3歳未満は無料としていた「幼児」の対象年齢を2歳未満に引き下げると発表した。2028年3月26日搭乗分以降は、2歳の子どもは座席の購入が必要となる。 これまで、3歳未満の幼児は大人1人につき、幼児1人がひざの上に座る形で無料だった。今回の変更では、この幼児の対象を2歳未満に引き下げる。 また、国内線普通席の手荷物について、無料で預けられる荷物を2個までとすることも明らかにした。 JALによると、これまでは一人あたり20キログラムまでは無料としていて、個数の制限はなかった。今後は普通席の場合、2個まで無料とし、1個あたりの重量は23キログラムまでとする。個数制限はつけるものの、預けられる重量は増える。ファーストクラスは3個まで無料、1個あたり32キロとなる。 こうした変更は、訪日客が増えるなか、国際線と国内線のサービスのルールを一部共通化するためだという。全日本空輸（ANA）でも、5月から幼児の年齢の2歳未満への引き下げや、預ける手荷物のルール変更をしている。（吉田貴司）朝日新聞社",
       "thin_body": false,
       "refused": false,
-      "headline": "ツクルバ、新卒内定者33人に合意解約の協議を申し入れへ",
-      "summary": "ツクルバは新卒採用の内定者33人に、個別に労働契約の合意解約協議を申し入れる方針を発表した。補償金の支給や就職支援を提示するという。同社は120人程度の希望退職も募集する。同社は「住宅ローン金利の上昇などを背景とした不動産市況の停滞で、組織規模に応じた収益獲得が実現できていない」としている。",
+      "headline": "JAL、2歳から座席購入が必要に 手荷物ルールも変更",
+      "summary": "日本航空（JAL）は国内線で、無料の「幼児」の対象を3歳未満から2歳未満に引き下げると発表した。2028年3月26日搭乗分以降、2歳の子どもは座席の購入が必要となる。国内線普通席の無料手荷物は2個までとし、1個あたり23キログラムまでとする。訪日客が増えるなか、国際線と国内線のサービスのルールを一部共通化するためだという。",
       "category": "経済"
     }
   ],
   "failed_event_ids": [],
   "usage": {
-    "input_tokens": 8042,
-    "output_tokens": 3081
+    "input_tokens": 1176,
+    "output_tokens": 203
   }
 }
