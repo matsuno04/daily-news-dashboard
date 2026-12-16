@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "matched_at": "2026-12-16T15:06:18.027462+09:00",
+  "matched_at": "2026-12-16T21:46:06.643065+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -13,7 +13,7 @@
           "title": "G20首脳会議が閉幕 各国の姿勢の違いが改めて浮き彫りに",
           "link": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
           "description": "G20＝主要20か国の首脳会議は、2日間の日程を終え閉幕しました。通常は大半が非公開で行われる会合は、初日に続き2日目も報道陣に公開され、ウクライナ情勢やエネルギー政策などで、各国の姿勢の違いが改めて…",
-          "pub_date": "2026-12-16T12:03:38+09:00"
+          "pub_date": "2026-12-16T18:49:04+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -30,26 +30,6 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
-          "description": "G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれました。",
-          "pub_date": "2026-12-16T07:51:15+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "G20成果文書 AI規制に踏み込まず",
-          "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
-          "description": "",
-          "pub_date": "2026-12-16T10:10:43+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0003",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
           "title": "ロシアとウクライナが500人ずつ捕虜を交換",
           "link": "https://news.web.nhk/newsweb/na/nd-20261216de92183",
           "description": "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。",
@@ -61,6 +41,26 @@
           "link": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
           "description": "",
           "pub_date": "2026-12-16T06:39:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+          "description": "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。 米中首脳会談を前に日米両国の首脳が意見を交わした形で、高市総理大臣は新たな「国…",
+          "pub_date": "2026-12-16T11:14:02+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日米首脳が会談 G20で首相訪米中",
+          "link": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T08:02:23+09:00"
         }
       }
     },
@@ -143,6 +143,86 @@
           "pub_date": "2026-12-16T10:55:54+09:00"
         }
       }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92232",
+          "description": "火星の衛星に向けて飛行を続けている日本の探査機「MMX」が、搭載されているスーパーハイビジョンカメラを使って目的地の火星を撮影した初めての画像が、12月16日公開されました。",
+          "pub_date": "2026-12-16T13:47:36+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日本の探査機 試し撮りで火星写す",
+          "link": "https://news.yahoo.co.jp/pickup/6606452?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T16:06:18+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92441",
+          "description": "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。 3人は病院に搬送され、警察によりますとこのうち1人は骨盤を折る大けがをしたという…",
+          "pub_date": "2026-12-16T17:06:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "歩道のアーケード倒壊 3人下敷き",
+          "link": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T17:01:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "三菱重工 航空機部品の金型など無償保管させ勧告 公取委",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92393",
+          "description": "三菱重工業が、航空機の主翼の部品の製造などを委託していた事業者に対して長期間発注しない部品の金型などを無償で保管させていたとして、公正取引委員会は再発防止を求める勧告を出しました。",
+          "pub_date": "2026-12-16T15:30:36+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "三菱重に下請法違反で勧告 公取委",
+          "link": "https://news.yahoo.co.jp/pickup/6606453?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T16:22:46+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "自維 中小企業の租税特別措置 縮小し継続も「廃止含め検討」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92671",
+          "description": "来年度の税制改正に向けて、自民・維新両党の税制調査会の幹部が協議し、今年度末に期限を迎える中小企業向けの「賃上げ促進税制」などの租税特別措置をめぐり、適用する要件を厳しくして措置を継続する一方、次の期…",
+          "pub_date": "2026-12-16T19:15:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中小企業税優遇 年3千億円削減へ",
+          "link": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T10:18:13+09:00"
+        }
+      }
     }
   ],
   "unmatched": [
@@ -155,17 +235,17 @@
     },
     {
       "source": "NHK",
+      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+      "description": "G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれました。",
+      "pub_date": "2026-12-16T07:51:15+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "高市首相 日米首脳会談で\"国家安保戦略近く発表\"伝える",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
       "description": "高市総理大臣は、訪問先のアメリカで記者会見し、トランプ大統領と日本時間の16日朝に会談し、新たな「国家安全保障戦略」を近く発表することを伝えるとともに、ロシアの治安機関による北海道新聞の記者の拘束につ…",
       "pub_date": "2026-12-16T10:00:42+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
-      "description": "アメリカを訪れた高市総理大臣は、日本時間の16日朝にトランプ大統領と会談し、揺るぎない日米同盟をあらためて確認しました。 米中首脳会談を前に日米両国の首脳が意見を交わした形で、高市総理大臣は新たな「国…",
-      "pub_date": "2026-12-16T11:14:02+09:00"
     },
     {
       "source": "NHK",
@@ -193,7 +273,7 @@
       "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92291",
       "description": "「私的な訓練」と称した集まりに参加した陸上自衛隊の25歳の隊員が死亡した事件で、防衛省は隊員が死亡したその日のうちに遺族から、「『訓練』への参加を口外したことで隊員が主催者側から金銭を要求されていたよ…",
-      "pub_date": "2026-12-16T12:01:00+09:00"
+      "pub_date": "2026-12-16T19:41:30+09:00"
     },
     {
       "source": "NHK",
@@ -211,17 +291,115 @@
     },
     {
       "source": "NHK",
-      "title": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92232",
-      "description": "火星の衛星に向けて飛行を続けている日本の探査機「MMX」が、搭載されているスーパーハイビジョンカメラを使って目的地の火星を撮影した初めての画像が、12月16日公開されました。",
-      "pub_date": "2026-12-16T13:47:36+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "入管収容女性死亡 判決受け遺族が控訴断念求める申し入れ",
       "link": "https://news.web.nhk/newsweb/na/nd-20261216de92367",
       "description": "2021年、名古屋市の入管施設で収容中に亡くなったスリランカ人女性の遺族が国を訴えた裁判で、国に賠償を命じる判決が言い渡されたことを受けて、遺族と弁護団は16日、法務省を訪れ控訴を断念するよう申し入れ…",
       "pub_date": "2026-12-16T14:02:30+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県議会の海外活動 議員のマッサージ費用も公費から支出か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92349",
+      "description": "福岡県議会の海外活動で不正な公費の支出が相次いで明らかになる中、2025年、韓国を訪問した際、当時の議員4人が受けたとするマッサージ費用の請求があり、バスの借り上げ代を水増しするなどの手口で、公費から…",
+      "pub_date": "2026-12-16T15:40:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "国民 安保3文書“サイバーや認知戦強化 非核三原則堅持”提言",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92378",
+      "description": "安全保障関連の3文書の改定をめぐり、国民民主党はサイバー攻撃や認知戦への対処能力を強化することや非核三原則の堅持などを求める政府への提言をまとめました。",
+      "pub_date": "2026-12-16T14:45:20+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92395",
+      "description": "運転免許証の画像など個人情報が外部に漏えいした「タイムズカー」を運営するパーク24の西川社長は、オンラインの説明会で陳謝したうえで、来年2月に相談窓口を設置し、必要に応じて弁護士による支援や個別の補償…",
+      "pub_date": "2026-12-16T18:26:27+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "南鳥島沖海底レアアース“2030年代前半の生産開始目指し検討”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92448",
+      "description": "南鳥島周辺の海底レアアース資源をめぐり、政府の有識者会議は、2030年代前半に産業規模での生産開始を目指し、採掘方法やコスト削減のあり方などを検討していくことになりました。",
+      "pub_date": "2026-12-16T16:25:23+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "参院野党6党 参院特別委“関文科相ら出席で十分な質疑時間を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92439",
+      "description": "参議院の野党6党は、関文部科学大臣の政治資金パーティーなどについてただす必要があるとして、参議院の特別委員会で関大臣らが出席して行う質疑の時間を十分確保するよう、与党側に求めていく方針をあらためて確認…",
+      "pub_date": "2026-12-16T16:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宝HD臨時株主総会 社外取締役1人を解任 米投資ファンド提案",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92485",
+      "description": "酒造大手の宝酒造などを傘下に置く「宝ホールディングス」の臨時株主総会が京都市で開かれ、業績の低迷などを理由に大株主であるアメリカの投資ファンドが提案していた、社外取締役である弁護士の友常理子氏の解任を…",
+      "pub_date": "2026-12-16T16:50:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "競馬G1制した前川調教師 JRA女性初「ほっとした」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92459",
+      "description": "12月、JRA＝日本中央競馬会の女性の調教師で初めてG1レースを制した前川恭子調教師がNHKの取材に応じ、「責任を果たすことができて、ほっとしている」と思いを語りました。",
+      "pub_date": "2026-12-16T16:46:32+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "小沢氏に近い立民参院議員5人が離党届提出 新党設立へ調整",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92610",
+      "description": "立憲民主党の羽田次郎氏ら党所属の参議院議員5人が16日、離党届を提出しました。羽田氏らは小沢一郎元衆議院議員に近く、新党を設立する方向で調整を進めることにしています。",
+      "pub_date": "2026-12-16T18:01:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トレンドマイクロで個人情報が漏えい ぜい弱性悪用の攻撃",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92601",
+      "description": "セキュリティー会社の「トレンドマイクロ」は不正アクセスを受けて、販売代理店などが利用するサイトに登録していた利用者の一部の個人情報が漏えいしたと15日、発表しました。",
+      "pub_date": "2026-12-16T18:19:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "女性2人承諾殺人事件 2審で弁護側「刑が重すぎる」と主張",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92523",
+      "description": "20代の女性2人を同意を得て殺害したとして承諾殺人の罪などに問われ、1審で懲役10年を言い渡された被告の2審の裁判が東京高等裁判所で開かれ、弁護側は「刑が重すぎる」などと主張しました。",
+      "pub_date": "2026-12-16T17:28:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書 自民と維新が協議 週内の閣議決定視野に詰めの調整",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92652",
+      "description": "安全保障関連の3文書の年内の改定に向けて、自民党と日本維新の会の作業チームが協議を行い、非核三原則の扱いや原子力潜水艦の保有の是非をめぐって意見を交わしました。 16日は結論が出なかったものの、両党は…",
+      "pub_date": "2026-12-16T18:45:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "エヌビディア フアンCEOさらに多くの女性と関係の報道",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92657",
+      "description": "アメリカの有力紙、「ニューヨーク・タイムズ」は、半導体大手「エヌビディア」のジェンスン・フアンCEOがこれまで明らかにしていた以外に複数の外国人女性と親密な関係にあったことを認めたと報じました。 連…",
+      "pub_date": "2026-12-16T18:52:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "りそな銀行 マンション管理組合の口座番号など漏えい可能性",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92678",
+      "description": "りそな銀行は、業者への支払いなどをネット上で行うマンションの管理組合向けのサービスが不正アクセスを受け、管理組合の担当者の氏名や登録した口座番号などの情報が漏えいした可能性があると明らかにしました。",
+      "pub_date": "2026-12-16T19:24:51+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "不正送金された資産はどこへ “外国人トクリュウ”の実態",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92385",
+      "description": "被害が相次ぐ口座からの不正送金で奪われた金はどこへ消えているのか。 山形県の企業などのインターネット口座から預金が相次いで奪われた連続不正送金事件で、警察が捜査したところ、ベトナム人数十人のグループ…",
+      "pub_date": "2026-12-16T19:54:15+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "山口県警ボーナス未払い 時効分を互助会が補填へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92694",
+      "description": "山口県警察本部でシステムへの入力ミスにより警察官500人余りのボーナスなどの一部が未払いとなっている問題で、県警は法律による時効で請求権が失われたおよそ5000万円については、警察職員が加入する福利厚…",
+      "pub_date": "2026-12-16T20:20:43+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -281,13 +459,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "日米首脳が会談 G20で首相訪米中",
-      "link": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
-      "description": "",
-      "pub_date": "2026-12-16T08:02:23+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "一部自衛官の「私的訓練」常態化",
       "link": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
       "description": "",
@@ -330,17 +501,17 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "G20成果文書 AI規制に踏み込まず",
+      "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T10:10:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "原潜の結論速やかに 安保戦略原案",
       "link": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
       "description": "",
       "pub_date": "2026-12-16T09:28:04+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "中小企業税優遇 年3千億円削減へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
-      "description": "",
-      "pub_date": "2026-12-16T10:18:13+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -495,6 +666,223 @@
       "link": "https://news.yahoo.co.jp/pickup/6606440?source=rss",
       "description": "",
       "pub_date": "2026-12-16T14:21:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "EV車の重さに応じ税負担増 方針",
+      "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T15:14:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中小企業に賃上げ6%の壁 どう対応",
+      "link": "https://news.yahoo.co.jp/pickup/6606445?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T14:59:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元WEST.重岡ら3人 個人FCを発足",
+      "link": "https://news.yahoo.co.jp/pickup/6606443?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T15:03:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "台風25号での千葉県停電 全て解消",
+      "link": "https://news.yahoo.co.jp/pickup/6606450?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T15:33:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "別の「私的訓練」の様子 密着取材",
+      "link": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T14:49:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シェアハウスに赤ちゃん遺体 捜査",
+      "link": "https://news.yahoo.co.jp/pickup/6606451?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T15:41:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "LUUPに追突され重傷 男性憤り",
+      "link": "https://news.yahoo.co.jp/pickup/6606447?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T15:26:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "香川真司が手術 C大阪また痛手",
+      "link": "https://news.yahoo.co.jp/pickup/6606449?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T15:35:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "BIGBANGが9年ぶり東京D公演 熱狂",
+      "link": "https://news.yahoo.co.jp/pickup/6606454?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T16:09:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "G20宣言「気候変動」に言及なし",
+      "link": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T16:57:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "エーザイ 39年ぶりにトップ交代",
+      "link": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T17:08:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アシアナ航空 38年の歴史に幕",
+      "link": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T17:01:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "塩パン 韓国スタイルで再ブーム",
+      "link": "https://news.yahoo.co.jp/pickup/6606462?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T17:20:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "他局 VIVANT想起させるキャスト",
+      "link": "https://news.yahoo.co.jp/pickup/6606457?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T16:36:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アスベスト労災認定 年千人超続く",
+      "link": "https://news.yahoo.co.jp/pickup/6606472?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T18:07:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "子が夜泣き 眠れぬ母が集うカフェ",
+      "link": "https://news.yahoo.co.jp/pickup/6606478?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T18:14:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "無料でPC配布した「電脳村」の今",
+      "link": "https://news.yahoo.co.jp/pickup/6606468?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T17:54:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DeNA大貫「頭真っ白」育成打診時",
+      "link": "https://news.yahoo.co.jp/pickup/6606474?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T18:23:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NHK会長「豊臣兄弟!」を高評価",
+      "link": "https://news.yahoo.co.jp/pickup/6606466?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T17:29:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "妻の事故時SP不在は防衛相の判断",
+      "link": "https://news.yahoo.co.jp/pickup/6606480?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T19:16:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「マキバオー」新作アニメが決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606479?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T18:42:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "消防団員に「日本国籍」は必要か",
+      "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T20:24:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "クマ対策 狩猟税免除の対象拡大へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606471?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T17:54:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "生徒から暴力 教師たちの苦しみ",
+      "link": "https://news.yahoo.co.jp/pickup/6606482?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T19:55:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "勤務時間外の連絡制限 実現する?",
+      "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T19:09:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DHだけじゃない プロ野球大変革",
+      "link": "https://news.yahoo.co.jp/pickup/6606487?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T20:26:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "湘南乃海「義兄弟対決」が実現",
+      "link": "https://news.yahoo.co.jp/pickup/6606473?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T18:08:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "龍真咲「たったの7カ月」の娘死去",
+      "link": "https://news.yahoo.co.jp/pickup/6606481?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T19:52:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "首相と習氏対話「台湾」発言後初",
+      "link": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T20:20:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練 指導役が同意書求めたか",
+      "link": "https://news.yahoo.co.jp/pickup/6606491?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T21:27:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AIだけが書き込めるサイト 注目",
+      "link": "https://news.yahoo.co.jp/pickup/6606489?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T21:18:36+09:00"
     }
   ]
 }
