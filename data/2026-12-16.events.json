@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-16",
+  "matched_at": "2026-12-16T11:46:02.488157+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "G20首脳会議が閉幕 各国の姿勢の違いが改めて浮き彫りに",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92193",
+          "description": "G20＝主要20か国の首脳会議は、2日間の日程を終え閉幕しました。通常は大半が非公開で行われる会合は、初日に続き2日目も報道陣に公開され、ウクライナ情勢やエネルギー政策などで、各国の姿勢の違いが改めて…",
+          "pub_date": "2026-12-16T11:20:18+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "G20閉幕 トランプ氏「成功」も溝",
+          "link": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T08:47:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ロシアとウクライナが500人ずつ捕虜を交換",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92183",
+          "description": "ロシアとウクライナは新たに500人ずつ捕虜を交換し、先にアメリカのトランプ大統領が仲介した大規模な捕虜交換に関する合意の一環とみられます。",
+          "pub_date": "2026-12-16T05:50:28+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "露とウ捕虜交換 初日各500人解放",
+          "link": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T06:39:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相 トランプ大統領と約35分間会談",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+          "description": "日本政府は、G20サミットに出席した高市総理大臣が、日本時間の16日、アメリカのトランプ大統領とおよそ35分間、会談したと発表しました。 米中首脳会談を前に、日米両国の首脳が意見を交わした形です。",
+          "pub_date": "2026-12-16T07:34:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日米首脳が会談 G20で首相訪米中",
+          "link": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T08:02:23+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "“りくりゅう”ペアの三浦璃来さんと木原龍一さんが結婚発表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92200",
+          "description": "ことしのミラノ・コルティナオリンピックのフィギュアスケートのペアで日本勢として初めて金メダルを獲得した、“りくりゅう”ペアの三浦璃来さんと木原龍一さんがそれぞれのSNSで結婚したことを発表しました。",
+          "pub_date": "2026-12-16T07:29:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "りくりゅう三浦さん&木原さん結婚",
+          "link": "https://news.yahoo.co.jp/pickup/6606394?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T07:23:29+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相\"防衛省は報告含め反省 改善すべき\" 陸自隊員死亡事件",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92228",
+          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件について、高市総理大臣は、防衛省が特別防衛監察を通じて実態把握を速やかに行うとともに、みずからへの報告の…",
+          "pub_date": "2026-12-16T10:37:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "防衛省の報告巡り首相「反省を」",
+          "link": "https://news.yahoo.co.jp/pickup/6606419?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T11:19:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【発表】紅白歌合戦 ゲスト審査員8人決まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261216de92229",
+          "description": "大みそかに放送されるNHK紅白歌合戦のゲスト審査員に、フィギュアスケート“りくりゅう”ペアの三浦璃来さんと木原龍一さんなど、ことし、文化やスポーツの分野で活躍した以下の8人が選ばれました。",
+          "pub_date": "2026-12-16T11:02:43+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "紅白ゲスト審査員発表 松坂桃李ら",
+          "link": "https://news.yahoo.co.jp/pickup/6606421?source=rss",
+          "description": "",
+          "pub_date": "2026-12-16T11:18:36+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡 もう1人の「受講者」にも むちのような多数の傷",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92177",
+      "description": "長野県松本市で陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、死亡した隊員とともに「受講者」として参加していた別の隊員の体にもむちでたたかれたような傷が多数あったこ…",
+      "pub_date": "2026-12-16T05:39:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+      "description": "G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれました。",
+      "pub_date": "2026-12-16T07:51:15+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "高市首相 日米首脳会談で\"国家安保戦略近く発表\"伝える",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+      "description": "高市総理大臣は、訪問先のアメリカで記者会見し、トランプ大統領と日本時間の16日朝に会談し、新たな「国家安全保障戦略」を近く発表することを伝えるとともに、ロシアの治安機関による北海道新聞の記者の拘束につ…",
+      "pub_date": "2026-12-16T10:00:42+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ダウ平均株価 786ドル下落 ことしの上昇分を失う",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92198",
+      "description": "15日のニューヨーク株式市場では金融や小売りなど幅広い銘柄に売り注文が出て、ダウ平均株価の終値は前日と比べて786ドル4セント安い、4万7713ドル51セントでした。 ダウ平均株価は2026年に入っ…",
+      "pub_date": "2026-12-16T07:14:24+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "11月の貿易収支 1兆2166億円の赤字 赤字は7か月連続",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92212",
+      "description": "財務省が発表した11月の貿易統計によりますと輸出から輸入を差し引いた貿易収支は1兆2166億円の赤字になりました。 貿易収支が赤字となるのは7か月連続です。",
+      "pub_date": "2026-12-16T09:18:19+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米中首脳会談 ことし4回目 異例頻度 どこまで踏み込んだ議論に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92240",
+      "description": "G20＝主要20か国の首脳会議が閉幕したのに続き、アメリカのトランプ大統領と中国の習近平国家主席との夕食を交えた首脳会談がアメリカ南部フロリダ州で行われています。両首脳の対面での会談はことしに入って4…",
+      "pub_date": "2026-12-16T10:59:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3尉死亡 陸自トップが対応を釈明",
+      "link": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T22:36:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露とウ最大規模の捕虜交換へ 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T23:18:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "雪で滑り約300m滑落か 27歳が死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606379?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T23:07:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新潟の学校でも児童に「踏み絵」",
+      "link": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T21:56:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3COINS新作ボードゲーム発売中止",
+      "link": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T21:42:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ChatGPTにPC操作代行で新機能",
+      "link": "https://news.yahoo.co.jp/pickup/6606380?source=rss",
+      "description": "",
+      "pub_date": "2026-12-15T23:04:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田 松井監督と対面後の胸中語る",
+      "link": "https://news.yahoo.co.jp/pickup/6606388?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T06:09:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ろくでなしBLUES外伝 来年連載へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606391?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T07:25:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "一部自衛官の「私的訓練」常態化",
+      "link": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T07:52:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡県議会の視察 政活費水増しか",
+      "link": "https://news.yahoo.co.jp/pickup/6606400?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T08:23:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都営バス5本連続で満員通過 課題",
+      "link": "https://news.yahoo.co.jp/pickup/6606402?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T08:26:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JR四ツ谷駅去った除草ヤギ 今は",
+      "link": "https://news.yahoo.co.jp/pickup/6606399?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T08:13:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ワトフォード次期監督 森保氏浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6606397?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T07:50:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "野球の競技人口が減少 募る危機感",
+      "link": "https://news.yahoo.co.jp/pickup/6606406?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T09:08:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "G20成果文書 AI規制に踏み込まず",
+      "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T10:10:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "原潜の結論速やかに 安保戦略原案",
+      "link": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T09:28:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中小企業税優遇 年3千億円削減へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T10:18:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "散歩中にかみつく犬の事故 増加",
+      "link": "https://news.yahoo.co.jp/pickup/6606409?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T09:31:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "りくりゅう結婚 温かく見守って",
+      "link": "https://news.yahoo.co.jp/pickup/6606410?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T09:53:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広島カープ 強打の新外国人獲得へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606408?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T09:30:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小売り各社 食料品減税へ準備加速",
+      "link": "https://news.yahoo.co.jp/pickup/6606418?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T11:12:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東京都心で20日降雪の可能性 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T10:29:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "工場火災 元幹部ら起訴内容認める",
+      "link": "https://news.yahoo.co.jp/pickup/6606417?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T10:55:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "りくりゅう結婚 仲間から祝福の声",
+      "link": "https://news.yahoo.co.jp/pickup/6606420?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T11:07:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ゴジラ-0.0 オスカー受賞へ前進",
+      "link": "https://news.yahoo.co.jp/pickup/6606416?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T10:43:08+09:00"
+    }
+  ]
+}
