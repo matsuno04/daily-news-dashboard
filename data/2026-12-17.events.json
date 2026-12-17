@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-17",
+  "matched_at": "2026-12-17T11:46:01.591196+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
+          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、主催した元自衛隊員の会社役員と参加した現役の自衛隊員4人の合わせて5人が、死亡した隊員にむちや竹刀、…",
+          "pub_date": "2026-12-17T11:25:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "私的訓練 陸自隊員ら5人を逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6606509?source=rss",
+          "description": "",
+          "pub_date": "2026-12-17T06:54:42+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ドラフト1位 横浜高校の織田翔希投手が巨人に入団の意向",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92765",
+          "description": "プロ野球、巨人からドラフト1位で指名された横浜高校の織田翔希投手が巨人に入団する意向を固めたことが関係者への取材でわかりました。",
+          "pub_date": "2026-12-17T07:14:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "横浜・織田翔希 巨人入りを決断",
+          "link": "https://news.yahoo.co.jp/pickup/6606504?source=rss",
+          "description": "",
+          "pub_date": "2026-12-17T00:12:27+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "アメリカ4州がAI開発企業を提訴「安全性確認まで開発停止を」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
+          "description": "アメリカ東部のロードアイランド州など4つの州は、16日、アメリカや中国のAI開発企業を相手取り、リスクの高いモデルについては安全性を確保する体制が整うまで開発や公開を停止するよう求める訴えを起こしまし…",
+          "pub_date": "2026-12-17T07:09:59+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米4州司法長官ら 米中AI大手提訴",
+          "link": "https://news.yahoo.co.jp/pickup/6606511?source=rss",
+          "description": "",
+          "pub_date": "2026-12-17T07:49:39+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大阪 浪速区 多重事故で11人けが ひき逃げで捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92785",
+          "description": "17日未明、大阪 浪速区の市道で乗用車がタクシーに追突するなどあわせて車7台が関係する事故があり、あわせて11人がけがをしました。最初に追突した車の運転手が現場から立ち去っていて警察はひき逃げ事件とし…",
+          "pub_date": "2026-12-17T07:54:58+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "車が6台に衝突し11人重軽傷 逃走",
+          "link": "https://news.yahoo.co.jp/pickup/6606525?source=rss",
+          "description": "",
+          "pub_date": "2026-12-17T09:43:59+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "中部電 浜岡原発不正 元取締役に3160億円賠償求めよと株主請求",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92723",
+      "description": "中部電力は、浜岡原子力発電所の審査で地震の想定に関するデータを改ざんしていた問題で、株主から勝野哲前会長ら3人の元取締役に対し、3100億円あまりの損害賠償を求める訴えを起こすよう請求を受けたと発表し…",
+      "pub_date": "2026-12-16T21:57:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "政府 データセンターの騒音・排熱への対応強化へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92724",
+      "description": "全国各地で建設が進むデータセンターをめぐって、一部の事業者と周辺住民の間で摩擦も起きる中、政府は住民からの懸念の声が上がる騒音や排熱などへの対応を強化していく方針です。データセンターの一部は騒音の規制…",
+      "pub_date": "2026-12-16T22:03:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "野党 陸自“私的訓練”事件で情報共有のあり方などただす方針",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92769",
+      "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。",
+      "pub_date": "2026-12-17T05:09:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+      "description": "日銀は、きょうから金融政策決定会合を開きます。 前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…",
+      "pub_date": "2026-12-17T04:09:07+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書改定 自民と維新の作業チームが合意 あす閣議決定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+      "description": "安全保障関連の3文書の改定に向けて、自民・維新両党の作業チームは、非核三原則の扱いや原子力潜水艦の保有の是非をめぐる記載を含めて文言の調整を終え合意しました。政府は両党の手続きを経て、18日に3文書を…",
+      "pub_date": "2026-12-17T11:25:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京と地方の税収格差 高市首相と小池知事が会談 調整大詰め",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+      "description": "来年度の税制改正で最大の焦点となる東京とそれ以外の地域との税収格差の是正をめぐり、きょう高市総理大臣と東京都の小池知事が会談し、法人事業税のうち地方に再配分する割合の引き上げ幅などを協議する見通しです…",
+      "pub_date": "2026-12-17T06:39:27+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アシアナ航空が大韓航空と統合 38年の歴史に幕",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92745",
+      "description": "韓国最大手の航空会社、大韓航空と国内2位のアシアナ航空が17日経営統合し、アシアナ航空は40年近くの歴史に幕を下ろしました。",
+      "pub_date": "2026-12-17T03:57:26+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "民泊トラブル対応で観光庁が夜間・休日のコールセンター開設",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261216de92740",
+      "description": "騒音など民泊をめぐるトラブルが後を絶たないことから、観光庁は17日から東京 新宿区などで夜間や休日に近隣住民からの苦情を受け付けるコールセンターを開設し、情報の把握を進めることにしています。",
+      "pub_date": "2026-12-17T04:00:26+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京と地方の税収格差是正 再配分する割合 約52％に引き上げへ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92873",
+      "description": "来年度の税制改正で最大の焦点となっている東京とそれ以外の地域との税収格差の是正をめぐり、政府・与党は、法人事業税のうち、地方に再配分する割合を現在のおよそ30％から、およそ52％に引き上げる方向で最終…",
+      "pub_date": "2026-12-17T11:26:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "小泉防衛相「自衛官逮捕 最大の危機感 責任免れるつもりない」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92824",
+      "description": "小泉防衛大臣は参議院外交防衛委員会で「国民の生命と財産を守るべき自衛官4名が傷害という重大な容疑で逮捕されたことを極めて深刻に最大の危機感を持って受け止めている。捜査に全面的に協力するとともに判明した…",
+      "pub_date": "2026-12-17T11:28:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "羽田航空機衝突事故 旅客機は海保機視認できず 運安委検証結果",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92772",
+      "description": "2024年、羽田空港で起きた航空機の衝突事故について、国の運輸安全委員会が当時の状況を再現したところ、滑走路上に停止していた海上保安庁機を旅客機が目で確認することができなかったことがわかりました。",
+      "pub_date": "2026-12-17T10:30:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "G20 米大統領の「G2」演出目立つ",
+      "link": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T22:44:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世界で341人拘束 報道の自由は",
+      "link": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T22:15:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練 口外で数百万円要求か",
+      "link": "https://news.yahoo.co.jp/pickup/6606496?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T22:14:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "最強開運日 宝くじ売り場に人人人",
+      "link": "https://news.yahoo.co.jp/pickup/6606495?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T22:03:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AI同士が雑談するサイト 注目",
+      "link": "https://news.yahoo.co.jp/pickup/6606494?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T21:37:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "偽造上申書の提出 JVA調査委認定",
+      "link": "https://news.yahoo.co.jp/pickup/6606500?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T23:01:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "雄星 進路悩む織田翔希を思いやる",
+      "link": "https://news.yahoo.co.jp/pickup/6606493?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T21:59:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練 報道後も内部説明一貫か",
+      "link": "https://news.yahoo.co.jp/pickup/6606501?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T23:30:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ホテル火災 客救助の米兵に感謝状",
+      "link": "https://news.yahoo.co.jp/pickup/6606503?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T23:57:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河合郁人と専属契約解除 STARTO",
+      "link": "https://news.yahoo.co.jp/pickup/6606505?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T00:19:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "名探偵津田 番組表に壮大な仕掛け",
+      "link": "https://news.yahoo.co.jp/pickup/6606502?source=rss",
+      "description": "",
+      "pub_date": "2026-12-16T23:46:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バンクシーが新作公開 ウェールズ",
+      "link": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T06:40:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希の決断 米国でも続々報道",
+      "link": "https://news.yahoo.co.jp/pickup/6606506?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T06:13:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "放火で兄奪われた妹 5年間の軌跡",
+      "link": "https://news.yahoo.co.jp/pickup/6606512?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T07:55:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シニアカーの91歳 はねられ死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606514?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T08:04:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "拳銃と実弾を押収偽装 警察官画策",
+      "link": "https://news.yahoo.co.jp/pickup/6606510?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T07:45:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "極端な10年 グテレス氏最後の会見",
+      "link": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T08:39:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "県議 マッサージの公費負担認める",
+      "link": "https://news.yahoo.co.jp/pickup/6606516?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T08:39:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "契約解除の河合 出演予定番組多数",
+      "link": "https://news.yahoo.co.jp/pickup/6606513?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T08:08:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "自衛官ら逮捕 傷害致死容疑も視野",
+      "link": "https://news.yahoo.co.jp/pickup/6606519?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T08:42:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イスラエルが国連軍誤射 4人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T09:52:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新免税制度 買い物控える訪日客",
+      "link": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T09:13:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田 ポスティングも決断後押しか",
+      "link": "https://news.yahoo.co.jp/pickup/6606529?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T09:59:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "サッカーW杯 2030年も48カ国開催",
+      "link": "https://news.yahoo.co.jp/pickup/6606524?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T09:28:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "路上で刺されるなど2人負傷 大阪",
+      "link": "https://news.yahoo.co.jp/pickup/6606531?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T10:26:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ごみ分別施設で異臭 8人異常訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6606535?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T11:20:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希が進路決断 みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6606528?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T10:37:56+09:00"
+    }
+  ]
+}
