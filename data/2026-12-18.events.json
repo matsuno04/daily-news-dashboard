@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-18",
+  "matched_at": "2026-12-18T11:46:08.162725+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
+          "description": "ヨーロッパ中央銀行は金融政策を決める理事会で0.25％の利上げを決めました。利上げはことし9月以来、2会合ぶりで、中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えるねらいです。",
+          "pub_date": "2026-12-17T23:39:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ECBが0.25%利上げ決定 今年3回目",
+          "link": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
+          "description": "",
+          "pub_date": "2026-12-17T22:46:01+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "“私的訓練”死亡事件 傷害容疑で5人逮捕 スタンガンも使用か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
+          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、主催した元自衛隊員の会社役員と現役の自衛隊員4人の合わせて5人が、隊員に暴行を加えてけがをさせたとし…",
+          "pub_date": "2026-12-17T23:59:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "隊員逮捕 陸幕長「重く受け止め」",
+          "link": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
+          "description": "",
+          "pub_date": "2026-12-17T21:44:47+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+          "description": "家庭で消費するモノやサービスの値動きをみる11月の消費者物価指数は、天候による変動が大きい生鮮食品を除いた指数が、2025年の同じ月に比べて2.6％上昇しました。",
+          "pub_date": "2026-12-18T10:44:48+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "11月の消費者物価指数 2.6%上昇",
+          "link": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
+          "description": "",
+          "pub_date": "2026-12-18T10:12:48+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "東関東道でバスと乗用車の事故 4人搬送 このうち2人意識なしか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93462",
+          "description": "警察によりますと、18日午前7時半すぎ、千葉市美浜区の東関東自動車道の上り線でバスと乗用車が衝突する事故がありました。 警察や消防によりますと、この事故で乗用車に乗っていた男女4人が市内の病院に搬送…",
+          "pub_date": "2026-12-18T10:12:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "東関道で衝突事故 2人心肺停止",
+          "link": "https://news.yahoo.co.jp/pickup/6606656?source=rss",
+          "description": "",
+          "pub_date": "2026-12-18T10:09:44+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "横浜高校 織田翔希投手が巨人入団を表明 『松井監督のもとで』",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93475",
+          "description": "プロ野球・巨人からドラフト1位で指名された横浜高校の織田翔希投手が高校で会見し「ジャイアンツに入団させていただくことに決めました」と述べ、巨人に入団することを表明しました。織田投手は当初、高校卒業後は…",
+          "pub_date": "2026-12-18T11:29:43+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中継 横浜高・織田翔希が進路会見",
+          "link": "https://news.yahoo.co.jp/pickup/6606658?source=rss",
+          "description": "",
+          "pub_date": "2026-12-18T10:32:59+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "スマホデータ提供命令拒否した罪での起訴 一律取り消しの方針",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93487",
+          "description": "捜査機関が裁判所の令状に基づいてスマートフォンなどのデータの提供を命じる「電磁的記録提供命令」をめぐり、検察当局が、命令を拒否した罪で起訴したケースについて、一律で起訴を取り消す方針を固めたことが、関…",
+          "pub_date": "2026-12-18T10:51:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "電子記録提出巡る起訴 取り消しへ",
+          "link": "https://news.yahoo.co.jp/pickup/6606660?source=rss",
+          "description": "",
+          "pub_date": "2026-12-18T11:00:48+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "エプスタイン文書めぐる法案 議会が再可決し大統領拒否権覆す",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93464",
+          "description": "性的虐待などの罪で起訴され、その後死亡したアメリカの富豪、エプスタイン氏をめぐる捜査資料の追加公開を求める法案にトランプ大統領が拒否権を行使したことを受けて、アメリカ連邦議会は改めて採決を行い、圧倒的…",
+          "pub_date": "2026-12-18T10:28:11+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米議会 圧倒的多数で拒否権を覆す",
+          "link": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
+          "description": "",
+          "pub_date": "2026-12-18T07:05:35+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "JR山手線 内回りと外回りで運転見合わせ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93390",
+      "description": "JR山手線は、渋谷駅での安全確認のため、17日午後11時ごろから、内回りと外回りで運転を見合わせています。",
+      "pub_date": "2026-12-17T23:23:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県議会“ハワイでゴルフ3回”証言 第三者委に訪問報告なし",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93357",
+      "description": "福岡県議会の海外活動で不正な公費の支出が相次いで明らかになるなか、3年前に実施されたハワイへの訪問に公費で同行した県獣医師会の会長が取材に応じ、6日間の滞在中、県議会議員らとともに3回ゴルフをしたと証…",
+      "pub_date": "2026-12-17T21:41:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京 上野 金2キロ「持ち逃げされた」通報 窃盗事件として捜査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93353",
+      "description": "17日夜、東京 台東区の喫茶店で2人組の男が男性から金2キロ、およそ4000万円相当を受け取り、そのまま逃走しました。男性と2人組は当時金の取り引きを行っていたとみられるということで、警視庁が窃盗事件…",
+      "pub_date": "2026-12-17T22:50:34+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "安保3文書改定 自民と維新の作業チームが合意 18日閣議決定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+      "description": "安全保障関連の3文書の改定に向けて、自民・維新両党の作業チームは、非核三原則の扱いや原子力潜水艦の保有の是非をめぐる記載を含めて文言の調整を終え合意しました。政府は両党の手続きを経て、18日に3文書を…",
+      "pub_date": "2026-12-17T21:39:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米商務長官 公聴会出席 エヌビディア先端半導体う回輸出疑惑で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
+      "description": "アメリカの半導体大手エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は17日、連邦議会上院の公聴会に出席し、ジェンスン・フアンCEOと親密な関係にあったアリス・…",
+      "pub_date": "2026-12-18T07:55:46+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93347",
+      "description": "EU＝ヨーロッパ連合の執行機関は中国系の動画共有アプリ「TikTok」に対して、無限スクロールなど中毒性のある設計によって利用者の心身に悪影響を及ぼすおそれがあり、EUの法律に違反したとして日本円で3…",
+      "pub_date": "2026-12-17T22:47:37+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "規制改革意見書案 “AI活用と弁理士業務の線引き検討を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93381",
+      "description": "AIの活用が広がる中、政府の規制改革推進会議は、特許の手続きをめぐって、AIによる書類作成を認める範囲と弁理士による業務の法的な線引きなどを検討し、2027年度の前半までに結論を出すよう求めるなどとし…",
+      "pub_date": "2026-12-17T23:45:08+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡事件「暴行の認識なく訓練のつもりだった」説明",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93435",
+      "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、傷害の疑いで逮捕された元自衛隊員や現役の隊員のうち一部が逮捕前の任意の調べに対し、「暴行の認識はなく…",
+      "pub_date": "2026-12-18T05:01:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自「私的訓練」事件 野党 きょうも国会質疑で追及へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93424",
+      "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では、18日も野党が小泉防衛大臣らに対し、報告を受けたあとの対応や政府内の情報共有のあり方などをただすことにしてい…",
+      "pub_date": "2026-12-18T05:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "政府 安全保障関連3文書 きょう閣議決定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93388",
+      "description": "政府は、安全保障関連の3文書を、18日、閣議決定する方針です。焦点となった非核三原則について、「政策上の方針として堅持する」と記載し、「持ち込ませず」をめぐる考え方の明記は見送られるほか、原子力潜水艦…",
+      "pub_date": "2026-12-18T05:15:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+      "description": "来年度の税制改正で最大の焦点となっていた、東京とそれ以外の地域との税収格差の是正に向けて、自民・維新両党は、法人事業税のうち地方に再配分する割合を現在のおよそ30％からおよそ52％に引き上げる方針を確…",
+      "pub_date": "2026-12-18T05:13:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日銀 金融政策決定会合2日目 利上げを決定か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+      "description": "日銀は、18日に2日目の金融政策決定会合を開き、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利の1.5％程度への引き上げを決める見通しです。利上げに踏み切ればバブル期の…",
+      "pub_date": "2026-12-18T05:11:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+      "description": "17日のニューヨーク株式市場ではアメリカと中国が半導体分野での協力を進めるとしたことへの期待感などを背景に、半導体をはじめ幅広い銘柄に買い注文が広がり、ダウ平均株価は1000ドルを超える値上がりとなり…",
+      "pub_date": "2026-12-18T06:58:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トランプ大統領 FRBは利下げすべき ウォーシュ議長に失望",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93457",
+      "description": "アメリカのトランプ大統領は利上げを継続しているFRB＝連邦準備制度理事会のウォーシュ議長について、「失望している」と述べ、金利を引き下げるよう改めて求めました。",
+      "pub_date": "2026-12-18T10:22:51+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日本 国連加盟70年 “「旧敵国条項」削除実現に努める”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93369",
+      "description": "日本が国連に加盟してから18日で70年になります。 日本の山崎国連大使は、世界の安定と繁栄への日本の貢献は各国に理解されているとして、国連憲章にいまも残る、いわゆる「旧敵国条項」の削除に努めていく考え…",
+      "pub_date": "2026-12-18T10:41:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "知床事故で無罪主張 被害者側怒り",
+      "link": "https://news.yahoo.co.jp/pickup/6606619?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T22:41:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "視察写真改ざん 福岡県議会事務局",
+      "link": "https://news.yahoo.co.jp/pickup/6606612?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T21:44:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "金の延べ棒を持参 市に1.5kg寄付",
+      "link": "https://news.yahoo.co.jp/pickup/6606620?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T22:48:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "硫黄島の新たな陸地 一部なくなる",
+      "link": "https://news.yahoo.co.jp/pickup/6606615?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T22:19:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "1月にかけても暖冬傾向変わらず",
+      "link": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T22:21:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "非公選制の貴族院廃止 英首相計画",
+      "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T22:49:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車3台絡む事故 20代女性が重体",
+      "link": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
+      "description": "",
+      "pub_date": "2026-12-17T23:42:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "2027年度予算案 140兆円超見込み",
+      "link": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T07:20:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死亡の3尉「生きて帰る」とメモ",
+      "link": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T06:30:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "沢尻エリカ 地上波で20年ぶり歌唱",
+      "link": "https://news.yahoo.co.jp/pickup/6606630?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T07:19:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フミヤ長男 藤井アナ歌手デビュー",
+      "link": "https://news.yahoo.co.jp/pickup/6606625?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T06:13:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "介護報酬 3%上回るプラス改定へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606640?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T08:07:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米国の人口増加率 過去最低を更新",
+      "link": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T07:53:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸尉死亡 押収のスマホに暴行動画",
+      "link": "https://news.yahoo.co.jp/pickup/6606641?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T08:22:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "玩具商戦「キダルト」層に存在感",
+      "link": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T07:42:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "空気中CO2からプラ合成 技術開発",
+      "link": "https://news.yahoo.co.jp/pickup/6606635?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T07:47:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "なぜ各地で「120年に1度」の開花",
+      "link": "https://news.yahoo.co.jp/pickup/6606637?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T07:56:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "京本大我 ドラマ版ハリポタで吹替",
+      "link": "https://news.yahoo.co.jp/pickup/6606639?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T08:05:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "無人餃子店が激減 ブームなぜ終了",
+      "link": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T09:13:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河合郁人 事務所が詳細言えぬ背景",
+      "link": "https://news.yahoo.co.jp/pickup/6606644?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T08:55:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "好きな男性アナ1位にTBS赤荻アナ",
+      "link": "https://news.yahoo.co.jp/pickup/6606642?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T08:27:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛相 監察で私の責任も明らかに",
+      "link": "https://news.yahoo.co.jp/pickup/6606651?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T09:32:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日本 ウに5600億円の追加支援",
+      "link": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T09:53:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東横INNなぜぬいぐるみ専用ベッド",
+      "link": "https://news.yahoo.co.jp/pickup/6606645?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T09:05:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国車販売禁止へ 米議会を通過",
+      "link": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T09:19:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "卓越大落選の東大 財務運営に懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6606655?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T10:15:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希 巨人決断巡る葛藤明かす",
+      "link": "https://news.yahoo.co.jp/pickup/6606661?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T11:08:52+09:00"
+    }
+  ]
+}
