@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-19",
+  "matched_at": "2026-12-19T11:46:14.887839+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "震度5強を観測の北海道別海町 被害の通報なし",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94034",
+          "description": "震度5強の揺れを観測した別海町にある別海消防署によりますと、地震発生直後には問い合わせの連絡が数件ありましたが、被害の通報は寄せられていないということです。",
+          "pub_date": "2026-12-18T22:32:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "北海道別海町で5強 津波心配なし",
+          "link": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
+          "description": "",
+          "pub_date": "2026-12-18T22:08:08+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
+          "description": "18日午後9時55分ごろ、北海道東部で震度5強の揺れを観測する地震がありました。この地震により多少の潮位の変化があるかもしれませんが、被害の心配はありません。",
+          "pub_date": "2026-12-19T01:42:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "北海道で5強 建物の壁崩れる被害",
+          "link": "https://news.yahoo.co.jp/pickup/6606759?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T07:53:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+          "description": "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。 防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
+          "pub_date": "2026-12-19T00:48:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "北海道三陸沖 後発巨大地震に注意",
+          "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T01:21:10+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+          "description": "「北海道・三陸沖後発地震注意情報」について、気象庁と防災庁は午前0時45分から記者会見を開き、気象庁の青木重樹地震火山技術・調査課長は「午前0時15分に『北海道・三陸沖後発地震注意情報』を発表した。日…",
+          "pub_date": "2026-12-19T10:01:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "後発地震注意情報を発表 会見中継",
+          "link": "https://news.yahoo.co.jp/pickup/6606751?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T00:42:01+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142",
+          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で警察が容疑者の関係先からスタンガンを人に押しつける様子が写った動画を押収していたことが捜査関係者への取…",
+          "pub_date": "2026-12-19T06:45:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "うめく声 常軌逸した「訓練」動画",
+          "link": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T07:59:01+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "政府 陸自「私的訓練」事件受け課題検証し対応策検討",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
+          "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、高市総理大臣は、今月報告を受けた際に再発防止の対策を指示したことを明らかにしました。政府は、防衛省の特別防衛監察などを…",
+          "pub_date": "2026-12-19T06:38:50+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "陸尉死亡 防衛相に首相「検証を」",
+          "link": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T09:54:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
+          "description": "強い冬型の気圧配置の影響で北日本を中心に荒れた天気となっていて、猛吹雪や暴風などに警戒してください。一方、本州の南を進む低気圧の影響で、20日から21日にかけては、関東甲信の山沿いを中心に大雪となり、…",
+          "pub_date": "2026-12-19T07:00:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "関東20-21日雪予想 23区降雪5cmか",
+          "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T08:55:58+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "政府 安保3文書決定 理解得ながら防衛力整備の考え",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94110",
+          "description": "政府は来年度からの5年間の防衛費を66兆3000億円程度とすることを盛り込んだ新たな安全保障関連の3文書を決定しました。政府は追加で必要になる財源の着実な確保も含め、国民の理解を得ながら防衛力の整備を…",
+          "pub_date": "2026-12-19T04:50:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "政府閣議決定 安保3文書の内容は",
+          "link": "https://news.yahoo.co.jp/pickup/6606776?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T09:59:50+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "トランプ大統領 キム総書記と来年中の米朝首脳会談に期待",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+          "description": "アメリカのトランプ大統領は北朝鮮のキム・ジョンウン（金正恩）総書記について「とても良好な関係を築いている」としたうえで、来年中に米朝首脳会談を行うことに期待を示しました。",
+          "pub_date": "2026-12-19T10:24:10+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "来年に米朝首脳会談 米大統領意欲",
+          "link": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T10:38:56+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "国連安保理 暫定的な事務総長を選出する方針を決定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94179",
+          "description": "国連の安全保障理事会は18日、グテーレス事務総長が任期満了となる2026年末までに後任を選出することを断念し、2027年1月1日から2か月間の任期をめどとする暫定的な事務総長を選出する方針を決めました…",
+          "pub_date": "2026-12-19T10:09:48+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "国連次期事務総長の年内選出断念",
+          "link": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T07:13:54+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "【地震】高市首相“揺れの強かった地域は同程度の地震注意を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94029",
+      "description": "高市総理大臣は18日午後10時半ごろ、SNSに「政府としては地震発生後、直ちに官邸危機管理センターに官邸連絡室を設置して、私からも被害状況の把握、国民に対する的確な情報提供などを指示し、対応に当たって…",
+      "pub_date": "2026-12-18T23:00:50+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "description": "18日午後10時前、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道で震度5強の揺れを観測しました。気象庁は千島海溝・日本海溝沿いでは巨大地震の発生の可能性がふだんより高まっているとし…",
+      "pub_date": "2026-12-19T10:18:30+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
+      "description": "北海道電力によりますと北海道泊村にある泊原子力発電所は長期間運転を停止していますが、これまでのところ、異常は確認されていないということです。 また、周辺の放射線量を測定するモニタリングポストの値にも…",
+      "pub_date": "2026-12-18T22:41:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【各地の状況】震度5弱の揺れを観測した北海道根室市は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94026",
+      "description": "震度5弱の揺れを観測した根室市役所の職員は、「20秒くらい揺れが続き恐怖を感じた。机から物が落ちたようだ」と話していました。",
+      "pub_date": "2026-12-18T22:14:12+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "天皇ご一家　NHK交響楽団 創立100周年公演を鑑賞",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94086",
+      "description": "天皇皇后両陛下と長女の愛子さまは18日、NHK交響楽団の、創立100周年記念公演を鑑賞されました。",
+      "pub_date": "2026-12-19T00:07:36+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
+      "description": "日銀は18日、物価の上振れリスクに対応する必要があるとしてことし3回目となる利上げを決め、今後も利上げを進めていく方針を示しました。外国為替市場で円安傾向が続けばさらなる物価上昇が懸念される一方、利上…",
+      "pub_date": "2026-12-19T05:06:34+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94021",
+      "description": "中国で食の安全に関わる問題が後を絶たないなか、東北部の黒竜江省で病気でひん死の状態の豚が出荷されていたと報じられ、中国政府は地元当局に対し徹底的に調査し厳正に処罰するよう指示を出しました。",
+      "pub_date": "2026-12-18T23:03:59+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【地震速報】福井県大野市で震度3 津波の心配なし",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94100",
+      "description": "19日午前11時16分ごろ地震がありました。 この地震による津波の心配はありません。 震源地は福井県嶺北で震源の深さは10キロ、地震の規模を示すマグニチュードは4.0と推定されます。 各市町村の震度は…",
+      "pub_date": "2026-12-19T11:23:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "後発地震情報 発表するか精査開始",
+      "link": "https://news.yahoo.co.jp/pickup/6606744?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T22:34:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国がけん制 新安保3文書巡り",
+      "link": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T21:43:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住宅ローン軽減策を強化へ 国交相",
+      "link": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T21:54:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "カバヤ食品 全商品の出荷停止",
+      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T23:13:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DeNA度会 3200万円増で契約更改",
+      "link": "https://news.yahoo.co.jp/pickup/6606748?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T23:10:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "我が家・杉山契約解除 相方が言及",
+      "link": "https://news.yahoo.co.jp/pickup/6606747?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T23:03:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ドブネズミを根絶 小笠原・平島",
+      "link": "https://news.yahoo.co.jp/pickup/6606741?source=rss",
+      "description": "",
+      "pub_date": "2026-12-18T21:54:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "1週間程度 地震への備え再確認を",
+      "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T01:01:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "冷蔵庫部品基準値超 最大2230万台",
+      "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T07:37:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ファミマ 印刷情報36万件漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6606758?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T07:49:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河合郁人出演のバス旅 放送見送り",
+      "link": "https://news.yahoo.co.jp/pickup/6606757?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T07:36:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "介護報酬 実質5%台に引き上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T08:11:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "藤原竜也がネタバレ 周囲が慌てる",
+      "link": "https://news.yahoo.co.jp/pickup/6606769?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T08:59:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "税収偏在 都に「見返り」で決着",
+      "link": "https://news.yahoo.co.jp/pickup/6606768?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T08:59:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住宅ローン 識者「冷静な判断を」",
+      "link": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T10:15:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "オリ 九里亜蓮に異例3年契約準備",
+      "link": "https://news.yahoo.co.jp/pickup/6606770?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T09:22:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "後発地震情報 持ち出し品の携帯を",
+      "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T11:18:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NYで道路大規模陥没 老朽化課題",
+      "link": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T09:21:57+09:00"
+    }
+  ]
+}
