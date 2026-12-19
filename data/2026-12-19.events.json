@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "matched_at": "2026-12-19T11:46:14.887839+09:00",
+  "matched_at": "2026-12-19T21:46:12.841939+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -10,10 +10,10 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "震度5強を観測の北海道別海町 被害の通報なし",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94034",
-          "description": "震度5強の揺れを観測した別海町にある別海消防署によりますと、地震発生直後には問い合わせの連絡が数件ありましたが、被害の通報は寄せられていないということです。",
-          "pub_date": "2026-12-18T22:32:00+09:00"
+          "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
+          "description": "18日午後9時55分ごろ、北海道東部で震度5強の揺れを観測する地震がありました。この地震により多少の潮位の変化があるかもしれませんが、被害の心配はありません。",
+          "pub_date": "2026-12-19T01:42:13+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -26,46 +26,6 @@
     },
     {
       "event_id": "evt-0002",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
-          "description": "18日午後9時55分ごろ、北海道東部で震度5強の揺れを観測する地震がありました。この地震により多少の潮位の変化があるかもしれませんが、被害の心配はありません。",
-          "pub_date": "2026-12-19T01:42:13+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "北海道で5強 建物の壁崩れる被害",
-          "link": "https://news.yahoo.co.jp/pickup/6606759?source=rss",
-          "description": "",
-          "pub_date": "2026-12-19T07:53:38+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0003",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
-          "description": "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。 防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
-          "pub_date": "2026-12-19T00:48:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "北海道三陸沖 後発巨大地震に注意",
-          "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
-          "description": "",
-          "pub_date": "2026-12-19T01:21:10+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -85,67 +45,7 @@
       }
     },
     {
-      "event_id": "evt-0005",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142",
-          "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で警察が容疑者の関係先からスタンガンを人に押しつける様子が写った動画を押収していたことが捜査関係者への取…",
-          "pub_date": "2026-12-19T06:45:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "うめく声 常軌逸した「訓練」動画",
-          "link": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
-          "description": "",
-          "pub_date": "2026-12-19T07:59:01+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0006",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "政府 陸自「私的訓練」事件受け課題検証し対応策検討",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
-          "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、高市総理大臣は、今月報告を受けた際に再発防止の対策を指示したことを明らかにしました。政府は、防衛省の特別防衛監察などを…",
-          "pub_date": "2026-12-19T06:38:50+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "陸尉死亡 防衛相に首相「検証を」",
-          "link": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
-          "description": "",
-          "pub_date": "2026-12-19T09:54:31+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0007",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
-          "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
-          "description": "強い冬型の気圧配置の影響で北日本を中心に荒れた天気となっていて、猛吹雪や暴風などに警戒してください。一方、本州の南を進む低気圧の影響で、20日から21日にかけては、関東甲信の山沿いを中心に大雪となり、…",
-          "pub_date": "2026-12-19T07:00:00+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "関東20-21日雪予想 23区降雪5cmか",
-          "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
-          "description": "",
-          "pub_date": "2026-12-19T08:55:58+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0008",
+      "event_id": "evt-0003",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -165,7 +65,7 @@
       }
     },
     {
-      "event_id": "evt-0009",
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -185,7 +85,7 @@
       }
     },
     {
-      "event_id": "evt-0010",
+      "event_id": "evt-0005",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -203,9 +103,196 @@
           "pub_date": "2026-12-19T07:13:54+09:00"
         }
       }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
+          "description": "18日夜、北海道東方沖を震源とするマグニチュード7.4の地震があり、千島海溝・日本海溝沿いでは巨大地震の発生する可能性がふだんより高まっているとして「北海道・三陸沖後発地震注意情報」が発表されています…",
+          "pub_date": "2026-12-19T19:03:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "北海道三陸沖 後発巨大地震に注意",
+          "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T01:21:10+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94213",
+          "description": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員の状況を、運び込まれた長野県の松本駐屯地の救護などを担当する隊員が確認していたことが捜査関係者への取材で…",
+          "pub_date": "2026-12-19T11:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "私的訓練死亡 救護担当がけが確認",
+          "link": "https://news.yahoo.co.jp/pickup/6606839?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T18:10:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "政府 陸自「私的訓練」事件受け課題検証し対応策検討",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
+          "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、高市総理大臣は、今月報告を受けた際に再発防止の対策を指示したことを明らかにしました。政府は、防衛省の特別防衛監察などを…",
+          "pub_date": "2026-12-19T06:38:50+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "陸尉死亡 防衛相に首相「検証を」",
+          "link": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T09:54:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北海道は暴風警戒 20日から東日本は雪 東京23区で積雪おそれも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94369",
+          "description": "強い冬型の気圧配置の影響で北海道の日本海側を中心に大荒れの天気となっていて、猛吹雪や暴風などに警戒が必要です。一方、本州の南を進む低気圧の影響で、20日昼過ぎから21日にかけては、関東甲信や静岡県の山…",
+          "pub_date": "2026-12-19T19:16:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "関東20-21日雪予想 23区降雪5cmか",
+          "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T08:55:58+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94228",
+          "description": "パイロットの訓練生や教官合わせて3人が搭乗し、愛媛県沖に墜落した小型機の機体が、事故の発生から9日目の19日、民間のサルベージ会社によって、引き揚げられました。",
+          "pub_date": "2026-12-19T13:02:51+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "墜落の小型機を引き揚げ 3人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T11:34:38+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94268",
+          "description": "19日午後、大阪・岸和田市の公園に車が突っ込み、39歳の女性がはねられて死亡しました。女性と一緒にいた4歳の女の子が近くのマンホールの内部に転落した状態で見つかり救助されましたが、命に別状はないという…",
+          "pub_date": "2026-12-19T20:53:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "公園に車 女性死亡し女児が穴転落",
+          "link": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T18:56:23+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "サッカーJ1長崎 元日本代表キャプテン 吉田麻也選手が加入",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94305",
+          "description": "サッカーの元日本代表でキャプテンも務めた吉田麻也選手がふるさとの長崎市を本拠地とするJ1のV・ファーレン長崎に完全移籍で加入することになりました。吉田選手は会見で「生まれ育った長崎で多くの方に恩返しで…",
+          "pub_date": "2026-12-19T17:08:54+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "吉田麻也 V・ファーレン長崎加入",
+          "link": "https://news.yahoo.co.jp/pickup/6606795?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T13:01:49+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
+          "description": "アメリカ商務省は、先端半導体の流出に関与したなどとしてAI関連の事業を手がける日本企業3社を含む、47の法人や個人を輸出規制の対象に追加したと明らかにしました。",
+          "pub_date": "2026-12-19T19:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日本の3社 米商務省が輸出規制",
+          "link": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T19:19:16+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
+          "description": "日銀は18日、物価の上振れリスクに対応する必要があるとしてことし3回目となる利上げを決め、今後も利上げを進めていく方針を示しました。外国為替市場で円安傾向が続けばさらなる物価上昇が懸念される一方、利上…",
+          "pub_date": "2026-12-19T05:06:34+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "利上げ決定 住宅購入者「想定外」",
+          "link": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+          "description": "",
+          "pub_date": "2026-12-19T19:41:59+09:00"
+        }
+      }
     }
   ],
   "unmatched": [
+    {
+      "source": "NHK",
+      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+      "description": "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。 防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
+      "pub_date": "2026-12-19T00:48:00+09:00"
+    },
     {
       "source": "NHK",
       "title": "【地震】高市首相“揺れの強かった地域は同程度の地震注意を”",
@@ -236,6 +323,13 @@
     },
     {
       "source": "NHK",
+      "title": "震度5強を観測の北海道別海町 被害の通報なし",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94034",
+      "description": "震度5強の揺れを観測した別海町にある別海消防署によりますと、地震発生直後には問い合わせの連絡が数件ありましたが、被害の通報は寄せられていないということです。",
+      "pub_date": "2026-12-18T22:32:00+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "天皇ご一家　NHK交響楽団 創立100周年公演を鑑賞",
       "link": "https://news.web.nhk/newsweb/na/nd-20261218de94086",
       "description": "天皇皇后両陛下と長女の愛子さまは18日、NHK交響楽団の、創立100周年記念公演を鑑賞されました。",
@@ -243,10 +337,17 @@
     },
     {
       "source": "NHK",
-      "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
-      "description": "日銀は18日、物価の上振れリスクに対応する必要があるとしてことし3回目となる利上げを決め、今後も利上げを進めていく方針を示しました。外国為替市場で円安傾向が続けばさらなる物価上昇が懸念される一方、利上…",
-      "pub_date": "2026-12-19T05:06:34+09:00"
+      "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142",
+      "description": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で警察が容疑者の関係先からスタンガンを人に押しつける様子が写った動画を押収していたことが捜査関係者への取…",
+      "pub_date": "2026-12-19T06:45:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北海道猛吹雪に警戒を あすから東日本は雪 23区で積雪おそれも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146",
+      "description": "強い冬型の気圧配置の影響で北海道の日本海側を中心に大荒れの天気となっていて、猛吹雪や暴風などに警戒が必要です。一方、本州の南を進む低気圧の影響で、20日から21日にかけては、関東甲信や静岡県の山沿いを…",
+      "pub_date": "2026-12-19T12:17:00+09:00"
     },
     {
       "source": "NHK",
@@ -261,6 +362,83 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94100",
       "description": "19日午前11時16分ごろ地震がありました。 この地震による津波の心配はありません。 震源地は福井県嶺北で震源の深さは10キロ、地震の規模を示すマグニチュードは4.0と推定されます。 各市町村の震度は…",
       "pub_date": "2026-12-19T11:23:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+      "description": "アメリカのトランプ大統領は韓国のイ・ジェミョン（李在明）大統領と会談し、韓国に対するアメリカの貿易赤字などに不満を示した上で、韓国に駐留するアメリカ軍について「よい解決策がみつかればよいが、そうでなけ…",
+      "pub_date": "2026-12-19T15:11:48+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94204",
+      "description": "北朝鮮の朝鮮労働党の重要会議、中央委員会総会がキム・ジョンウン（金正恩）総書記の出席のもと、18日始まり、核戦力の強化に向けた追加措置などが協議される見込みです。",
+      "pub_date": "2026-12-19T12:06:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "年越し前に生活が苦しい人からの無料相談 弁護士などが支援",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94230",
+      "description": "年越しを前に、物価高の影響などで生活が苦しい人からの相談に弁護士などが電話や対面で応じる全国一斉の相談会が行われています。",
+      "pub_date": "2026-12-19T13:00:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "JR北海道 花咲線と釧網線 運転再開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94259",
+      "description": "18日夜に発生した北海道東方沖を震源とする地震の影響で、JR北海道は釧網線と花咲線を安全確認のため19日の始発から運転を見合わせていましたが、午後1時半すぎに運転を再開しました。",
+      "pub_date": "2026-12-19T14:22:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福島の除染土 秋田市の国の出先機関で再生利用の工事",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94281",
+      "description": "東京電力福島第一原子力発電所の事故後に除染によって取り除かれた土の再生利用の工事が19日、秋田市の国の出先機関が入る合同庁舎で行われました。",
+      "pub_date": "2026-12-19T15:16:43+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「ドン・キホーテ」など展開の会社 顧客74万件余の情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94293",
+      "description": "「ドン・キホーテ」などを展開する「パン・パシフィック・インターナショナルホールディングス」は、グループ会社が運営するサービスのサーバーに外部からの不正アクセスを受け、顧客の総数で74万8000件あまり…",
+      "pub_date": "2026-12-19T16:17:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+      "description": "北朝鮮に拉致されその後、帰国を果たした蓮池薫さんが鳥取県で講演し、「拉致問題を風化させないという思いを共有してほしい」と話し被害者の帰国に向けた世論の後押しを求めました。",
+      "pub_date": "2026-12-19T18:19:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94366",
+      "description": "陸上自衛隊の25歳の隊員が死亡した事件で「私的な訓練」に参加したあと自分で立てない状態だった隊員は、長野県の松本駐屯地の中にある逮捕された自衛隊員の部屋に運び込まれていたことが分かりました。駐屯地では…",
+      "pub_date": "2026-12-19T18:57:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "首都圏など 20日からの雪の見通しに伴う交通機関への影響は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94353",
+      "description": "雪による交通機関への影響です。",
+      "pub_date": "2026-12-19T19:19:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "全国高校駅伝 20日の開催を前に京都市で開会式",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94350",
+      "description": "冬の京都を舞台に高校生ランナーがたすきをつなぐ全国高校駅伝の開催を20日に控え、19日開会式が行われました。",
+      "pub_date": "2026-12-19T18:23:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+      "description": "検察庁がことし捜査にあたった脱税事件で、容疑者が生成AIを使ってねつ造したとみられる画像を自らの主張に沿う証拠として提出していたことが、関係者への取材でわかりました。 捜査段階で発覚したということで…",
+      "pub_date": "2026-12-19T19:36:28+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -317,6 +495,20 @@
       "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
       "description": "",
       "pub_date": "2026-12-19T01:01:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北海道で5強 建物の壁崩れる被害",
+      "link": "https://news.yahoo.co.jp/pickup/6606759?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T07:53:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "うめく声 常軌逸した「訓練」動画",
+      "link": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T07:59:01+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -387,6 +579,293 @@
       "link": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
       "description": "",
       "pub_date": "2026-12-19T09:21:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米当局者 安保3文書巡り「支持」",
+      "link": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T08:41:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東20-21日大雪恐れ 交通影響か",
+      "link": "https://news.yahoo.co.jp/pickup/6606791?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T12:25:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "変わる駅ナカ なぜラーメン店増加",
+      "link": "https://news.yahoo.co.jp/pickup/6606788?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T11:42:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フット岩尾 独身貴族リアルな日常",
+      "link": "https://news.yahoo.co.jp/pickup/6606789?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T11:55:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "松竹鍵の盗難相次ぐ 代えなく悲鳴",
+      "link": "https://news.yahoo.co.jp/pickup/6606796?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T12:56:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河合郁人 岩手の生放送MCを降板",
+      "link": "https://news.yahoo.co.jp/pickup/6606794?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T13:01:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "プレート内部で起きた地震か 識者",
+      "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T13:34:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "王将社長射殺 全容解明願う遺族ら",
+      "link": "https://news.yahoo.co.jp/pickup/6606799?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T13:53:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「忘年会離れ」は本当? 街の声は",
+      "link": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T12:49:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "麻也 長崎がJ2に落ちたら「引退」",
+      "link": "https://news.yahoo.co.jp/pickup/6606803?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T14:04:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田入団会見 カンペなし3分42秒",
+      "link": "https://news.yahoo.co.jp/pickup/6606800?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T13:51:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "安保文書 注釈に安倍元首相の名前",
+      "link": "https://news.yahoo.co.jp/pickup/6606804?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T14:24:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "市長が猫保護 里親探すも心境変化",
+      "link": "https://news.yahoo.co.jp/pickup/6606806?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T14:51:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日大 アメフト部後継が最上位Lに",
+      "link": "https://news.yahoo.co.jp/pickup/6606807?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:12:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "田口麗斗 レンジャーズと契約へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606802?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T14:04:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ホームドア 撮り鉄が危険な撮影",
+      "link": "https://news.yahoo.co.jp/pickup/6606809?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:32:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "シュレッダー細断文をAI復元 話題",
+      "link": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:32:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住宅で刃物刺さった女性発見 死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606817?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T16:16:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "排泄物で発電 研究する大学院生",
+      "link": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T16:16:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大物釣ると特定外来生物 思い複雑",
+      "link": "https://news.yahoo.co.jp/pickup/6606780?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T10:47:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希の巨人入り 筒香嘉智持論",
+      "link": "https://news.yahoo.co.jp/pickup/6606812?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:47:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "安保3文書改定 米露など各国反応",
+      "link": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:37:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "予報官泣かせ 難しい関東の雪予想",
+      "link": "https://news.yahoo.co.jp/pickup/6606808?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:16:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "渡辺優樹被告 接見で見せた素顔",
+      "link": "https://news.yahoo.co.jp/pickup/6606829?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T16:57:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車事故現場 マンホールで女児発見",
+      "link": "https://news.yahoo.co.jp/pickup/6606822?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T16:33:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "スーパー魚係→オリ育成選手 決意",
+      "link": "https://news.yahoo.co.jp/pickup/6606813?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T15:52:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "三吉彩花 タトゥーへの賛否に理解",
+      "link": "https://news.yahoo.co.jp/pickup/6606820?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T16:27:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "後発地震情報 対象地域の週間天気",
+      "link": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T18:11:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新作「デューン」中国で試写中止",
+      "link": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T18:04:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「ランチ忘年会」開催の動き拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T17:47:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関原翔さんお別れ会に朝倉未来ら",
+      "link": "https://news.yahoo.co.jp/pickup/6606826?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T17:43:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NARUTOの新作 ジャンプで連載へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606833?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T17:52:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "20日午後～ 関東の山沿い大雪恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6606850?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T19:19:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逆走車にはねられ死亡 ひき逃げか",
+      "link": "https://news.yahoo.co.jp/pickup/6606848?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T19:22:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パンチくん飼育の園 電話やまず",
+      "link": "https://news.yahoo.co.jp/pickup/6606845?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T18:53:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小林悠が現役最終戦 試合後に号泣",
+      "link": "https://news.yahoo.co.jp/pickup/6606843?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T18:35:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "26歳で全身性脱毛症に 描いた理想",
+      "link": "https://news.yahoo.co.jp/pickup/6606857?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T20:17:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コナン初 視聴者の推理採点企画",
+      "link": "https://news.yahoo.co.jp/pickup/6606854?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T20:04:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ウ大統領 一時停戦は「良い機会」",
+      "link": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T20:13:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AI利用料が増大 企業の悩みの種に",
+      "link": "https://news.yahoo.co.jp/pickup/6606856?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T20:22:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「家族じまい」相談 年末増加の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
+      "description": "",
+      "pub_date": "2026-12-19T20:51:49+09:00"
     }
   ]
 }
