@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "matched_at": "2026-12-20T11:46:14.345358+09:00",
+  "matched_at": "2026-12-20T21:46:10.770840+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -10,17 +10,177 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
-          "description": "本州の南を進む低気圧の影響で20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。気象庁は交通への影響に十分注意する…",
-          "pub_date": "2026-12-20T06:23:00+09:00"
+          "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+          "description": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがあることを受けて、一部の交通機関では運休などを予定しています。",
+          "pub_date": "2026-12-20T18:10:01+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "関東 21日朝にかけて積雪の可能性",
-          "link": "https://news.yahoo.co.jp/pickup/6606888?source=rss",
+          "title": "予防的通行止めも 各地の交通情報",
+          "link": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
           "description": "",
-          "pub_date": "2026-12-20T08:33:38+09:00"
+          "pub_date": "2026-12-20T18:08:13+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "中国主導で設立「世界AI協力機構」運営開始",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+          "description": "中国が主導して設立したAIの国際的な協力組織の運営が正式に始まり、王毅外相はAIの安全を保障する枠組みなどを共同で構築する必要性を訴えました。",
+          "pub_date": "2026-12-20T06:52:26+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中国主導のAI協力機構 運用を開始",
+          "link": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T17:49:11+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+          "description": "政府が新たな安全保障関連の3文書を決定したことについてアメリカ国務省は19日、「日米同盟を強化するうえで前向きな一歩だ」などとして歓迎する声明を出しました。",
+          "pub_date": "2026-12-20T07:57:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "安保3文書改定 米が「補足声明」",
+          "link": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T20:23:41+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "全国高校駅伝 女子 長野東が3連覇 大会新記録で【全結果】",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94481",
+          "description": "京都で行われた「全国高校駅伝」の女子は、長野東が大会記録を30秒近く更新する1時間5分57秒のタイムで3年連続4回目の優勝を果たしました。1997年の埼玉栄以来、女子では史上2校目の3連覇です。 記…",
+          "pub_date": "2026-12-20T17:49:19+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "高校駅伝女子で長野東V3 大会新",
+          "link": "https://news.yahoo.co.jp/pickup/6606937?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T15:01:40+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "全国高校駅伝 男子 埼玉栄が優勝 39年ぶり2回目【全結果】",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94495",
+          "description": "京都で行われた全国高校駅伝の男子は、埼玉栄が、最終盤のトラックまでもつれる激しい競り合いを制し、39年ぶり2回目の優勝を果たしました。 記事トップの画像をクリックすると最後のアンカーのトラック勝負の…",
+          "pub_date": "2026-12-20T16:50:12+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "高校駅伝男子 埼玉栄が39年ぶりV",
+          "link": "https://news.yahoo.co.jp/pickup/6606936?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T15:01:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "来年の年賀状受け付け 全国一斉に始まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94527",
+          "description": "来年の年賀状の受け付けが20日から全国一斉に始まりました。このうち、東京 千代田区の東京中央郵便局では午前9時から受け付けが始まり、特設の郵便ポストに年賀状を投かんする人の姿が見られました。",
+          "pub_date": "2026-12-20T13:55:22+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "年賀状受け付け 従来より5日遅く",
+          "link": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T14:35:41+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "東京の都心で初雪 平年より14日早い観測",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94647",
+          "description": "東京管区気象台は、20日午後5時32分、「東京の都心で初雪を観測した」と発表しました。 東京の都心の初雪は、平年より14日、昨シーズンより13日いずれも早いということです。",
+          "pub_date": "2026-12-20T17:54:07+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "東京で初雪 平年より14日早い観測",
+          "link": "https://news.yahoo.co.jp/pickup/6606966?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T18:27:58+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "島根 浜田 釣り中の親子2人海に転落 救助されるも男の子が死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94643",
+          "description": "20日午後、島根県浜田市の海岸で釣りをしていた親子2人が海に転落しました。いずれもおよそ2時間後に救助されましたが、海上保安部によりますと、親子のうち11歳の男の子は搬送先の病院で死亡が確認されたとい…",
+          "pub_date": "2026-12-20T19:26:32+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "釣り中の親子が海に転落 子が死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6606973?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T19:12:26+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "陸自隊員死亡事件 「私的な訓練」で背後から集中的に暴行か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94668",
+          "description": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、隊員は背後から集中的に暴行を加えられていた疑いがあることが捜査関係者への取材で分かりました。 「拷問を想定した訓練…",
+          "pub_date": "2026-12-20T18:43:07+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "死亡陸尉に暴行集中 口外に制裁か",
+          "link": "https://news.yahoo.co.jp/pickup/6606946?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T16:12:44+09:00"
         }
       }
     }
@@ -42,31 +202,24 @@
     },
     {
       "source": "NHK",
-      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
-      "description": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがあることを受けて、一部の交通機関では運休などを予定しています。",
-      "pub_date": "2026-12-20T11:20:24+09:00"
+      "title": "東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+      "description": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まり、東京の都心でも初雪が観測されました。21日朝にかけて東京の都心を含む関東南部の平地で雪が積もるおそれがあります。交通機関への影響が広がる可…",
+      "pub_date": "2026-12-20T21:12:04+09:00"
     },
     {
       "source": "NHK",
-      "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
+      "title": "陸自隊員死亡事件「私的な訓練」口外禁止の誓約書も出させたか",
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
-      "description": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、逮捕された元自衛隊員らが、死亡した隊員に「訓練中のけがなどについて主催者側は責任を負わない」とする趣旨の「同意書」を…",
-      "pub_date": "2026-12-20T05:41:00+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "中国主導で設立「世界AI協力機構」運営開始",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
-      "description": "中国が主導して設立したAIの国際的な協力組織の運営が正式に始まり、王毅外相はAIの安全を保障する枠組みなどを共同で構築する必要性を訴えました。",
-      "pub_date": "2026-12-20T06:52:26+09:00"
+      "description": "陸上自衛隊の25歳の隊員が死亡した事件で逮捕された主催者の元自衛隊員が、「私的な訓練」と称する集まりの内容を外部に話さないことを約束する「誓約書」も出させていたことが捜査関係者への取材で分かりました。…",
+      "pub_date": "2026-12-20T11:52:00+09:00"
     },
     {
       "source": "NHK",
       "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
       "description": "北海道東方沖で18日に発生した大地震で、気象庁は千島海溝・日本海溝沿いでは巨大地震の発生する可能性がふだんより高まっているとして「北海道・三陸沖後発地震注意情報」を発表しています。日ごろからの備えを改…",
-      "pub_date": "2026-12-20T05:38:00+09:00"
+      "pub_date": "2026-12-20T17:34:00+09:00"
     },
     {
       "source": "NHK",
@@ -91,24 +244,38 @@
     },
     {
       "source": "NHK",
-      "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
-      "description": "政府が新たな安全保障関連の3文書を決定したことについてアメリカ国務省は19日、「日米同盟を強化するうえで前向きな一歩だ」などとして歓迎する声明を出しました。",
-      "pub_date": "2026-12-20T07:57:41+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "【配信中】全国高校駅伝 女子 長野東がトップ守り最終5区へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94481",
-      "description": "冬の京都を舞台に高校生ランナーがたすきをつなぐ「全国高校駅伝」、女子のレースが行われています。史上2校目の3連覇を目指す長野東が4区までを終えトップを守っています。大会記録を上回るペースで、最終5区に…",
-      "pub_date": "2026-12-20T11:24:44+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "東日本で大雪おそれ 【東京など各地の映像】",
       "link": "https://news.web.nhk/newsweb/na/nd-20261220de94497",
       "description": "本州の南を進む低気圧の影響で、20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。 各地の様子をライブ配信でお伝…",
       "pub_date": "2026-12-20T11:08:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "埼玉 越谷 歩行者3人が車にはねられる 搬送時3人とも意識あり",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94539",
+      "description": "20日昼前、埼玉県越谷市の越谷レイクタウン駅の近くで歩行者3人が乗用車にはねられ、けがをして病院に運ばれました。搬送時、いずれも意識はあったということで、警察が詳しい事故の状況を調べています。",
+      "pub_date": "2026-12-20T15:11:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "佐賀県知事選挙 現職の山口祥義氏が4回目の当選確実【速報】",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94520",
+      "description": "保守分裂の構図となった佐賀県知事選挙は、現職の山口祥義氏が、元航空自衛隊幹部の新人を抑え、4回目の当選を確実にしました。",
+      "pub_date": "2026-12-20T20:00:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【速報】佐賀県知事選挙 出口調査の結果は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94528",
+      "description": "NHKは、20日、有権者の投票行動や政治意識を探るため、出口調査を行いました。調査は県内24の投票所で投票を終えた有権者2858人を対象に行い、70.1％にあたる2003人から回答を得ました。一方、1…",
+      "pub_date": "2026-12-20T21:00:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【動画】東京都心で初雪観測 23区でも積雪おそれ 予報士解説",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94690",
+      "description": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まり、東京の都心でも初雪が観測されました。21日朝にかけて東京の都心を含む関東南部の平地で雪が積もるおそれがあります。 20日のニュース7で放…",
+      "pub_date": "2026-12-20T19:28:35+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -224,6 +391,13 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "関東 21日朝にかけて積雪の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6606888?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T08:33:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "突然破産で「寺じまい」墓の行方",
       "link": "https://news.yahoo.co.jp/pickup/6606893?source=rss",
       "description": "",
@@ -312,6 +486,272 @@
       "link": "https://news.yahoo.co.jp/pickup/6606907?source=rss",
       "description": "",
       "pub_date": "2026-12-20T10:39:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "冤罪証明に21年 今も刑務所通う訳",
+      "link": "https://news.yahoo.co.jp/pickup/6606916?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T11:56:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日銀利上げ 奨学金負担増にがく然",
+      "link": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T10:57:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日本代表 MF今野泰幸が引退へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606923?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T12:26:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "八村電撃トレード 初戦レイカーズ",
+      "link": "https://news.yahoo.co.jp/pickup/6606914?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T11:21:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "TVでの扱い一変も M-1ドリーム",
+      "link": "https://news.yahoo.co.jp/pickup/6606921?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T12:20:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東甲信は平地も次第に雪 注意を",
+      "link": "https://news.yahoo.co.jp/pickup/6606927?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T13:19:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東京メトロ ゲームで駅点検の実験",
+      "link": "https://news.yahoo.co.jp/pickup/6606904?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T10:08:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "社長は37歳 レコード老舗なぜ復活",
+      "link": "https://news.yahoo.co.jp/pickup/6606926?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T13:05:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "伊藤大海 移籍会見で感極まる場面",
+      "link": "https://news.yahoo.co.jp/pickup/6606924?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T12:48:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "自転車の中学生 車にはねられ重体",
+      "link": "https://news.yahoo.co.jp/pickup/6606930?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T13:52:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "置き配指針案 利用者から不安の声",
+      "link": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T12:22:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鞘師 モー娘。卒業の野中にエール",
+      "link": "https://news.yahoo.co.jp/pickup/6606928?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T13:40:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "物価高で限界 閉店決めた洋菓子店",
+      "link": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T14:23:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "チェンソーマン刺客篇 来夏放送",
+      "link": "https://news.yahoo.co.jp/pickup/6606935?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T14:42:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東の雪はどうなる 識者の見解",
+      "link": "https://news.yahoo.co.jp/pickup/6606939?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T15:34:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "固定電話やめた 役場で試行錯誤",
+      "link": "https://news.yahoo.co.jp/pickup/6606942?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T15:38:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アニメ「ダンダダン」映画化決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606940?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T15:36:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「REBORN!」新作アニメ制作決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606929?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T13:42:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "安倍元首相の銅像建立 台湾・台南",
+      "link": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T15:58:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高校駅伝ラスト100mで逆転 ぼう然",
+      "link": "https://news.yahoo.co.jp/pickup/6606944?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T15:57:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "今永寄付施設 大リーガーに開放へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606948?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T16:08:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "23日に国会会期末 再延長論も",
+      "link": "https://news.yahoo.co.jp/pickup/6606950?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T16:31:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東で大雪恐れ 交通への影響注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606954?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T16:44:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "親子が海転落 ヘリ救助も容体不明",
+      "link": "https://news.yahoo.co.jp/pickup/6606960?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T17:18:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "若手に社宅好評 他企業とシェアも",
+      "link": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T17:01:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河本準一「病んでいる自分」葛藤",
+      "link": "https://news.yahoo.co.jp/pickup/6606953?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T16:46:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車通行禁止の踏切で列車衝突 死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606959?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T17:22:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "釣りの父子海に転落 子が心肺停止",
+      "link": "https://news.yahoo.co.jp/pickup/6606964?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T18:08:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "菊池雄星 織田翔希の巨人入り絶賛",
+      "link": "https://news.yahoo.co.jp/pickup/6606958?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T17:11:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1グランプリ決勝 みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6606976?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T19:18:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ONE PIECE新作映画は8月6日公開",
+      "link": "https://news.yahoo.co.jp/pickup/6606968?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T18:32:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東は平地でも大雪の恐れ 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606979?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T19:55:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住所報道巡り毎日新聞が声明 解説",
+      "link": "https://news.yahoo.co.jp/pickup/6606965?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T18:40:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "帰省時の費用負担 親側のモヤモヤ",
+      "link": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T19:43:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "千代田区と間違われる町 逆手PR",
+      "link": "https://news.yahoo.co.jp/pickup/6606982?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T20:19:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "文民統制揺らぐ66.4% 共同調査",
+      "link": "https://news.yahoo.co.jp/pickup/6606974?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T19:27:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キラキラネームで破局 当事者本音",
+      "link": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T20:39:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "予定狂わせた 洛南エースおえつ",
+      "link": "https://news.yahoo.co.jp/pickup/6606987?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T21:17:21+09:00"
     }
   ]
 }
