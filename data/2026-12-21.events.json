@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-21",
+  "matched_at": "2026-12-21T11:46:13.112768+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "佐賀県知事選挙 2026 現職の山口祥義氏が4回目の当選",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94520",
+          "description": "保守分裂の構図となった佐賀県知事選挙は20日、投票が行われ、現職の山口祥義氏が、元航空自衛隊幹部の新人を抑え、4回目の当選を果たしました。",
+          "pub_date": "2026-12-21T07:54:57+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "佐賀知事選 現職の山口氏4選確実",
+          "link": "https://news.yahoo.co.jp/pickup/6606994?source=rss",
+          "description": "",
+          "pub_date": "2026-12-20T22:38:11+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+          "description": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがあることを受けて、一部の交通機関に影響が出ています。",
+          "pub_date": "2026-12-21T00:21:10+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "関東で雪 高速・物流などへの影響",
+          "link": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
+          "description": "",
+          "pub_date": "2026-12-21T07:37:39+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "JR山手線外回り 運転再開",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94740",
+      "description": "JR東日本によりますと、山手線の外回りは、車両の確認作業のため運転を見合わせていましたが、午後10時6分ごろに運転を再開しました。",
+      "pub_date": "2026-12-20T22:21:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "佐賀県知事選挙 2026 出口調査の結果は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94528",
+      "description": "NHKは、20日、有権者の投票行動や政治意識を探るため、出口調査を行いました。調査は県内24の投票所で投票を終えた有権者2858人を対象に行い、70.1％にあたる2003人から回答を得ました。一方、1…",
+      "pub_date": "2026-12-20T21:58:59+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94735",
+      "description": "福岡県議会の海外活動中に訪問先でゴルフなどを行っていた県議会議員2人に対する辞職勧告決議案が提出されることになりました。",
+      "pub_date": "2026-12-20T21:57:24+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京都心で初雪 関東南部平地でも積雪か 交通影響に注意を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+      "description": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まり、東京の都心でも初雪が観測されました。 21日朝にかけて関東南部の平地で雪が積もるおそれがあるほか、路面が凍結する可能性もあります。21日朝…",
+      "pub_date": "2026-12-20T23:09:02+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【最新】関東甲信 雪のピーク過ぎる 路面凍結 交通影響に注意",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758",
+      "description": "前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり、20日は、東京の都心など各地で初雪が観測されました。 関東甲信の雪のピークは過ぎましたが、厳しい冷え込みで路面が凍結している可能性もあり、通勤…",
+      "pub_date": "2026-12-21T11:11:48+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94789",
+      "description": "前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり、20日は東京の都心など各地で初雪が観測されました。関東甲信の雪のピークは過ぎましたが、一部の交通機関に影響が出ています。",
+      "pub_date": "2026-12-21T07:13:41+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "昭和南海地震から80年 次の巨大地震のエネルギー蓄積の可能性",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94743",
+      "description": "四国や関西を中心に1400人余りが犠牲になった「昭和南海地震」から、21日で80年です。震源となった南海トラフでは、次の巨大地震の発生が懸念されていますが、専門家が地殻変動のデータなどを使って計算した…",
+      "pub_date": "2026-12-21T06:21:45+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡「私的な訓練」夜間含め断続的に暴行か 経緯捜査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94756",
+      "description": "陸上自衛隊の25歳の隊員が死亡した事件で、「私的な訓練」と称した集まりが行われていた4日間、死亡した隊員に対し夜間を含め断続的に暴行が行われた疑いがあることが捜査関係者への取材で分かりました。警察は隊…",
+      "pub_date": "2026-12-21T04:54:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県議会 百条委員会 きょう藏内前議長の証人尋問",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94722",
+      "description": "福岡県議会の海外活動で行われた公費の不正な支出や、正副議長ポストをめぐる金銭授受の問題を調べている「百条委員会」で21日、藏内勇夫前議長の証人尋問が行われます。自身に関する証言が相次ぐ中、「県議会のド…",
+      "pub_date": "2026-12-21T05:28:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福沢諭吉が家族に宛てた手紙発見 過保護で家風重視の一面も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94730",
+      "description": "「学問のすゝめ」で知られる幕末から明治にかけての思想家、福沢諭吉が家族に宛てて書いた手紙が見つかりました。著書では生まれながらの身分の差はないと訴えていた福沢が、家族の問題では家柄を意識していたことな…",
+      "pub_date": "2026-12-21T06:27:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "11月の首都圏中古マンション価格 2年7か月ぶり下落",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94851",
+      "description": "11月、首都圏の1都3県で売り出された中古マンションの平均価格は、70平方メートルに換算して7700万円あまりで、前の月から0.5％下落しました。 首都圏の平均価格が前の月を下回るのは、2年7か月ぶ…",
+      "pub_date": "2026-12-21T11:01:31+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "スキージャンプ女子Ｗ杯　伊藤有希が今季初優勝",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94837",
+      "description": "スキージャンプ女子のワールドカップ第10戦がスイスで行われ、伊藤有希選手が2本の大ジャンプを見せて今シーズン初優勝を果たしました。",
+      "pub_date": "2026-12-21T09:59:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "雪予想の関東 現地からのSNS投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T21:37:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死亡陸尉 主催OBに違約金支払う",
+      "link": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T21:53:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "働きすぎる首長 若手町長語る重圧",
+      "link": "https://news.yahoo.co.jp/pickup/6606988?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T21:49:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1 豪快キャプテンが優勝",
+      "link": "https://news.yahoo.co.jp/pickup/6606993?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T22:10:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東甲信 朝にかけて積雪に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607000?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T23:04:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "市営住宅火災で9人負傷か 大阪市",
+      "link": "https://news.yahoo.co.jp/pickup/6606999?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T23:08:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1優勝 豪快キャプテンとは",
+      "link": "https://news.yahoo.co.jp/pickup/6606996?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T22:42:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "真空ジェシカ またもM-1優勝逃す",
+      "link": "https://news.yahoo.co.jp/pickup/6606997?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T22:48:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "消費税減税「評価せず」50% 読売",
+      "link": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T23:07:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バンス氏にやじ 保守層支持揺らぎ",
+      "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
+      "description": "",
+      "pub_date": "2026-12-20T22:21:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "市営住宅火災で9人を搬送 大阪市",
+      "link": "https://news.yahoo.co.jp/pickup/6607005?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T00:24:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "主要なお笑い賞レース 吉本が独占",
+      "link": "https://news.yahoo.co.jp/pickup/6607002?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T00:10:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東で積雪 21日朝は路面凍結注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T06:32:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "MUFG 貯蓄預金の受け付け再開へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T06:17:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "朝乃山が関脇に復帰 初場所新番付",
+      "link": "https://news.yahoo.co.jp/pickup/6607010?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T07:00:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ちゃんぴおんず M-1意地の2本目",
+      "link": "https://news.yahoo.co.jp/pickup/6607006?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T06:08:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大江千里&藤井隆 ユニットを結成",
+      "link": "https://news.yahoo.co.jp/pickup/6607009?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T06:43:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米の移民「流出超過」懸念の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T07:57:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "セブンティーンアイス売上増 なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T07:40:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "20代に広がる体の「虚弱」実態",
+      "link": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T08:08:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マンUが最下位に転落 苦境続く",
+      "link": "https://news.yahoo.co.jp/pickup/6607015?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T07:57:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1賞金 有馬記念に「ドカンと」",
+      "link": "https://news.yahoo.co.jp/pickup/6607011?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T07:30:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関東で雪 転倒などで5人けが",
+      "link": "https://news.yahoo.co.jp/pickup/6607022?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T08:36:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福島2地区 新制度で避難指示解除",
+      "link": "https://news.yahoo.co.jp/pickup/6607025?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T09:11:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T08:26:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "約70年前に精子を提供 92歳の訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T08:34:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M-1審査員の採点甘め? 点数分析",
+      "link": "https://news.yahoo.co.jp/pickup/6607026?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T09:10:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ガザ7割テント生活 16万張り水没",
+      "link": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T09:52:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練 平然と仲間に向けた銃口",
+      "link": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T10:07:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小沢一郎氏系の新党 他党冷ややか",
+      "link": "https://news.yahoo.co.jp/pickup/6607031?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T09:49:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "詐欺グループ元メンバーのざんげ",
+      "link": "https://news.yahoo.co.jp/pickup/6607023?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T08:52:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "生成AIが偽サイトに誘導 なぜ誤信",
+      "link": "https://news.yahoo.co.jp/pickup/6607018?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T08:12:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "事故物件でポケカ発見 1箱900万円",
+      "link": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T10:30:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "井上尚弥 フェザー級王者と対戦へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607041?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T11:26:58+09:00"
+    }
+  ]
+}
