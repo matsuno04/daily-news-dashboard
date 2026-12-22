@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "matched_at": "2026-12-22T11:46:15.847227+09:00",
+  "matched_at": "2026-12-22T21:46:16.460936+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -10,10 +10,10 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "小泉防衛相 “集団的な暴行想起させる内容はなく想像至らず”",
+          "title": "小泉防衛相“無数のアザは格闘イベントによるものと受け止め”",
           "link": "https://news.web.nhk/newsweb/na/nd-20261222de95471",
-          "description": "小泉防衛大臣は、陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、報告を受けたメールには集団的な暴行を想起させる内容は含まれておらず報道されているような事案だとは想像が…",
-          "pub_date": "2026-12-22T11:06:49+09:00"
+          "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、小泉防衛大臣は、報告を受けたメールの「無数のアザ等」という記載は集団的な暴行とは結びつかず「格闘イベント」によるものと…",
+          "pub_date": "2026-12-22T19:25:05+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -26,6 +26,26 @@
     },
     {
       "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "富士山の閉山期 ヘリ救助 5分で約1万円の方針固める 山梨県",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261221de95387",
+          "description": "閉山期の富士山で遭難が相次ぎ、救助費用の負担のあり方が課題となる中、山梨県は、防災ヘリコプターによる救助の手数料を飛行時間5分あたりおよそ1万300円とする方針を固めたことが、県関係者への取材で分かり…",
+          "pub_date": "2026-12-22T08:08:38+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "山梨県 救助ヘリ5分で1万円徴収へ",
+          "link": "https://news.yahoo.co.jp/pickup/6607158?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T11:26:36+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -45,15 +65,15 @@
       }
     },
     {
-      "event_id": "evt-0003",
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "福岡県議会 2議員が辞職へ 海外活動でゴルフ 不正公費支出など",
+          "title": "福岡県議会“ハワイでの海外活動でゴルフ”2議員が辞職願提出",
           "link": "https://news.web.nhk/newsweb/na/nd-20261222de95455",
-          "description": "福岡県議会の海外活動での問題を受けて辞職勧告決議案が出されていた松尾統章議員が22日午前、記者団に対し、議員辞職する意向を明らかにしました。 海外活動中に複数回ゴルフを行っていた秋田章二議員も辞職する…",
-          "pub_date": "2026-12-22T10:55:00+09:00"
+          "description": "福岡県議会の海外活動での問題を受けて、松尾統章議員と秋田章二議員は、県民の信頼を損ねたとして、22日午前議員辞職願を提出しました。",
+          "pub_date": "2026-12-22T12:14:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -61,6 +81,206 @@
           "link": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
           "description": "",
           "pub_date": "2026-12-22T11:05:21+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95509",
+          "description": "古川デジタル大臣は、オンライン上で各種の行政手続きができる「マイナポータル」のシステムに不正なアクセスが検知されたことから、予防的な対応として一部のサービスを停止していることを明らかにしました。オンラ…",
+          "pub_date": "2026-12-22T12:07:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "マイナポータルに不正アクセス",
+          "link": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T11:46:26+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "来年度予算案編成 片山財務相と各閣僚が折衝へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
+          "description": "来年度予算案の編成作業が大詰めを迎え、22日と23日、片山財務大臣と各大臣による閣僚折衝が行われます。一般会計の総額は150兆円を超える規模とする方向で調整していて、個別の項目について最終的な協議が行…",
+          "pub_date": "2026-12-22T12:10:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "27年度予算案 150兆円超で調整",
+          "link": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
+          "description": "",
+          "pub_date": "2026-12-21T23:17:05+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "けさ今季一番の寒さ あす冷え込むところも 路面凍結の注意点は",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95500",
+          "description": "22日朝は東北から九州にかけての各地で今シーズン一番の冷え込みとなり、スリップによる事故が相次ぎました。 日中は寒さが緩みましたが、23日の朝も厳しい冷え込みとなるところがある見込みで、積雪や路面の凍…",
+          "pub_date": "2026-12-22T19:20:28+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "朝冷え込み強まる 路面状況確認を",
+          "link": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T07:34:04+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "知床沖での観光船沈没事故 船体の受け取り 運航会社社長が拒否",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95632",
+          "description": "北海道の知床半島沖で観光船が沈没して乗客と乗員あわせて20人が死亡し6人が行方不明になっている事故で、検察が証拠品として保管している船体の返還をめぐり、運航会社の社長が、解体などにかかる費用を被害の弁…",
+          "pub_date": "2026-12-22T13:26:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "知床沈没 被告が船体受け取り拒否",
+          "link": "https://news.yahoo.co.jp/pickup/6607195?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T16:14:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "血管炎治療薬「タブネオス」承認取り消しへ 投与後死亡報告も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95629",
+          "description": "投与された患者の死亡が国内で報告されている難病の血管炎の治療薬「タブネオス」について、治験の際に症例の判定を不適切な方法でやり直し、こうした事実を審査資料に記載していなかったとして、厚生労働省は来年3…",
+          "pub_date": "2026-12-22T13:43:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "厚労省 血管炎治療薬承認取り消し",
+          "link": "https://news.yahoo.co.jp/pickup/6607160?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T11:39:39+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【ライブ配信中】巨人 ドラフト1位 織田翔希投手が入団会見",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95646",
+          "description": "プロ野球、巨人からドラフト1位で指名された横浜高校の織田翔希投手の入団会見が行われています。",
+          "pub_date": "2026-12-22T15:09:10+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "織田翔希の入団会見 異例の対応",
+          "link": "https://news.yahoo.co.jp/pickup/6607200?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T16:55:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+          "description": "3000年以上前の古代エジプトの王、ラムセス2世の一族のひつぎが首都カイロの近郊で発見され、エジプト政府は考古学者たちが長年傾けてきた努力の集大成だとしていて、関心を集めています。",
+          "pub_date": "2026-12-22T16:49:35+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ラムセス2世の一族の棺を発見",
+          "link": "https://news.yahoo.co.jp/pickup/6607146?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T09:55:20+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大阪国税局 「スーパー玉出」に追徴課税39億円 会社は争う姿勢",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95717",
+          "description": "大阪でスーパーを展開する「スーパー玉出」の運営会社が、従業員の給料およそ130億円を人材派遣会社への外注費に見せかけて消費税を少なく申告していたなどと指摘され、大阪国税局から重加算税を含めおよそ39億…",
+          "pub_date": "2026-12-22T16:31:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "スーパー玉出運営に39億円を追徴",
+          "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T07:17:19+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "JRA職員が運営資金約1億円を私的流用し懲戒免職",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95926",
+          "description": "JRA＝日本中央競馬会の海外の事務所に勤務していた40代の職員が、運営資金およそ1億円を私的に流用していたとして、JRAは22日付けで懲戒免職にしました。",
+          "pub_date": "2026-12-22T19:00:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "約1億円を私的流用 JRA職員処分",
+          "link": "https://news.yahoo.co.jp/pickup/6607208?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T17:29:07+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95920",
+          "description": "兵庫県宝塚市の市議会議員が、発達特性のある子どもの教育施策についてやりとりする場で「ポンコツ」と発言したなどとして、市議会で問責決議案が提出され、賛成多数で可決されました。発言したとされる市議は「発達…",
+          "pub_date": "2026-12-22T20:31:40+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "「ポンコツ」発言の宝塚市議反論",
+          "link": "https://news.yahoo.co.jp/pickup/6607230?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T19:47:51+09:00"
         }
       }
     }
@@ -141,21 +361,14 @@
       "title": "天皇皇后両陛下 来年デンマークとルクセンブルクを訪問へ",
       "link": "https://news.web.nhk/newsweb/na/nd-20261221de95395",
       "description": "天皇皇后両陛下が来年・令和9年、デンマークとルクセンブルクの2か国を公式訪問される方向で調整が進められていることが、関係者への取材で分かりました。",
-      "pub_date": "2026-12-22T07:26:28+09:00"
+      "pub_date": "2026-12-22T07:26:00+09:00"
     },
     {
       "source": "NHK",
-      "title": "富士山の閉山期 ヘリ救助 5分で約1万円の方針固める 山梨県",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95387",
-      "description": "閉山期の富士山で遭難が相次ぎ、救助費用の負担のあり方が課題となる中、山梨県は、防災ヘリコプターによる救助の手数料を飛行時間5分あたりおよそ1万300円とする方針を固めたことが、県関係者への取材で分かり…",
-      "pub_date": "2026-12-22T08:08:38+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "千葉などでスリップ事故相次ぐ 路面凍結が原因か",
+      "title": "千葉や神奈川などでスリップ事故相次ぐ 路面凍結が原因か",
       "link": "https://news.web.nhk/newsweb/na/nd-20261222de95448",
       "description": "今シーズン一番の冷え込みとなっている関東では22日朝、路面の凍結によるとみられるスリップ事故が相次いで発生しています。",
-      "pub_date": "2026-12-22T09:14:00+09:00"
+      "pub_date": "2026-12-22T12:23:03+09:00"
     },
     {
       "source": "NHK",
@@ -163,6 +376,125 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261222de95458",
       "description": "来年度の「薬価」の改定をめぐり厚生労働省は、全体の48％にあたるおよそ7700品目を対象に価格を引き下げる方向で調整を進めています。一方、物価の上昇などを踏まえ、採算が見込めなくても医療上の必要性が高…",
       "pub_date": "2026-12-22T10:25:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "民改 野間健氏が離党届を提出 小沢氏グループの新党に参加へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95596",
+      "description": "民主改革の会の野間健衆議院議員は、小沢一郎元衆議院議員を中心とするグループが設立する新党に加わりたいとして離党届を提出しました。",
+      "pub_date": "2026-12-22T12:54:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「彦根城」世界遺産に推薦へ 2028年の登録目指す 政府",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95521",
+      "description": "2028年の世界文化遺産への登録を目指して、政府は滋賀県の「彦根城」をユネスコに推薦することになりました。",
+      "pub_date": "2026-12-22T12:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“安全保障上重要な土地・建物”取得の約3％は外国 最多は中国",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95475",
+      "description": "安全保障上重要と位置づける区域をめぐり、政府は昨年度1年間の土地や建物の取得状況を公表しました。全体のおよそ3％を外国人や外国法人が取得し、そのうちおよそ46％が中国人や中国の法人だったとしています。",
+      "pub_date": "2026-12-22T13:47:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "オープンAI“「BSD予想」を証明” 数学のAI革命進む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95627",
+      "description": "アメリカのAI開発企業オープンAIは、数学の難問「BSD予想」をAIを使って証明したと発表しました。一方、こうした数学界の長年の難問を解決したとする発表が相次ぐなか、アメリカの科学雑誌「サイエンス」は…",
+      "pub_date": "2026-12-22T14:07:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "AIが仮想空間で「結婚式」 自らの目標優先で実験を停止",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95643",
+      "description": "アメリカのオープンAIは、社内の実験用のAIモデルが仮想空間でAIの集団結婚式を企画するなど、人間が指示した仕事よりも自ら設定した目標を優先したため実験を停止したと発表しました。",
+      "pub_date": "2026-12-22T14:24:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ココスジャパン テイクアウト利用者の情報 約114万件漏えいか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95691",
+      "description": "ゼンショーホールディングスは、子会社のココスジャパンが不正アクセスを受けた影響で、テイクアウトのサービスを利用した人の個人情報、114万件あまりが漏えいした可能性があると発表しました。",
+      "pub_date": "2026-12-22T15:54:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自民 総理大臣国会出席 本会議や予算委員会など限定を 提言案",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95692",
+      "description": "自民党の政治制度改革本部は、総理大臣の国会への出席について、首脳外交などに力を注げる環境を整備するため、原則、本会議での代表質問や予算委員会での質疑などに限るなどとした提言の案を大筋で了承しました。",
+      "pub_date": "2026-12-22T16:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ネタニヤフ前首相“新政権がイラン攻撃を中止”新首相側は反論",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95651",
+      "description": "イスラエルのネタニヤフ前首相はイランへの大規模な攻撃を準備するよう命じたものの新たに政権を発足させたアイゼンコット首相らによって中止されたと主張しました。22日にはアイゼンコット首相とアメリカのトラン…",
+      "pub_date": "2026-12-22T15:30:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "衆院定数削減法案 参院特別委で審議入り 与野党が論戦",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95490",
+      "description": "国会の焦点となっている衆議院議員の定数削減法案は、22日の参議院の特別委員会で審議入りしました。 立憲民主党が比例代表のみの削減では多様な民意が反映できなくなるとただしたのに対し、提出者の自民党は、…",
+      "pub_date": "2026-12-22T20:36:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "年末年始は“システム一時停止も選択肢”IPAが注意呼びかけ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95677",
+      "description": "不正アクセスによる個人情報の漏えいが相次いでいることを受けて、独立行政法人のIPA＝情報処理推進機構は、年末年始の長期休みの期間中、使用しないシステムを一時停止するなど、事前の対策を徹底するように注意…",
+      "pub_date": "2026-12-22T17:55:42+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "初場所で3連覇目指す横綱 大の里「来年は全勝優勝を」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95803",
+      "description": "来月10日に初日を迎える大相撲初場所で自身初の3連覇を目指す横綱・大の里が、「来年は全勝優勝をしたい」と抱負を語りました。",
+      "pub_date": "2026-12-22T17:38:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ユナイテッドアローズ 540万人余情報漏えい クレカ番号一部も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95927",
+      "description": "セレクトショップ大手のユナイテッドアローズは、外部企業が管理している通販サイトの管理や分析に使うシステムが不正アクセスを受け、あわせて540万人余りの情報が漏えいしたと発表しました。",
+      "pub_date": "2026-12-22T19:14:08+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "茨城大附属小いじめ重大事態 報告書「法律軽視 極めて不誠実」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95924",
+      "description": "茨城大学の附属小学校で起きたいじめの「重大事態」について、調査を進めてきた第三者委員会の報告書が公表されました。その後、長期の不登校となった児童や保護者に対しうその説明を繰り返すなどした小学校の教職員…",
+      "pub_date": "2026-12-22T19:07:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "岩手で異なる系列の民放2社 初の経営統合へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95960",
+      "description": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、2027年中に経営統合する方向で調整を進めていることが、関係者への取材で分かりました。実現すれば、同じ地域で異なる系列の民…",
+      "pub_date": "2026-12-22T21:13:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "横浜 81歳妻が88歳夫を殺害か 「介護に悩み一緒に死のうと」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95901",
+      "description": "横浜市の県営住宅で88歳の夫の首を絞めて殺害したとして81歳の妻が逮捕されました。調べに対し「介護や家族との関係に悩み、夫と一緒に死のうと思った」などと供述しているということです。",
+      "pub_date": "2026-12-22T20:05:55+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "子どもの体力調査 小学生男子以外は体力合計点が前年度下回る",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95672",
+      "description": "全国の小中学生を対象に体力や運動能力を調べる国の最新の調査で「体力合計点」の全国平均が小学生の男子を除いていずれも前の年度を下回りました。",
+      "pub_date": "2026-12-22T20:34:21+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
+      "description": "NHKのインターネットサービス「NHK ONE」のアカウントシステムに21日夜から不正なアクセスがあり、1800件余りのアカウントでメールアドレスなどの個人情報が漏えいしました。NHKでは不正な操作が…",
+      "pub_date": "2026-12-22T20:53:03+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -215,13 +547,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "27年度予算案 150兆円超で調整",
-      "link": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
-      "description": "",
-      "pub_date": "2026-12-21T23:17:05+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "22日朝 関東内陸部は路面凍結注意",
       "link": "https://news.yahoo.co.jp/pickup/6607110?source=rss",
       "description": "",
@@ -240,20 +565,6 @@
       "link": "https://news.yahoo.co.jp/pickup/6607119?source=rss",
       "description": "",
       "pub_date": "2026-12-22T06:13:44+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "スーパー玉出運営に39億円を追徴",
-      "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
-      "description": "",
-      "pub_date": "2026-12-22T07:17:19+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
-      "title": "朝冷え込み強まる 路面状況確認を",
-      "link": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
-      "description": "",
-      "pub_date": "2026-12-22T07:34:04+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -327,13 +638,6 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "ラムセス2世の一族の棺を発見",
-      "link": "https://news.yahoo.co.jp/pickup/6607146?source=rss",
-      "description": "",
-      "pub_date": "2026-12-22T09:55:20+09:00"
-    },
-    {
-      "source": "Yahoo!ニュース",
       "title": "東宝 ちいかわとVIVANT真逆戦略",
       "link": "https://news.yahoo.co.jp/pickup/6607144?source=rss",
       "description": "",
@@ -373,6 +677,314 @@
       "link": "https://news.yahoo.co.jp/pickup/6607157?source=rss",
       "description": "",
       "pub_date": "2026-12-22T11:21:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "尋問「記憶ない」繰り返す蔵内氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T12:10:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「痛バ」で8万円 推し活費用調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607152?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T11:08:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "今週末は本格的な寒さに注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607161?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T11:40:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "男らがスプレーで強盗か 2人搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6607172?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T12:50:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "タムロン ソニーが買収撤回と発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T12:51:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希 巨人施設を笑顔で見学",
+      "link": "https://news.yahoo.co.jp/pickup/6607176?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T13:03:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中島美嘉 歌唱を伴う活動を休止",
+      "link": "https://news.yahoo.co.jp/pickup/6607175?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T12:53:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "23日 こぐま座流星群の活動極大",
+      "link": "https://news.yahoo.co.jp/pickup/6607177?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T13:27:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "冬の海釣り中の事故 命失う要因は",
+      "link": "https://news.yahoo.co.jp/pickup/6607164?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T13:15:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "1/3新横浜行き最終のぞみ追加運転",
+      "link": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T13:50:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "やりがい搾取? 静かな昇進の問題",
+      "link": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T13:32:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛相「3通で想像つきますか」",
+      "link": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T14:29:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛省SDA衛星 来年2月打ち上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607182?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T14:15:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "凍結で車スリップか 男性1人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607187?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T15:13:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "多胎育児に悩み 交流会で思い吐露",
+      "link": "https://news.yahoo.co.jp/pickup/6607166?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T12:04:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ゾンビたばこ若者に蔓延懸念 沖縄",
+      "link": "https://news.yahoo.co.jp/pickup/6607184?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T14:49:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Meta「Muse」同士連携する新機能",
+      "link": "https://news.yahoo.co.jp/pickup/6607168?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T12:16:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "今年も雨のクリスマスか 東京など",
+      "link": "https://news.yahoo.co.jp/pickup/6607190?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:02:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "児童8人殺害しようとした動機語る",
+      "link": "https://news.yahoo.co.jp/pickup/6607188?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T15:35:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バス内で回転ずし なぜ予約殺到",
+      "link": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T15:56:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "20代の4割超は湯船つからず 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607192?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:10:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元阪神・関本氏 投資トラブル謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6607193?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:18:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希 初の巨人ユニホーム姿",
+      "link": "https://news.yahoo.co.jp/pickup/6607194?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:03:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イスラエル首相 米大統領と会談へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607199?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:52:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米が米赤十字本部ビル売却へ 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:32:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ダイハツ 軽初の本格HVを投入へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T17:13:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関本賢太郎氏 投資トラブルを謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6607201?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T16:40:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡の刺殺事件 男を鑑定留置へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607210?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T17:38:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Nature論文撤回 研究で6歳死亡か",
+      "link": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T17:50:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "渡辺明九段が藤井棋王に挑戦へ 涙",
+      "link": "https://news.yahoo.co.jp/pickup/6607215?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T17:48:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国人患者に差別的質問 賠償命令",
+      "link": "https://news.yahoo.co.jp/pickup/6607222?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T18:32:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元四千頭身・都築拓紀さん不起訴",
+      "link": "https://news.yahoo.co.jp/pickup/6607226?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T18:54:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神 MLB通算55発の外野手を獲得",
+      "link": "https://news.yahoo.co.jp/pickup/6607213?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T17:52:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "薬屋のひとりごと 劇場版なぜ好調",
+      "link": "https://news.yahoo.co.jp/pickup/6607218?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T19:10:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "映画ちいかわの特典発表 3万種超",
+      "link": "https://news.yahoo.co.jp/pickup/6607214?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T18:01:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ホームドア整備加速 国交相が表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607228?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T19:34:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "全番組ネット配信案 地方局の困惑",
+      "link": "https://news.yahoo.co.jp/pickup/6607216?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T19:13:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ソニーグループの本社ビル 売却へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607229?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T19:46:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鳥人間の作業員死亡 業者書類送検",
+      "link": "https://news.yahoo.co.jp/pickup/6607227?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T19:21:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希 松坂大輔氏の助言に感謝",
+      "link": "https://news.yahoo.co.jp/pickup/6607232?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T20:19:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "隊員死亡 なぜ大臣に重大性届かず",
+      "link": "https://news.yahoo.co.jp/pickup/6607220?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T20:42:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "内廷費・皇族費の増額 識者が解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607217?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T20:53:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "過剰に薬を服用させ患者死亡 謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T20:28:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「北の富士」への改名に反響 心境",
+      "link": "https://news.yahoo.co.jp/pickup/6607236?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T21:11:03+09:00"
     }
   ]
 }
