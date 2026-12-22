@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-22",
+  "matched_at": "2026-12-22T11:46:15.847227+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "小泉防衛相 “集団的な暴行想起させる内容はなく想像至らず”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95471",
+          "description": "小泉防衛大臣は、陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、報告を受けたメールには集団的な暴行を想起させる内容は含まれておらず報道されているような事案だとは想像が…",
+          "pub_date": "2026-12-22T11:06:49+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "防衛相「あざと暴行結び付かず」",
+          "link": "https://news.yahoo.co.jp/pickup/6607156?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T11:19:49+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95449",
+          "description": "国連の安全保障理事会は21日、事務総長の後任選びが難航するなか、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決めました。今後総会で正式に任命される予定です。",
+          "pub_date": "2026-12-22T09:59:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "安保理 暫定総長に事務次長推薦",
+          "link": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T08:10:47+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福岡県議会 2議員が辞職へ 海外活動でゴルフ 不正公費支出など",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95455",
+          "description": "福岡県議会の海外活動での問題を受けて辞職勧告決議案が出されていた松尾統章議員が22日午前、記者団に対し、議員辞職する意向を明らかにしました。 海外活動中に複数回ゴルフを行っていた秋田章二議員も辞職する…",
+          "pub_date": "2026-12-22T10:55:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "視察中ゴルフ 福岡県議2人辞職願",
+          "link": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T11:05:21+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95052",
+      "description": "海外からの不当な干渉を防ぐため、政府の有識者会議は、外国政府の指示に基づいて日本国内で活動する代理人の届け出を義務づける新たな制度の内容を盛り込んだ提言の骨子をまとめました。",
+      "pub_date": "2026-12-21T21:34:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「起訴か不起訴か」福岡地検がホームページで公表 全国初",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95392",
+      "description": "捜査した事件を起訴したかどうかについて、福岡地方検察庁は、全国の地検で初めて、ホームページでの公開を始めました。",
+      "pub_date": "2026-12-21T23:10:21+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95364",
+      "description": "全国で10万人以上のアルバイト従業員が働く外食大手のすかいらーくホールディングスは、短い時間でも働くことができる正社員の制度を2027年3月から導入することになりました。短時間の勤務を希望する主婦層な…",
+      "pub_date": "2026-12-22T00:14:08+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自事件で小泉防衛相対応に疑問の声 きょう国会で質疑",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95434",
+      "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、防衛省は小泉防衛大臣側にメールで報告した際の文面を与野党の一部に示しました。 与野党の双方から報告を受けたあとの対応…",
+      "pub_date": "2026-12-22T04:54:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "国会あす会期末 定数削減法案などで最終盤の論戦へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95435",
+      "description": "衆議院議員の定数削減法案について、与党側は会期が延長された国会の会期末となる23日成立させたい考えです。 野党の中には比例代表のみでの削減に反対する声が根強くあり、最終盤の国会で論戦が行われます。",
+      "pub_date": "2026-12-22T05:05:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北海道・三陸沖後発地震注意情報 北日本など冷え込む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95436",
+      "description": "12月18日に北海道東方沖で発生した大地震を受けて、「北海道・三陸沖後発地震注意情報」が発表されています。 対象地域では、けさも厳しい冷え込みとなっているところがあり、日頃からの備えを再点検し、防寒…",
+      "pub_date": "2026-12-22T06:38:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
+      "description": "牛乳の消費低迷を受けて、長く保存できる脱脂粉乳の在庫が大幅に増えています。農林水産省や業界では、重荷になりかねないとして在庫の削減に取り組むとともに、牛乳の消費がいっそう落ち込む年末年始には生乳の廃棄…",
+      "pub_date": "2026-12-22T06:16:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「マンジャロ」など薬の不適切使用　製薬会社が調査進める",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95422",
+      "description": "「マンジャロ」などの糖尿病や肥満症の治療薬が美容やダイエットを目的に使われている問題を受け、マンジャロや同様の薬を販売する国内の製薬会社2社が薬の使用状況について調査を進めています。",
+      "pub_date": "2026-12-22T06:00:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
+      "description": "EU＝ヨーロッパ連合の加盟国はEVの公共調達などでEU製を優遇する措置の導入を目指し詰めの協議を行っていますが意見が折り合わず年内の合意は見送られました。 域外生産の日本車は優遇の対象外とする方向で…",
+      "pub_date": "2026-12-22T06:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "2026年度の名目GDP 初の700兆円突破の見通し",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95384",
+      "description": "2026年度の日本のGDP＝国内総生産が物価を反映させた名目で初めて700兆円を突破する見通しになりました。政府が近く、こうした見通しを示す方向で調整していて、デフレからインフレへと移行しつつある日本…",
+      "pub_date": "2026-12-22T06:39:04+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "天皇皇后両陛下 来年デンマークとルクセンブルクを訪問へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95395",
+      "description": "天皇皇后両陛下が来年・令和9年、デンマークとルクセンブルクの2か国を公式訪問される方向で調整が進められていることが、関係者への取材で分かりました。",
+      "pub_date": "2026-12-22T07:26:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "富士山の閉山期 ヘリ救助 5分で約1万円の方針固める 山梨県",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de95387",
+      "description": "閉山期の富士山で遭難が相次ぎ、救助費用の負担のあり方が課題となる中、山梨県は、防災ヘリコプターによる救助の手数料を飛行時間5分あたりおよそ1万300円とする方針を固めたことが、県関係者への取材で分かり…",
+      "pub_date": "2026-12-22T08:08:38+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "千葉などでスリップ事故相次ぐ 路面凍結が原因か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95448",
+      "description": "今シーズン一番の冷え込みとなっている関東では22日朝、路面の凍結によるとみられるスリップ事故が相次いで発生しています。",
+      "pub_date": "2026-12-22T09:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "薬価改定 品目全体の48％引き下げ調整 物価高で一部引き上げも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95458",
+      "description": "来年度の「薬価」の改定をめぐり厚生労働省は、全体の48％にあたるおよそ7700品目を対象に価格を引き下げる方向で調整を進めています。一方、物価の上昇などを踏まえ、採算が見込めなくても医療上の必要性が高…",
+      "pub_date": "2026-12-22T10:25:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "内廷費と皇族費 30年ぶり増額へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T23:06:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ウが東部で領土100平方キロを奪還",
+      "link": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T21:45:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "蔵内氏「私が提案」視察中ゴルフ",
+      "link": "https://news.yahoo.co.jp/pickup/6607107?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T22:10:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "トンネル火災で39人搬送 叫び声も",
+      "link": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T22:04:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ガザに仏のバロ外相 制限解除要求",
+      "link": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T23:08:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "J1町田 阿部伸行コーチと契約解除",
+      "link": "https://news.yahoo.co.jp/pickup/6607111?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T22:12:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ちゃんみなが訴え 夫が娘連れ去り",
+      "link": "https://news.yahoo.co.jp/pickup/6607115?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T22:47:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "27年度予算案 150兆円超で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T23:17:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "22日朝 関東内陸部は路面凍結注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607110?source=rss",
+      "description": "",
+      "pub_date": "2026-12-21T22:17:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "勤務間休息確保へ 措置義務化案",
+      "link": "https://news.yahoo.co.jp/pickup/6607122?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T06:55:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "カズレーザー Qさま出演休止発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607119?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T06:13:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "スーパー玉出運営に39億円を追徴",
+      "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T07:17:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "朝冷え込み強まる 路面状況確認を",
+      "link": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T07:34:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸尉 松本駐屯地で既に意識なし",
+      "link": "https://news.yahoo.co.jp/pickup/6607126?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T07:43:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ゼレンスキー大統領に政治的脅威",
+      "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T08:02:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "引退のFW小林悠 川崎のコーチへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607131?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T08:06:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山寺宏一 サザエさん初出演へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607124?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T07:24:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸尉死亡で実施 特別防衛監察とは",
+      "link": "https://news.yahoo.co.jp/pickup/6607133?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T08:12:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ランチ代「300円未満」最多 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T09:05:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鈴木彩艶が好セーブ連発 完封勝利",
+      "link": "https://news.yahoo.co.jp/pickup/6607136?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T08:49:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "有吉の壁発ドラマに伊藤健太郎ら",
+      "link": "https://news.yahoo.co.jp/pickup/6607127?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T07:38:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Claude新モデルに利用制限 批判",
+      "link": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T09:26:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マックポークなど3品 販売終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T10:20:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ラムセス2世の一族の棺を発見",
+      "link": "https://news.yahoo.co.jp/pickup/6607146?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T09:55:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東宝 ちいかわとVIVANT真逆戦略",
+      "link": "https://news.yahoo.co.jp/pickup/6607144?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T09:49:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "梶裕貴&竹達彩奈 実写CMで初共演",
+      "link": "https://news.yahoo.co.jp/pickup/6607143?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T09:36:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "全ての地上波番組同時配信 方針案",
+      "link": "https://news.yahoo.co.jp/pickup/6607154?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T11:04:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "介護付き賃貸住宅で火災 1人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607142?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T10:39:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マック サイドサラダなど終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607153?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T10:48:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中島みゆき 12年ぶりに紅白出場",
+      "link": "https://news.yahoo.co.jp/pickup/6607157?source=rss",
+      "description": "",
+      "pub_date": "2026-12-22T11:21:04+09:00"
+    }
+  ]
+}
