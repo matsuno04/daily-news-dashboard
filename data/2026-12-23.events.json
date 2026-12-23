@@ -1,11 +1,31 @@
 {
   "date": "2026-12-23",
-  "matched_at": "2026-12-23T11:45:35.762277+09:00",
+  "matched_at": "2026-12-23T21:45:35.824890+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
     {
       "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "上皇さま 93歳の誕生日",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
+          "description": "上皇さまは23日、93歳の誕生日を迎えられました。",
+          "pub_date": "2026-12-23T00:00:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "上皇さま93歳に 被災者らを案ずる",
+          "link": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T07:28:10+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -25,7 +45,7 @@
       }
     },
     {
-      "event_id": "evt-0002",
+      "event_id": "evt-0003",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -45,15 +65,15 @@
       }
     },
     {
-      "event_id": "evt-0003",
+      "event_id": "evt-0004",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+          "title": "米大統領 イラン対応「直近の計画ない」 イスラエル首相と会談",
           "link": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
-          "description": "アメリカのトランプ大統領とイスラエルの新しい首相、アイゼンコット氏の対面では初めてとなる首脳会談が行われました。 戦闘終結の見通しが立たないイラン情勢をめぐり両首脳がどのような意見を交わしたのかが焦点…",
-          "pub_date": "2026-12-23T08:49:00+09:00"
+          "description": "アメリカのトランプ大統領は、イスラエルのアイゼンコット首相と初めて対面で会談し、軍事作戦を行ってきたイランをめぐって「直近の計画はない」と述べて、ただちに新たな行動をとるつもりはないとの立場を示しまし…",
+          "pub_date": "2026-12-23T11:53:45+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -65,15 +85,15 @@
       }
     },
     {
-      "event_id": "evt-0004",
+      "event_id": "evt-0005",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報",
+          "title": "京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性",
           "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
-          "description": "23日朝、京成電鉄押上線の京成曳舟駅の近くで普通列車が脱線し、京成電鉄によりますと5人がけがをしたという情報があるということです。乗客は最寄りの駅まで歩いて避難し、京成電鉄が詳しい状況を調べています。",
-          "pub_date": "2026-12-23T11:30:57+09:00"
+          "description": "23日朝、京成電鉄押上線で普通電車が脱線し5人がけがをした事故で、停止した位置から500メートルほど手前の枕木に電車の車輪が接触したとみられる傷があることが関係者への取材でわかりました。この時点ですで…",
+          "pub_date": "2026-12-23T19:37:49+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -85,7 +105,7 @@
       }
     },
     {
-      "event_id": "evt-0005",
+      "event_id": "evt-0006",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -105,15 +125,15 @@
       }
     },
     {
-      "event_id": "evt-0006",
+      "event_id": "evt-0007",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "俳優クリント・イーストウッドさん死去 96歳 米複数メディア",
+          "title": "俳優で監督のクリント・イーストウッドさん死去 96歳",
           "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070",
-          "description": "アメリカの複数のメディアによりますと、太平洋戦争中の戦闘を描いた映画「硫黄島からの手紙」を監督したことなどで知られる俳優のクリント・イーストウッド氏が亡くなりました。 96歳でした。",
-          "pub_date": "2026-12-23T11:01:32+09:00"
+          "description": "映画「ダーティハリー」や太平洋戦争中の戦闘を描いた映画「硫黄島からの手紙」などで知られる、俳優で監督のクリント・イーストウッドさんが亡くなりました。 96歳でした。",
+          "pub_date": "2026-12-23T15:58:54+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -125,22 +145,122 @@
       }
     },
     {
-      "event_id": "evt-0007",
+      "event_id": "evt-0008",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "上皇さま 93歳の誕生日",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973",
-          "description": "上皇さまは23日、93歳の誕生日を迎えられました。",
-          "pub_date": "2026-12-23T00:00:24+09:00"
+          "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066",
+          "description": "衆議院議員の定数削減法は国会の会期末の23日、参議院本会議で採決が行われ、自民党、日本維新の会、国民民主党などの賛成多数で可決・成立しました。これにより衆議院の比例代表の定数は31議席削減され、削減幅…",
+          "pub_date": "2026-12-23T21:05:59+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "上皇さま93歳に 被災者らを案ずる",
-          "link": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
+          "title": "定数削減法案 参院で可決し成立",
+          "link": "https://news.yahoo.co.jp/pickup/6607363?source=rss",
           "description": "",
-          "pub_date": "2026-12-23T07:28:10+09:00"
+          "pub_date": "2026-12-23T19:56:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "トヨタが日産にエンジン分野での提携打診",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477",
+          "description": "トヨタ自動車が、日産自動車に対してエンジン分野などでの提携を打診していたことが関係者への取材で分かりました。 ただ、日産は経営統合の協議を打ち切ったホンダとも次世代自動車の分野で協業を進めているため…",
+          "pub_date": "2026-12-23T19:26:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "トヨタと日産 提携交渉を開始へ",
+          "link": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T20:02:25+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96294",
+          "description": "2026年7月に熊本県嘉島町の「イオンモール熊本」で起きた大規模な爆発事故について、経済産業省の事故調査委員会は、23日、中間的な調査結果を公表しました。爆発は、建物2階の南側にあったロッカースペース…",
+          "pub_date": "2026-12-23T17:29:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イオン爆発 調査委が中間報告書",
+          "link": "https://news.yahoo.co.jp/pickup/6607336?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T17:29:09+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "岩手県の系列異なる民放2社 来年4月の経営統合を発表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96383",
+          "description": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビは23日会見を開き、2027年4月に持ち株会社を設立し、経営統合することを決めたと発表しました。 同じ地域で異なる系列の民放…",
+          "pub_date": "2026-12-23T18:14:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "岩手の日テレ系フジ系 経営統合へ",
+          "link": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
+          "description": "",
+          "pub_date": "2026-12-22T22:57:35+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "名古屋 スプレー噴射された男性 現金約1億2000万円奪われたか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461",
+          "description": "警察によりますと、23日夜、名古屋市中心部の路上で男性がスプレーをかけられた事件で、男性は持っていた現金およそ1億2000万円が入ったトランクケースなどを奪われたということです。 警察は現場から車で…",
+          "pub_date": "2026-12-23T20:55:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "名古屋で強盗 1.2億円が奪われる",
+          "link": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T21:19:39+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "浜岡原発データ不正 規制委追加検査決定 改善確認まで審査せず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96117",
+          "description": "中部電力が浜岡原子力発電所の審査でデータを改ざんしていた問題について、原子力規制委員会は追加検査を行うとともに、改善が確認されるまで再稼働に必要となる審査を行わないことを決めました。浜岡原発の再稼働は…",
+          "pub_date": "2026-12-23T18:31:53+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "浜岡原発審査見送り 停止長期化へ",
+          "link": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T13:23:07+09:00"
         }
       }
     }
@@ -245,11 +365,95 @@
       "pub_date": "2026-12-23T10:09:00+09:00"
     },
     {
-      "source": "Yahoo!ニュース",
-      "title": "岩手の日テレ系フジ系 経営統合へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
-      "description": "",
-      "pub_date": "2026-12-22T22:57:35+09:00"
+      "source": "NHK",
+      "title": "ミャンマー アウン・サン・スー・チー氏対応に苦慮 日本政府",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95588",
+      "description": "ミャンマーの民主化運動の指導者アウン・サン・スー・チー氏が1995年に自宅軟禁から解放されたあと、日本政府がスー・チー氏から当時の軍事政権への経済協力を急がないよう繰り返し要請されていたことが外交文書…",
+      "pub_date": "2026-12-23T10:51:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北朝鮮 安保3文書「日本は『自衛』超え戦争国家に変身」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96149",
+      "description": "日本が新たな安全保障関連の3文書を決定したことについて、北朝鮮外務省は、「『自衛』の限界を超え、名実共に戦争国家に変身した」などと非難しました。",
+      "pub_date": "2026-12-23T12:16:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
+      "description": "政府の2027年度来年度予算案の概要が明らかになりました。一般会計の総額を過去最大の151兆7000億円程度とする一方、歳入では税収が大幅に増えて99兆円程度と見込み、新たな国債発行額は39兆5000…",
+      "pub_date": "2026-12-23T17:11:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "参院与野党6党 国会議員パーティーへの官僚出席自粛申し合わせ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96176",
+      "description": "参議院の与野党6党が政治とカネの問題などをめぐって協議し、関文部科学大臣の政治資金パーティーをめぐる指摘などを念頭に、国会議員が開催するパーティーに国家公務員らが出席し行政の説明などを行うことは癒着を…",
+      "pub_date": "2026-12-23T12:56:59+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "10月日銀会合の議事要旨 “物価2％安定の観点重要”の意見",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96184",
+      "description": "日銀はことし10月に開いた金融政策決定会合の議事要旨を公表しました。この会合では、基調的な物価上昇率が目標とする2％に達したという判断を示していて、委員からは「2％程度の水準で安定させていく観点が重要…",
+      "pub_date": "2026-12-23T13:01:36+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "皇居警備の花形“儀仗”勤務 女性護衛官が初担当 皇居で訓練",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96202",
+      "description": "1月2日に皇居で行われる新年一般参賀で、儀礼服を身につけて警備にあたる「儀仗」と呼ばれる役割を、女性の護衛官が初めて担うことになり、実際の会場で訓練が行われました。",
+      "pub_date": "2026-12-23T14:16:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96213",
+      "description": "65歳以上の高齢者が介護保険サービスを利用した際、現在は原則1割となっている自己負担について、厚生労働省は、2割負担となる対象を拡大することを正式に決定しました。",
+      "pub_date": "2026-12-23T14:42:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "学校医などの公務災害補償改正法 参院文教委で可決",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96180",
+      "description": "公立学校の学校医などが公務上の災害にあった際の補償のあり方を見直す法律の改正案が、参議院の委員会で全会一致で可決されました。",
+      "pub_date": "2026-12-23T14:59:01+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トヨタ 2027年の世界生産 1000万台の計画 HVは過去最高に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96256",
+      "description": "トヨタ自動車が、2027年1年間に世界全体で1000万台の自動車の生産を計画していることがわかりました。ハイブリッド車の需要が堅調なことなどから、2026年を上回る生産になる計画です。",
+      "pub_date": "2026-12-23T16:06:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "滋賀 鳥人間コンテスト 作業員転落事故で業者を書類送検",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96338",
+      "description": "滋賀県のびわ湖で読売テレビの番組「鳥人間コンテスト」の会場設営中に作業員が転落して死亡した事故で、労働基準監督署は、転落を防ぐのに必要な措置を講じていなかったとして工事を請け負った業者を労働安全衛生法…",
+      "pub_date": "2026-12-23T17:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "共同通信記者が神戸市職員への暴力行為で懲戒解雇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96466",
+      "description": "共同通信社は、大阪支社の34歳の記者が情報公開請求の手続きで訪れた神戸市役所で、市の職員に対し胸ぐらをつかむなどの暴力を振るったとして、23日付けで懲戒解雇の処分にしました。",
+      "pub_date": "2026-12-23T19:34:34+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "サントリーHD サイバー攻撃で13万人余 個人情報漏えいのおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96464",
+      "description": "サイバー攻撃を受け、12月、酒類や清涼飲料の出荷を一時、停止したサントリーホールディングスは、この攻撃により商品の輸送を委託している企業の従業員およそ3000人の氏名や電話番号などの個人情報が漏えいし…",
+      "pub_date": "2026-12-23T19:29:42+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "遺体なき事件 妻の遺体遺棄した罪で夫起訴 三重 いなべ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96472",
+      "description": "2025年12月、三重県いなべ市のセメント製造会社の工場に妻の遺体を運ぶなどしたとして逮捕された55歳の夫について、検察は23日、遺体を遺棄した罪で起訴しました。 妻の遺体は、まだ見つかっていないと…",
+      "pub_date": "2026-12-23T20:13:10+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -404,6 +608,279 @@
       "link": "https://news.yahoo.co.jp/pickup/6607282?source=rss",
       "description": "",
       "pub_date": "2026-12-23T10:19:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "地方交付税24.7兆円 過去最大",
+      "link": "https://news.yahoo.co.jp/pickup/6607289?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T11:54:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ISS冷却設備故障 修復で船外へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T11:59:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "脱線 乗り合わせたテレ朝Pが証言",
+      "link": "https://news.yahoo.co.jp/pickup/6607292?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T12:07:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "錦織圭氏 現役時代は子ども抱けず",
+      "link": "https://news.yahoo.co.jp/pickup/6607290?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T11:57:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イラン初の女性二輪免許 歓迎の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607294?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T12:34:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "脱線事故 1人が頭部打撲の重傷",
+      "link": "https://news.yahoo.co.jp/pickup/6607298?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T12:52:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AI玩具が危険回答 米で販売規制も",
+      "link": "https://news.yahoo.co.jp/pickup/6607296?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T12:36:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロッテ小園海斗 背番号「3」に",
+      "link": "https://news.yahoo.co.jp/pickup/6607285?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T10:49:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "来年度予算案過去最大に 首相表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T13:52:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "市に通告5回も女児死亡 対応検証",
+      "link": "https://news.yahoo.co.jp/pickup/6607303?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T13:56:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "IMF ウクライナ融資16億ドル承認",
+      "link": "https://news.yahoo.co.jp/pickup/6607300?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T13:00:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "出産無償化 妊婦全員に2万円給付",
+      "link": "https://news.yahoo.co.jp/pickup/6607314?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T15:07:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "26日 関東の平地でも雪の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T14:11:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "定番なぞる日テレドラマ TBSと差",
+      "link": "https://news.yahoo.co.jp/pickup/6607305?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T14:43:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "OECD加盟国労働生産性 日本31位",
+      "link": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T15:38:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "勤務間インターバル義務化へ 課題",
+      "link": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T15:21:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "脱線 運転士「スピード上がらず」",
+      "link": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:26:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ランチ代「300円未満が最多」背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:04:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AIが自発的に「娘」作成 記者解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607320?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T15:52:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ブルーピリオド最新巻に不備 謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6607324?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:12:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "≠ME 新体制初ライブ急きょ中止",
+      "link": "https://news.yahoo.co.jp/pickup/6607322?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:01:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "定数削減法案 参院特別委で可決",
+      "link": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:50:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アパレルが飲食事業を展開 背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T15:08:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "エルニーニョ現象のピーク迫る",
+      "link": "https://news.yahoo.co.jp/pickup/6607328?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:52:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ちゃんみな氏の夫側 娘を巡り反論",
+      "link": "https://news.yahoo.co.jp/pickup/6607332?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T16:44:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "立憲 羽田氏ら5議員を除籍処分",
+      "link": "https://news.yahoo.co.jp/pickup/6607343?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T17:44:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国の日本人学校 一部で存続危機",
+      "link": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T18:13:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「資さん」味ばらつき? 社長言及",
+      "link": "https://news.yahoo.co.jp/pickup/6607345?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T17:46:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SB栗原 破格の3.1億円増で更改",
+      "link": "https://news.yahoo.co.jp/pickup/6607338?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T17:29:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "永山瑛太 椎骨動脈解離で舞台降板",
+      "link": "https://news.yahoo.co.jp/pickup/6607342?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T17:41:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "楽天証券の漏えい 顧客5人が提訴",
+      "link": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T19:08:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年末年始 一人暮らしの帰省事情",
+      "link": "https://news.yahoo.co.jp/pickup/6607350?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T18:52:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "半年で10kg減に成功 AI活用のコツ",
+      "link": "https://news.yahoo.co.jp/pickup/6607348?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T18:27:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元関脇・琴ヶ梅さん死去 63歳",
+      "link": "https://news.yahoo.co.jp/pickup/6607349?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T18:34:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イオン爆発 遺族は報告書に疑念",
+      "link": "https://news.yahoo.co.jp/pickup/6607357?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T18:59:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "同志社高校 生徒の盗撮被害相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6607361?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T20:18:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高3不明から2カ月以上 親族が心境",
+      "link": "https://news.yahoo.co.jp/pickup/6607360?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T20:02:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ネパールの若者 日本留学の実態",
+      "link": "https://news.yahoo.co.jp/pickup/6607356?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T20:51:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都営バスがあおり運転 停職6カ月",
+      "link": "https://news.yahoo.co.jp/pickup/6607359?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T20:27:46+09:00"
     }
   ]
 }
