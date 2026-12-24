@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "matched_at": "2026-12-24T11:45:35.718197+09:00",
+  "matched_at": "2026-12-24T21:45:35.750504+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -130,26 +130,6 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-          "description": "23日、京成電鉄押上線で普通電車が脱線し、5人がけがをした事故で、電車は押上駅を出発してすぐのトンネル内で脱線したとみられています。国の運輸安全委員会は運転士から話を聞くなどして詳しい原因を調査するこ…",
-          "pub_date": "2026-12-24T08:59:40+09:00"
-        },
-        "Yahoo!ニュース": {
-          "source": "Yahoo!ニュース",
-          "title": "京成事故 脱線はトンネルで発生か",
-          "link": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
-          "description": "",
-          "pub_date": "2026-12-23T23:36:57+09:00"
-        }
-      }
-    },
-    {
-      "event_id": "evt-0008",
-      "adopted": true,
-      "sources": {
-        "NHK": {
-          "source": "NHK",
           "title": "国連 暫定事務総長にポラード事務次長 トップに初の女性",
           "link": "https://news.web.nhk/newsweb/na/nd-20261224de96607",
           "description": "国連の次の事務総長選びが難航するなか、国連総会は管理部門の幹部を務めるキャサリン・ポラード事務次長を来月から2か月間を任期とする暫定事務総長に任命しました。女性が国連のトップに就くのは創設以来初めてで…",
@@ -165,7 +145,7 @@
       }
     },
     {
-      "event_id": "evt-0009",
+      "event_id": "evt-0008",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -173,7 +153,7 @@
           "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表",
           "link": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
           "description": "運転免許更新の業務で警察が回収した古い免許証などの個人情報が捜査などに無断で流用されていた問題で、警察庁は24日に調査の中間報告書を公表し、あわせて33の道府県の警察で不適正な個人情報の取り扱いを確認…",
-          "pub_date": "2026-12-24T11:11:25+09:00"
+          "pub_date": "2026-12-24T16:21:53+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -185,15 +165,15 @@
       }
     },
     {
-      "event_id": "evt-0010",
+      "event_id": "evt-0009",
       "adopted": true,
       "sources": {
         "NHK": {
           "source": "NHK",
           "title": "全国の競輪が中止 不正アクセスで個人情報漏えいか",
           "link": "https://news.web.nhk/newsweb/na/nd-20261224de96621",
-          "description": "競輪を統括するJKAは基幹システムへの不正アクセスが確認され個人情報が漏えいした可能性があるとして24日、全国で開催予定だった競輪をすべて中止すると発表しました。",
-          "pub_date": "2026-12-24T09:58:00+09:00"
+          "description": "競輪を統括するJKAは基幹システムに外部から不正アクセスが確認されたとして24日、全国で開催予定だった競輪をすべて中止すると発表しました。",
+          "pub_date": "2026-12-24T11:58:10+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -205,7 +185,7 @@
       }
     },
     {
-      "event_id": "evt-0011",
+      "event_id": "evt-0010",
       "adopted": true,
       "sources": {
         "NHK": {
@@ -221,6 +201,166 @@
           "link": "https://news.yahoo.co.jp/pickup/6607373?source=rss",
           "description": "",
           "pub_date": "2026-12-23T22:15:34+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96588",
+          "description": "ロシアにある日本大使館は、治安機関に拘束されている北海道新聞の記者との3回目の「領事面会」を行い、健康状態に問題がないことを確認したと明らかにし、引き続きロシア側に即時解放などを働きかけていくとしてい…",
+          "pub_date": "2026-12-24T12:17:33+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "拘束記者と日本大使館3回目の面会",
+          "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T13:17:54+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "日産 ホンダから資本提携の打診受ける トヨタも提携打診",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96761",
+          "description": "経営再建中の日産自動車は、協業を進めているホンダから資本提携を含めたさらなる関係強化を打診されていることが関係者への取材でわかりました。日産に対しては、トヨタ自動車がエンジンなどを含むハイブリッド車の…",
+          "pub_date": "2026-12-24T19:00:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ホンダ 日産に資本提携含め打診",
+          "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T17:44:48+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "菅野智之投手が3年ぶりに巨人復帰へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96780",
+          "description": "プロ野球の巨人は、今シーズン、大リーグのロッキーズでプレーした菅野智之投手が3年ぶりにチームに復帰すると発表しました。背番号は巨人でつけていた「18」です。",
+          "pub_date": "2026-12-24T13:14:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "菅野智之が巨人に復帰 球団発表",
+          "link": "https://news.yahoo.co.jp/pickup/6607412?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T11:06:56+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "巨人の阿部慎之助前監督が球団に復帰へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96791",
+          "description": "プロ野球、巨人は、阿部慎之助前監督が編成部門に新設される「エグゼクティブディレクター」として1月から球団に復帰すると発表しました。",
+          "pub_date": "2026-12-24T13:39:20+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "巨人 阿部前監督の球団復帰を発表",
+          "link": "https://news.yahoo.co.jp/pickup/6607424?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T13:19:59+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0015",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "名古屋 強盗事件の逃走車両を運転か 偽造ナンバー容疑 1人逮捕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96852",
+          "description": "名古屋市中心部の路上で、時計の買い取りに訪れた男性が現金およそ1億2000万円を奪われた事件で、警察は、現場から逃走したとみられる偽造ナンバープレートの車を運転していたとして、自称、大阪・熊取町の自営…",
+          "pub_date": "2026-12-24T15:42:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "強盗関与か 偽造ナンバー疑い逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6607450?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T18:01:29+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0016",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "“ルフィ”広域強盗事件 渡邉被告 死刑判決を不服として控訴",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96902",
+          "description": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われ、死刑判決を言い渡された特殊詐欺グループのトップ、渡邉優樹被告の弁護側が、判決を不服として24日、東京高等裁判所に控訴しまし…",
+          "pub_date": "2026-12-24T16:04:09+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "死刑判決不服 渡辺優樹被告が控訴",
+          "link": "https://news.yahoo.co.jp/pickup/6607443?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T16:41:48+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0017",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "堀江貴文氏が会長 北九州のラジオ局に勧告 フリーランス法違反",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96967",
+          "description": "実業家の堀江貴文氏が会長を務める北九州市のラジオ局が、フリーランスのアナウンサーらに報酬額や支払い期日を口頭でしか伝えないなど、フリーランスを保護する法律に違反したとして、公正取引委員会は再発防止など…",
+          "pub_date": "2026-12-24T17:34:43+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "ラジオ局に公取勧告 会長は堀江氏",
+          "link": "https://news.yahoo.co.jp/pickup/6607470?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T19:58:08+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0018",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "民改 小川代表 “年内に解党手続き入り” 相次ぐ離党意向受け",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de97066",
+          "description": "民主改革の会の小川代表は、複数の所属議員から立憲民主党に復党したいなどとして離党の意向が示され、国会議員5人以上の政党要件を満たさなくなる見通しになったとして、年内に党の解散に向けた手続きに入りたいと…",
+          "pub_date": "2026-12-24T18:46:51+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "民主改革の会 事実上解党へ",
+          "link": "https://news.yahoo.co.jp/pickup/6607454?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T17:47:50+09:00"
         }
       }
     }
@@ -277,6 +417,13 @@
     },
     {
       "source": "NHK",
+      "title": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+      "description": "京成電鉄は、運転を見合わせている押上線の今後の見通しについて発表し、25日か26日中の運転再開を目指すとしています。 具体的な再開時刻などの見込みが立てば、改めて発表するとしています。 また、25…",
+      "pub_date": "2026-12-24T21:07:53+09:00"
+    },
+    {
+      "source": "NHK",
       "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
       "link": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
       "description": "臨時国会が閉会し、政府は25日、一般会計の総額が過去最大となる151兆円余りの来年度予算案を閣議決定する方針です。一方、野党側から辞任を求める声が出ている関文部科学大臣について、与党内では通常国会でも…",
@@ -295,6 +442,69 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261224de96586",
       "description": "今月18日に北海道東方沖で発生した大地震を受けて、千島海溝・日本海溝沿いでは、巨大地震が発生する可能性がふだんより高まっているとして、「北海道・三陸沖後発地震注意情報」が発表されています。もし地震が起…",
       "pub_date": "2026-12-24T05:40:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "名古屋 1億2000万円強奪 タクシー降りた直後に襲われたか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96725",
+      "description": "名古屋市中心部の路上で、時計の買い取りで訪れた男性が現金およそ1億2000万円を奪われた事件で、男性が目的地のビルの前でタクシーを降りた直後にグループから襲われていたことが捜査関係者への取材で分かりま…",
+      "pub_date": "2026-12-24T12:01:25+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "長妻元厚労相ら衆院議員8人 民改を離党し立民に復党",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96747",
+      "description": "民主改革の会の長妻元厚生労働大臣らは、立憲民主党との年内の結集が見送られたことを受けて、衆参両院に所属議員がいる体制を早期に整えるため、立憲民主党に復党したいとして離党届を提出しました。 立憲民主党は…",
+      "pub_date": "2026-12-24T21:23:15+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "スペースＸ　ウクライナでの衛星ネットサービスの制限 認める",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96849",
+      "description": "ウクライナで使われている衛星インターネットサービスについて、これを提供するアメリカの宇宙開発企業スペースXは一時、制限をかけていたと明らかにしました。 ウクライナ側は当時、作戦に支障が出ていると訴え…",
+      "pub_date": "2026-12-24T15:08:39+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "電子チケット販売サービスでメールアドレス1039万件余流出",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96882",
+      "description": "KDDIの子会社で電子チケットの販売サービスを手がける「LivePocket」は、メール配信の委託先が不正アクセスを受けた影響で、チケットを購入した人などのメールアドレス1039万件あまりが漏えいした…",
+      "pub_date": "2026-12-24T15:47:31+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "自民 小林政調会長“関文科相は疑念あれば説明尽くすべき”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97079",
+      "description": "政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣に対し、野党側から辞任を求める声が出ていることについて、自民党の小林政務調査会長は、国民から疑念を抱かれているのであれば、説明を尽くすべきだと…",
+      "pub_date": "2026-12-24T18:18:13+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97117",
+      "description": "名古屋市中心部の路上で、時計の買い取りに訪れた男性が現金およそ1億2000万円を奪われた事件で、男性はSNSで買い取りの依頼を受け、日時や集合場所を指定されていたことが警察への取材で分かりました。集合…",
+      "pub_date": "2026-12-24T19:29:11+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "富山市 課長など職員21人書類送検 国勢調査の人口水増し問題で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97110",
+      "description": "去年の国勢調査で富山市の人口が水増しされていた問題で、警察は、調査を担当していた市の当時の企画調整課長など職員21人を統計法違反の疑いで書類送検しました。今後は、検察が関与の有無や程度を調べ、起訴する…",
+      "pub_date": "2026-12-24T18:42:49+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "26日～27日にかけて 日本海側中心に大雪見込み 交通影響確認を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96890",
+      "description": "強い冬型の気圧配置と寒気の影響で、26日・土曜日から27日・日曜日にかけて、北日本から西日本の日本海側を中心に、広い範囲で大雪が予想されています。 日本海側で積雪が急増するおそれがあるほか、ふだんあ…",
+      "pub_date": "2026-12-24T19:38:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176",
+      "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件を受けて、防衛省が実施している特別防衛監察のこれまでに調整されている最初の報告の概要が明らかになりました。 防衛省と自衛隊の双…",
+      "pub_date": "2026-12-24T20:07:56+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -323,6 +533,13 @@
       "link": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
       "description": "",
       "pub_date": "2026-12-23T23:00:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "京成事故 脱線はトンネルで発生か",
+      "link": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T23:36:57+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -431,10 +648,290 @@
     },
     {
       "source": "Yahoo!ニュース",
-      "title": "菅野智之が巨人に復帰 球団発表",
-      "link": "https://news.yahoo.co.jp/pickup/6607412?source=rss",
+      "title": "路線バスが車3台と衝突 5人搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
       "description": "",
-      "pub_date": "2026-12-24T11:06:56+09:00"
+      "pub_date": "2026-12-24T11:28:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "社員ほぼ男性 跡取り娘浴びた言葉",
+      "link": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:41:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山本由伸 PS敗戦は心にダメージ",
+      "link": "https://news.yahoo.co.jp/pickup/6607409?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:13:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高齢者医療3割負担 結論先送り",
+      "link": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:57:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ゆうちょ銀と信金がATM提携へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:53:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "菅野智之が巨人復帰 みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6607421?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:58:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "DAZN 事業‌売却や合併など模索",
+      "link": "https://news.yahoo.co.jp/pickup/6607415?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:54:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ドラマ版ハリポタ 主役声優に12歳",
+      "link": "https://news.yahoo.co.jp/pickup/6607423?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T13:10:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡県議ゴルフ代 環境調査費名目",
+      "link": "https://news.yahoo.co.jp/pickup/6607426?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T13:56:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "民家の石垣崩れ道路に土砂 横須賀",
+      "link": "https://news.yahoo.co.jp/pickup/6607427?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T13:59:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ふるさと納税返礼品 純金続出の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6607431?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T14:21:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "菅野智之 巨人に電撃復帰した背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607428?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T14:02:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イーストウッド氏 漫画文化に足跡",
+      "link": "https://news.yahoo.co.jp/pickup/6607416?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T13:42:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "築40年超の病院建て替え10%補助へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607429?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T14:45:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "京成押上線 運行再開のめど立たず",
+      "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T14:41:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "サンタ追跡作戦 今年は空自不参加",
+      "link": "https://news.yahoo.co.jp/pickup/6607432?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T14:49:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Xマスは雨予想 その後は最強寒波",
+      "link": "https://news.yahoo.co.jp/pickup/6607434?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T15:21:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "専門料理店の倒産が過去最多 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T13:43:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神・中野 5年総額20億円の契約",
+      "link": "https://news.yahoo.co.jp/pickup/6607435?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T15:23:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イーストウッドさん 死因は自然死",
+      "link": "https://news.yahoo.co.jp/pickup/6607439?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T16:18:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "校外活動は必ず下見 ガイド改定案",
+      "link": "https://news.yahoo.co.jp/pickup/6607433?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T15:11:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "メルカリモバイル終了へ 格安SIM",
+      "link": "https://news.yahoo.co.jp/pickup/6607444?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T16:42:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "372年ぶり イブにスーパームーン",
+      "link": "https://news.yahoo.co.jp/pickup/6607441?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T16:29:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ジブリパーク新施設 イメージ公開",
+      "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T16:35:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "帝拳ジム会長に村田諒太氏 素顔は",
+      "link": "https://news.yahoo.co.jp/pickup/6607418?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T13:46:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "原沙知絵 事務所を退所&独立発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607449?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T17:21:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NTTドコモ障害 総務省が厳重注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T18:20:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "海保 不正受給疑いで152人告発",
+      "link": "https://news.yahoo.co.jp/pickup/6607462?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T18:35:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "テスラ 個人にサイバーキャブ納車",
+      "link": "https://news.yahoo.co.jp/pickup/6607445?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T16:56:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "クリスマスイブ みんなの過ごし方",
+      "link": "https://news.yahoo.co.jp/pickup/6607463?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T18:37:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "巨人復帰の菅野 推定年俸は8億円",
+      "link": "https://news.yahoo.co.jp/pickup/6607464?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T19:05:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元WEST. 藤井&小瀧が新ユニット",
+      "link": "https://news.yahoo.co.jp/pickup/6607460?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T18:27:06+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "MSも無許可で天気予報業務 是正",
+      "link": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T15:47:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "普天間返還 期日明確化へ協議開始",
+      "link": "https://news.yahoo.co.jp/pickup/6607453?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T18:29:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "入管収容死巡る訴訟 国が控訴",
+      "link": "https://news.yahoo.co.jp/pickup/6607467?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T19:39:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イブにスーパームーン SNS投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6607468?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T19:52:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米IT2社 無許可天気予報を是正",
+      "link": "https://news.yahoo.co.jp/pickup/6607472?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T20:35:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高齢者の医療費負担 どう考える",
+      "link": "https://news.yahoo.co.jp/pickup/6607461?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T18:23:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "名古屋で強盗被害 類似手口に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607469?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T20:05:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "GMO 停止のFX関連サービス終了",
+      "link": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T21:02:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「冬ねぶた祭り」巡り疑義 青森県",
+      "link": "https://news.yahoo.co.jp/pickup/6607475?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T20:43:46+09:00"
     }
   ]
 }
