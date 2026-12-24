@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-24",
+  "matched_at": "2026-12-24T11:45:35.718197+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+          "description": "第222臨時国会は80日間の会期を終えて閉会しました。 この国会では高市政権が重視する食料品の消費税減税関連法や衆議院議員の定数削減法が成立しました。 一方、政治資金パーティーをめぐる指摘が相次い…",
+          "pub_date": "2026-12-23T23:20:11+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "臨時国会 政府提出法案が全て成立",
+          "link": "https://news.yahoo.co.jp/pickup/6607378?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T23:12:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066",
+          "description": "衆議院議員の定数削減法は国会の会期末の23日、参議院本会議で採決が行われ、自民党、日本維新の会、国民民主党などの賛成多数で可決・成立しました。これにより衆議院の比例代表の定数は31議席削減され、削減幅…",
+          "pub_date": "2026-12-23T22:07:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "衆院定数削減 野党の懸念置き去り",
+          "link": "https://news.yahoo.co.jp/pickup/6607403?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T09:53:29+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96529",
+          "description": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、高市総理大臣は、もう少し早く自身への報告があればよかったとしたうえで、情報共有などに問題がなかったのか特別防衛監察を通…",
+          "pub_date": "2026-12-23T22:05:57+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "陸尉死亡 報告遅れに首相が苦言",
+          "link": "https://news.yahoo.co.jp/pickup/6607386?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T07:23:39+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "栃木強盗殺人“主導役”警察に電話 音声を公開 800万円懸賞金",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96554",
+          "description": "ことし5月、栃木県で親子3人が死傷した強盗殺人事件で、事件を主導したとして国際手配された48歳の容疑者が、公開手配の翌日、みずから警察に対し電話をかけていたことが分かりました。警察はその際の音声を公開…",
+          "pub_date": "2026-12-24T00:50:57+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "栃木強殺 主導役に懸賞金800万円",
+          "link": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T08:12:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
+          "description": "クリスマスにあわせたロシアとウクライナによる一時的な停戦に関する合意が発効しました。これを前にウクライナではロシアによる大規模な攻撃で少なくとも19人が死亡したと伝えられていて、合意が守られるかが焦点…",
+          "pub_date": "2026-12-24T07:55:18+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "露とウでXマス一時停戦が始まる",
+          "link": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T08:24:24+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
+          "description": "来年1月10日に期限を迎えるアメリカと中国の貿易摩擦の「休戦」について、ベッセント財務長官らは、来年7月10日まで6か月間延長することで合意したと明らかにしました。今回の合意で貿易摩擦の激化は当面回避…",
+          "pub_date": "2026-12-24T08:11:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米中 貿易休戦6カ月延長で合意",
+          "link": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T07:19:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+          "description": "23日、京成電鉄押上線で普通電車が脱線し、5人がけがをした事故で、電車は押上駅を出発してすぐのトンネル内で脱線したとみられています。国の運輸安全委員会は運転士から話を聞くなどして詳しい原因を調査するこ…",
+          "pub_date": "2026-12-24T08:59:40+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "京成事故 脱線はトンネルで発生か",
+          "link": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T23:36:57+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "国連 暫定事務総長にポラード事務次長 トップに初の女性",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96607",
+          "description": "国連の次の事務総長選びが難航するなか、国連総会は管理部門の幹部を務めるキャサリン・ポラード事務次長を来月から2か月間を任期とする暫定事務総長に任命しました。女性が国連のトップに就くのは創設以来初めてで…",
+          "pub_date": "2026-12-24T08:53:50+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "国連総会 暫定事務総長を任命",
+          "link": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T07:35:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
+          "description": "運転免許更新の業務で警察が回収した古い免許証などの個人情報が捜査などに無断で流用されていた問題で、警察庁は24日に調査の中間報告書を公表し、あわせて33の道府県の警察で不適正な個人情報の取り扱いを確認…",
+          "pub_date": "2026-12-24T11:11:25+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "失効免許の流用 33道府県警で確認",
+          "link": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T10:36:53+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "全国の競輪が中止 不正アクセスで個人情報漏えいか",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96621",
+          "description": "競輪を統括するJKAは基幹システムへの不正アクセスが確認され個人情報が漏えいした可能性があるとして24日、全国で開催予定だった競輪をすべて中止すると発表しました。",
+          "pub_date": "2026-12-24T09:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "競輪24日の開催中止 不正アクセス",
+          "link": "https://news.yahoo.co.jp/pickup/6607408?source=rss",
+          "description": "",
+          "pub_date": "2026-12-24T10:15:53+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "フィギュア五輪金のザギトワが現役引退表明 秋田犬贈呈で話題",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96620",
+          "description": "2018年のピョンチャンオリンピックのフィギュアスケートで金メダルを獲得し、日本から秋田犬を贈られるなど大きな話題になったロシアのアリーナ・ザギトワ選手が現役を引退することを表明しました。",
+          "pub_date": "2026-12-24T10:01:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "フィギュア・ザギトワが競技引退",
+          "link": "https://news.yahoo.co.jp/pickup/6607373?source=rss",
+          "description": "",
+          "pub_date": "2026-12-23T22:15:34+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461",
+      "description": "23日夜、名古屋市中心部の路上でスプレーをかけられた男性が現金およそ1億2000万円の入ったトランクケースなどを奪われ、警察は、現場から車で逃走したグループの行方を捜査しています。 現場近くでは22…",
+      "pub_date": "2026-12-23T22:16:07+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ゴルフ 松山英樹 「まだ中堅 ベテランと呼ばれるまで頑張る」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96494",
+      "description": "男子ゴルフのアメリカツアーでプレーする松山英樹選手がシーズンを終えて会見し「優勝がなく悔しいシーズンだった。まだ中堅ぐらいなのでベテランと呼ばれるぐらいまで頑張りたい」と今後への意欲を語りました。",
+      "pub_date": "2026-12-23T22:20:41+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96524",
+      "description": "厚生労働省は、65歳以上の高齢者が支払う介護保険料について、来年度から年間の所得の合計が140万円以上の高齢者の一部を対象に引き上げる方針を決めたことが分かりました。",
+      "pub_date": "2026-12-24T01:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477",
+      "description": "トヨタ自動車が、日産自動車に対してエンジンなどを含むハイブリッド車のシステムに関する提携を打診していたことが、関係者への取材で分かりました。ただ、日産は経営統合の協議を打ち切ったホンダと次世代自動車の…",
+      "pub_date": "2026-12-24T01:16:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96579",
+      "description": "23日夜、名古屋市中心部の路上で男性が現金およそ1億2000万円が入ったトランクケースなどを奪われ、警察は現場から車で逃走したグループの行方を捜査しています。現場近くでは22日、男性2人が現金数千万円…",
+      "pub_date": "2026-12-24T04:45:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96568",
+      "description": "陸上自衛隊の25歳の隊員が長野県松本市で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件で、元自衛隊員と現役の隊員ら5人が逮捕されてから、24日で1週間です。「私的な訓練」は駐屯地の別の…",
+      "pub_date": "2026-12-24T04:46:30+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96580",
+      "description": "2027年3月以降にアメリカの民間宇宙船で初めての宇宙飛行を行う、宇宙飛行士の諏訪理さんが、都内で開かれたイベントで初フライトへの意気込みを語りました。",
+      "pub_date": "2026-12-24T04:35:02+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
+      "description": "臨時国会が閉会し、政府は25日、一般会計の総額が過去最大となる151兆円余りの来年度予算案を閣議決定する方針です。一方、野党側から辞任を求める声が出ている関文部科学大臣について、与党内では通常国会でも…",
+      "pub_date": "2026-12-24T04:59:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "NYダウ平均株価5万ドル台に 中東への懸念後退や米中休戦延長で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96601",
+      "description": "23日のニューヨーク株式市場では、ITや金融といった銘柄を中心に買い注文が優勢となり、ダウ平均株価の終値は前日と比べて325ドル23セント高い、5万106ドル46セントでした。ダウ平均株価が終値で5万…",
+      "pub_date": "2026-12-24T07:01:16+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北海道・三陸沖後発地震注意情報 すぐに避難できる備えを",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96586",
+      "description": "今月18日に北海道東方沖で発生した大地震を受けて、千島海溝・日本海溝沿いでは、巨大地震が発生する可能性がふだんより高まっているとして、「北海道・三陸沖後発地震注意情報」が発表されています。もし地震が起…",
+      "pub_date": "2026-12-24T05:40:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JR西 全エリアで運賃を値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T22:27:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福島廃炉 カギはAIロボットの開発",
+      "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T22:09:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Apple天気予報は無許可か 気象庁",
+      "link": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T23:17:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "KFC 最大1745万人分の情報流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T23:00:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「訓練」目撃隊員 いじめと思った",
+      "link": "https://news.yahoo.co.jp/pickup/6607381?source=rss",
+      "description": "",
+      "pub_date": "2026-12-23T23:50:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逮捕の元自衛官「むち50回以上」",
+      "link": "https://news.yahoo.co.jp/pickup/6607384?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T06:45:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "G阿部前監督 編成部門で復帰へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607382?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T06:10:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "King Gnu 4年ぶり紅白出場へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607383?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T06:25:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "教師への暴力が問題の中学 説明会",
+      "link": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T07:32:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "C・ロナ通算992点目 PKで決勝弾",
+      "link": "https://news.yahoo.co.jp/pickup/6607393?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T08:10:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "京成事故 3・4両目を切断し撤去へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T08:43:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "サンタクロース 北欧から出発",
+      "link": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T09:18:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ミヤマクワガタ352日生存 日本新",
+      "link": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T08:35:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "上地&板尾「相棒」SPゲスト出演",
+      "link": "https://news.yahoo.co.jp/pickup/6607395?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T08:30:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ミセス若井「ハットリくん」主演",
+      "link": "https://news.yahoo.co.jp/pickup/6607400?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T09:04:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露軍への偽装勧誘 タイ人救出要請",
+      "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T07:59:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "義理の息子を殺害疑い 90歳逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6607407?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T10:11:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "菅野智之が巨人に電撃復帰へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607406?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T09:48:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "岩手の民放2社が経営統合 狙いは",
+      "link": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T08:58:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "菅野智之が巨人に復帰 球団発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607412?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T11:06:56+09:00"
+    }
+  ]
+}
