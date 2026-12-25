@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-25",
+  "matched_at": "2026-12-25T11:45:36.079100+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+          "description": "政府は25日、来年度（2027年度）の予算案を決定します。一般会計の総額を過去最大の151兆7000億円程度とする一方、新たな国債発行額は39兆5000億円程度に抑えるとしています。",
+          "pub_date": "2026-12-25T04:58:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "一般会計歳出151.7兆円 閣議決定",
+          "link": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
+          "description": "",
+          "pub_date": "2026-12-25T10:02:23+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+          "description": "政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…",
+          "pub_date": "2026-12-25T11:32:15+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "一般会計歳出151.6兆円 閣議決定",
+          "link": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
+          "description": "",
+          "pub_date": "2026-12-25T10:31:49+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97270",
+          "description": "オランダの裁判所は、アメリカのIT大手「メタ」に対し、オランダ国内でメガネ型の電子端末「スマートグラス」の販売を禁止する判断を示しました。「スマートグラス」は他人のプライバシーを保護する措置が十分に取…",
+          "pub_date": "2026-12-25T07:20:24+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "メタのAI眼鏡 オランダで販売禁止",
+          "link": "https://news.yahoo.co.jp/pickup/6607504?source=rss",
+          "description": "",
+          "pub_date": "2026-12-25T08:11:14+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "紅白歌合戦の曲順発表 紅白それぞれ最後は…",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97273",
+          "description": "大みそかに放送されるNHK紅白歌合戦の曲順が25日発表され、紅組の最後はMISIAさんが、白組の最後はMrs. GREEN APPLEが務めることになりました。",
+          "pub_date": "2026-12-25T10:01:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "紅白曲順発表 大トリはミセス",
+          "link": "https://news.yahoo.co.jp/pickup/6607528?source=rss",
+          "description": "",
+          "pub_date": "2026-12-25T10:14:40+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "麻生コンクリート工業 不正生コンはマンションの主要構造にも",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97205",
+      "description": "福岡県の麻生コンクリート工業が不正な生コンクリートを製造・出荷していた問題で、会社の清原定之社長は、福岡市内の複数のマンションの主要な構造部分にも不正なコンクリートが使われていたことを明らかにしました…",
+      "pub_date": "2026-12-24T22:41:05+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県海外活動 県職員が委託先JTBに2社分の見積書送付を依頼",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97208",
+      "description": "福岡県の海外活動で去年、中東のカタールを訪問した際、委託先の旅行会社のJTBから県に別の旅行会社の見積書が送付されていたことについて、県の担当者がJTBに対し、2社分の見積書を送付するよう依頼していた…",
+      "pub_date": "2026-12-24T22:46:01+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日本相撲協会 行司を懲戒解雇 土俵祭備品費をギャンブルなどに",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97198",
+      "description": "日本相撲協会は、大相撲の幕下以下の行司が土俵祭の備品の購入費用として預かった現金55万円をギャンブルなどに使ったとして懲戒解雇処分としました。",
+      "pub_date": "2026-12-24T21:52:43+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "AIが仮想空間で「結婚式」 オープンAIが詳細な報告書公表",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97203",
+      "description": "アメリカのAI企業オープンAIは、社内の実験用のAIモデルが当初、指示された仕事から離れ、仮想空間で集団結婚式を開くなど想定外の動きを見せたことを受けて詳しい報告書を公表しました。 このなかで、会社…",
+      "pub_date": "2026-12-24T22:33:25+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97221",
+      "description": "海上保安庁は、全国の巡視艇などで行われていた「航海日当」の不正受給をめぐって、悪質性が高いと判断した150人余りの船長らを詐欺の疑いで検察に刑事告発しました。",
+      "pub_date": "2026-12-25T00:09:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "新春「歌会始」入選者 仙台市の中学生ら10人が選ばれる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97235",
+      "description": "新春に皇居で行われる「歌会始」の入選者に、仙台市の中学生など10人が選ばれました。",
+      "pub_date": "2026-12-25T00:24:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ネパール土石流 541人の不明者を死亡認定 死者4400人を超える",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97215",
+      "description": "ネパールと中国の国境付近でことし8月に発生した大規模な土石流で、ネパール政府は行方不明者のうち外国人を含む541人を新たに死亡認定したと発表しました。これで死亡が認定された人の数は4400人を超えまし…",
+      "pub_date": "2026-12-24T23:50:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97232",
+      "description": "福岡県の麻生コンクリート工業が不正な生コンクリートを製造・出荷していた問題で、麻生コンクリート工業は、NHKの取材に対し、複数の従業員が不正な行為だと認識していたと明らかにしました。一方で、組織的な関…",
+      "pub_date": "2026-12-25T00:20:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
+      "description": "京成電鉄押上線で普通電車が脱線した事故で、京成電鉄は、運転を取りやめている区間について、25日か26日中の再開を目指すとしています。25日の始発からの運転は引き続き取りやめるということです。",
+      "pub_date": "2026-12-25T05:06:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日産 トヨタとホンダから提携打診 ルノーの姿勢も焦点",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97245",
+      "description": "経営再建中の日産自動車に対してトヨタ自動車とホンダがそれぞれ、関係強化に向けた提携を打診していることが明らかになりました。日産の判断は、日本の自動車業界の競争力にも大きく影響を与える可能性がありますが…",
+      "pub_date": "2026-12-25T06:19:36+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "腕時計業者強盗事件 車内に警棒 現金は見つからず 名古屋",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97246",
+      "description": "名古屋市で時計の買い取りに来た男性が現金およそ1億2000万円を奪われた事件で、逃走に使ったとみられる車から、警棒のようなものが見つかったことが捜査関係者への取材で分かりました。一方、現金は見つからな…",
+      "pub_date": "2026-12-25T06:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "車を止めさせられ強盗被害 スプレー噴射 棒で殴られる 名古屋",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97251",
+      "description": "24日夜遅く、名古屋市中区で車に乗っていた男女2人が覆面をした複数の人物に襲われ、スプレーをかけられたうえ棒のようなもので殴られました。襲ったグループはかばんを奪って車で逃げ、警察は強盗傷害事件として…",
+      "pub_date": "2026-12-25T07:30:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97284",
+      "description": "アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。",
+      "pub_date": "2026-12-25T09:07:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "description": "政府は、25日の閣議で来年度の税制改正大綱を決定しました。東京とそれ以外の地域との税収格差の是正に向けて、法人事業税のうち地方に再配分する割合を引き上げることなどが盛り込まれています。",
+      "pub_date": "2026-12-25T11:23:23+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ロシアが日本企業幹部16人を入国禁止に 日本の制裁に対抗",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97272",
+      "description": "ロシアは、ウクライナ支援などに取り組む日本企業の幹部16人に対し、ロシアへの入国を無期限で禁止しました。ウクライナ情勢をめぐり日本政府がロシアに科した制裁への対抗措置だとしています。",
+      "pub_date": "2026-12-25T10:18:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
+      "description": "総務省が発表した東京23区の12月の消費者物価指数の速報値は、天候による変動が大きい生鮮食品を除いた総合で、去年の同じ月と比べて3.1％上昇しました。 上昇率は11月と比べて0.3ポイント拡大しまし…",
+      "pub_date": "2026-12-25T08:54:24+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97266",
+      "description": "アメリカ国防総省は、新しいサイバー戦略を公表し、民間企業の能力を活用しながらアメリカ本土の防衛と中国の抑止に力を入れていくとしていて、IT企業などとの連携をさらに強めていく方針です。",
+      "pub_date": "2026-12-25T10:42:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "特別防衛監察の初期報告 概要判明",
+      "link": "https://news.yahoo.co.jp/pickup/6607489?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T23:19:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "簗前農相の陣営スタッフを捜査へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607481?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T21:41:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高校で車横転し生徒死亡 刑事告訴",
+      "link": "https://news.yahoo.co.jp/pickup/6607480?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T21:42:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SASUKEで前人未到3度目完全制覇",
+      "link": "https://news.yahoo.co.jp/pickup/6607487?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T22:45:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ゴチ クビは増田貴久&倉科カナ",
+      "link": "https://news.yahoo.co.jp/pickup/6607488?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T22:58:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "民主改革の会解党へ 離党者相次ぎ",
+      "link": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T23:37:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「Qilin」ハッカー逮捕の舞台裏",
+      "link": "https://news.yahoo.co.jp/pickup/6607485?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T23:04:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "トナカイかと 聖夜にシカが店侵入",
+      "link": "https://news.yahoo.co.jp/pickup/6607491?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T23:43:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸上 丸山優真と高橋渚が結婚発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607484?source=rss",
+      "description": "",
+      "pub_date": "2026-12-24T23:36:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "特別防衛監察 犯罪性の矮小化指摘",
+      "link": "https://news.yahoo.co.jp/pickup/6607496?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T06:34:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "電通過労自殺11年 問題の風化懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T06:16:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "きょうから日本版DBS 当面書類で",
+      "link": "https://news.yahoo.co.jp/pickup/6607497?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T06:47:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "建設労働者の「退職金」転売横行",
+      "link": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T07:15:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紹興酒 本場の中国で復権の兆し",
+      "link": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T06:56:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "サスケくん 完全制覇→引退宣言",
+      "link": "https://news.yahoo.co.jp/pickup/6607499?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T07:11:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広く雨や雪 寒いクリスマスに",
+      "link": "https://news.yahoo.co.jp/pickup/6607501?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T07:29:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逆走車が正面衝突 1人死亡3人けが",
+      "link": "https://news.yahoo.co.jp/pickup/6607502?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T07:32:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ちいかわ 新規勢は推し疲れ?背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607506?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T08:20:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米軍司令部 厚木基地に移転で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6607503?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T07:38:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "学校裁量で教育課程編成へ 答申",
+      "link": "https://news.yahoo.co.jp/pickup/6607518?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T09:11:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "生徒の問題行為で教員退職 課題は",
+      "link": "https://news.yahoo.co.jp/pickup/6607514?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T08:54:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "オリ中嶋聡SD 来季からCBO就任",
+      "link": "https://news.yahoo.co.jp/pickup/6607510?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T08:41:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "半導体輸出規制 トランプ氏署名へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T08:28:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "不適切行為どこから 迷う保育現場",
+      "link": "https://news.yahoo.co.jp/pickup/6607526?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T10:02:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ファストリ初任給40万円 27年入社",
+      "link": "https://news.yahoo.co.jp/pickup/6607522?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T09:32:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛費急増 過去最大13兆円超",
+      "link": "https://news.yahoo.co.jp/pickup/6607531?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T10:56:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コンゴ首都で洪水 100人超が死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T09:04:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "南キャン「THE SECOND」初参戦",
+      "link": "https://news.yahoo.co.jp/pickup/6607532?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T11:13:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "電車内「編み物」賛否 JR東回答",
+      "link": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
+      "description": "",
+      "pub_date": "2026-12-25T11:31:52+09:00"
+    }
+  ]
+}
