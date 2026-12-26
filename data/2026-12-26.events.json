@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "matched_at": "2026-12-26T11:45:54.900409+09:00",
+  "matched_at": "2026-12-26T21:45:43.481528+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -50,17 +50,17 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "京成電鉄押上線 一部区間で運転再開 脱線場所の復旧続く",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
-          "description": "京成電鉄押上線は、脱線事故の影響で全線で運転を取りやめていましたが、26日午前7時に青砥駅と八広駅の間で運転を再開しました。 午前9時半現在、▽残る八広駅と押上駅の間は、復旧作業が続いているため運転…",
-          "pub_date": "2026-12-26T09:54:00+09:00"
+          "title": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
+          "description": "年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが26日から始まり、交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。",
+          "pub_date": "2026-12-26T16:37:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
-          "title": "京成押上線 一部区間で運転再開",
-          "link": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
+          "title": "帰省ラッシュ本格化 駅や空港混雑",
+          "link": "https://news.yahoo.co.jp/pickup/6607659?source=rss",
           "description": "",
-          "pub_date": "2026-12-26T10:28:37+09:00"
+          "pub_date": "2026-12-26T12:32:27+09:00"
         }
       }
     },
@@ -70,10 +70,30 @@
       "sources": {
         "NHK": {
           "source": "NHK",
+          "title": "脱線事故の京成電鉄押上線 3日ぶり 全線運転再開",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
+          "description": "京成電鉄押上線は、脱線事故の影響で運転を取りやめていましたが、復旧作業が終わり、26日午後3時ごろ、3日ぶりに全線で運転を再開しました。",
+          "pub_date": "2026-12-26T15:29:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "京成押上線 全線で15時運転再開",
+          "link": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
+          "description": "",
+          "pub_date": "2026-12-26T14:50:24+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
           "title": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
           "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
           "description": "北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…",
-          "pub_date": "2026-12-26T06:36:15+09:00"
+          "pub_date": "2026-12-26T06:36:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -81,6 +101,66 @@
           "link": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
           "description": "",
           "pub_date": "2026-12-26T09:12:00+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "幕別町で除雪車にはねられ83歳女性死亡　雪かき中か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98062",
+          "description": "26日早く、北海道の幕別町の町道で雪かきをしていたとみられる83歳の女性が大型の除雪車にはねられて死亡しました。",
+          "pub_date": "2026-12-26T16:17:05+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "除雪タイヤショベルにひかれ死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
+          "description": "",
+          "pub_date": "2026-12-26T13:29:49+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "「ドン・キホーテ」の商品 ポイント不正入手し詐取か ９人逮捕",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98130",
+          "description": "ディスカウントストア大手「ドン・キホーテ」などで使えるポイントを不正に手に入れてあわせておよそ300万円分の商品をだまし取ったなどとして中国籍の容疑者ら9人が逮捕されました。 警視庁は、ポイントを店…",
+          "pub_date": "2026-12-26T15:45:36+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "不正入手ポイントで詐欺疑い 逮捕",
+          "link": "https://news.yahoo.co.jp/pickup/6607671?source=rss",
+          "description": "",
+          "pub_date": "2026-12-26T15:17:43+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "新潟 湯沢町 側溝で意識不明の男児見つかる 行方不明の園児か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
+          "description": "26日午後、新潟県湯沢町の道路脇の側溝でスキーウェア姿の男の子が意識不明の状態で倒れているのが見つかり、病院に運ばれました。この近くでは雪遊びをしていた3歳の園児の行方が分からなくなっていて、警察は見…",
+          "pub_date": "2026-12-26T21:06:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "男児が側溝で見つかる 意識不明",
+          "link": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
+          "description": "",
+          "pub_date": "2026-12-26T18:11:54+09:00"
         }
       }
     }
@@ -109,17 +189,10 @@
     },
     {
       "source": "NHK",
-      "title": "あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を",
+      "title": "日本海側で大雪27日にかけ積雪さらに増えるか 交通影響警戒",
       "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-      "description": "強い冬型の気圧配置と寒気の影響で、これから27日にかけて北日本から西日本の日本海側を中心に、広い範囲で大雪になる見込みです。日本海側では積雪が急増するおそれがあるほかふだんあまり雪が積もらない太平洋側…",
-      "pub_date": "2026-12-26T10:08:08+09:00"
-    },
-    {
-      "source": "NHK",
-      "title": "きょうから年末年始の帰省ラッシュ 混雑の見通しは",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
-      "description": "年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。",
-      "pub_date": "2026-12-26T05:08:00+09:00"
+      "description": "冬型の気圧配置とこの冬一番の強い寒気が流れ込んでいる影響で、北海道から中国地方の日本海側を中心に大雪となっています。 27日にかけて日本海側を中心にさらに積雪が増えるほか、太平洋側の平地でも雪が降る…",
+      "pub_date": "2026-12-26T19:09:00+09:00"
     },
     {
       "source": "NHK",
@@ -148,6 +221,55 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261226de98022",
       "description": "中小企業の従業員などが加入する「協会けんぽ」は、昨年度の決算が黒字となった一方、保険給付費の増加が見込まれる状況を踏まえ、来年度の全国平均の保険料率について、今年度と同じ9.9％に据え置くことを決めま…",
       "pub_date": "2026-12-26T10:59:46+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98042",
+      "description": "名古屋市中心部の路上で腕時計買い取り販売会社の社員などが2日続けて襲われた連続強盗事件で、被害にあった2社は事前にSNSで買い取りの依頼を受けて呼び出されていましたが、同じ名前の人物が別の会社にも事件…",
+      "pub_date": "2026-12-26T12:10:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98026",
+      "description": "日本とアメリカの2つの山、富士山とレーニア山がある国立公園どうしについて、両政府が姉妹公園として提携を結ぶ方向で調整していることがわかりました。 日本と海外の国立公園が提携を結ぶのは初めてで、自然の…",
+      "pub_date": "2026-12-26T16:20:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【雪 交通影響】空の便183便欠航 圏央道と中央道一部通行止め",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98176",
+      "description": "雪の影響で空の便の欠航が相次いでいるほか、圏央道は一部区間で通行止めとなっています。",
+      "pub_date": "2026-12-26T20:58:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "インド洋大津波22年 最大の被災地で祈り",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98140",
+      "description": "日本人を含む22万人以上が犠牲になった2004年のインド洋大津波から26日で22年となり、最大の被災地となったインドネシアのアチェ州では祈りがささげられました。",
+      "pub_date": "2026-12-26T16:29:31+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
+      "description": "能登半島地震からまもなく3年となります。「災害関連死」では、介護施設で体調が悪化した事例が多く確認されていますが、専門家が被災した介護施設を調査したところ発災後に亡くなった人の割合が発災前と比べておよ…",
+      "pub_date": "2026-12-26T18:10:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "シベリア抑留最後の引き揚げから70年　体験者や遺族がイベント",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
+      "description": "70年前の12月26日、旧ソ連などに抑留され、酷寒の地で強制労働を強いられたシベリア抑留の最後の引き揚げ船が帰還しました。 都内では、抑留体験者や遺族が参加してシベリア抑留の実態解明など今も残る課題に…",
+      "pub_date": "2026-12-26T17:58:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
+      "description": "フィギュアスケートの全日本選手権は大会2日目の26日、女子シングル後半のフリーが行われ、中井亜美選手がすべてのジャンプを着氷するなど大きなミスのない演技で合計230.29をマークして初優勝を果たしまし…",
+      "pub_date": "2026-12-26T21:20:00+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -312,6 +434,13 @@
     },
     {
       "source": "Yahoo!ニュース",
+      "title": "京成押上線 一部区間で運転再開",
+      "link": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T10:28:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
       "title": "フリーメイソンが情報公開? 実態",
       "link": "https://news.yahoo.co.jp/pickup/6607650?source=rss",
       "description": "",
@@ -323,6 +452,272 @@
       "link": "https://news.yahoo.co.jp/pickup/6607644?source=rss",
       "description": "",
       "pub_date": "2026-12-26T10:28:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日本海側中心に平地でも大雪 警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6607655?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T11:59:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "一時停戦終了直後に爆発音 キーウ",
+      "link": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T10:55:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鬼滅コラボ 丸亀従業員が不正行為",
+      "link": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T12:01:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "餅が喉に詰まったら やるべきこと",
+      "link": "https://news.yahoo.co.jp/pickup/6607654?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T11:46:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Mステ電撃卒業 いいともとリンク",
+      "link": "https://news.yahoo.co.jp/pickup/6607653?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T11:40:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "顔にピアス20個 スタイル貫くワケ",
+      "link": "https://news.yahoo.co.jp/pickup/6607651?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T11:27:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JALとANAの計89便欠航 大雪影響",
+      "link": "https://news.yahoo.co.jp/pickup/6607661?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T13:23:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "琵琶湖岸に無許可盛り土 書類送検",
+      "link": "https://news.yahoo.co.jp/pickup/6607652?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T11:38:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "愛知でまたスプレー強盗か 逃走",
+      "link": "https://news.yahoo.co.jp/pickup/6607662?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T13:32:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ジャングリア 最大の敵は「時間」",
+      "link": "https://news.yahoo.co.jp/pickup/6607664?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T13:51:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "後発地震注意情報 経験どう生かす",
+      "link": "https://news.yahoo.co.jp/pickup/6607660?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T13:23:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車スリップか 電柱衝突し18歳死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607668?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T15:00:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "おばあちゃん風ニットが人気 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607665?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T14:12:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中島歩 ブレイク「皆さんの努力」",
+      "link": "https://news.yahoo.co.jp/pickup/6607667?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T15:10:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "揺れるいのちの党 離党届ラッシュ",
+      "link": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T16:10:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山陽道でトラックが池に転落 死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T15:49:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "児童館の役割 SNSの浸透で変化",
+      "link": "https://news.yahoo.co.jp/pickup/6607666?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T14:20:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "27年初日の出 拝める所は限定的か",
+      "link": "https://news.yahoo.co.jp/pickup/6607682?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T16:17:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "夜の踊り子で話題の少年 日常一変",
+      "link": "https://news.yahoo.co.jp/pickup/6607678?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T15:47:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JALとANA計117便欠航 大雪影響",
+      "link": "https://news.yahoo.co.jp/pickup/6607680?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T16:09:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "校長らが4600万円穴埋め 疑問の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T16:28:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "極端に安い国際線航空券 なぜ発生",
+      "link": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T17:01:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米の半導体規制案 中国が報復表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607684?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T17:12:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日本海側中心に大雪 交通情報など",
+      "link": "https://news.yahoo.co.jp/pickup/6607694?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T18:05:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イラン国会議長 中国との結束強調",
+      "link": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T17:32:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "動物殺し実刑判決 識者「画期的」",
+      "link": "https://news.yahoo.co.jp/pickup/6607692?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T18:11:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "冬休み「ドパガキ」化に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T15:15:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "滞留対策 新千歳で到着便一部制限",
+      "link": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T18:59:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "しょまりん4位発進 観客は大歓声",
+      "link": "https://news.yahoo.co.jp/pickup/6607697?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T18:42:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "KIRINJI なぜ韓国の若者らが支持",
+      "link": "https://news.yahoo.co.jp/pickup/6607699?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T18:44:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米5割「中国国力は対等以上」調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607708?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T19:56:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AIでは満たされぬ何か くれる場所",
+      "link": "https://news.yahoo.co.jp/pickup/6607685?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T17:00:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "12/31夜 ドラえもんSPなぜ消えた",
+      "link": "https://news.yahoo.co.jp/pickup/6607703?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T19:26:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「私的訓練」巡るアンケ 内容判明",
+      "link": "https://news.yahoo.co.jp/pickup/6607712?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T20:59:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "外国人の重要土地取得 都心に集中",
+      "link": "https://news.yahoo.co.jp/pickup/6607713?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T21:08:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "両立諦めたくない 看護師ママ奮闘",
+      "link": "https://news.yahoo.co.jp/pickup/6607714?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T20:55:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "NEWS加藤シゲアキ 27日活動再開",
+      "link": "https://news.yahoo.co.jp/pickup/6607717?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T21:15:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日野日出志さん死去 ホラー漫画家",
+      "link": "https://news.yahoo.co.jp/pickup/6607710?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T20:28:56+09:00"
     }
   ]
 }
