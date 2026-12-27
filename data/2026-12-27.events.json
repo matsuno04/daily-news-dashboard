@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-27",
+  "matched_at": "2026-12-27T11:45:47.755018+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+          "description": "冬型の気圧配置とこの冬一番の強い寒気が流れ込んでいる影響で、26日午後11時ころは新潟県から近畿にかけての日本海側などで雪が強く降っています。27日にかけて東日本と西日本の日本海側を中心に大雪となり太…",
+          "pub_date": "2026-12-27T00:26:43+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日本海側中心に大雪 情報まとめ",
+          "link": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
+          "description": "",
+          "pub_date": "2026-12-26T22:57:46+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【大雪情報】東～西日本の日本海側 大雪おそれ 交通影響に警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
+          "description": "上空の強い寒気の影響で北陸や岐阜県を中心に雪が強まっています。 27日夜にかけては西日本から東日本の日本海側に発達した雪雲が流れ込んで大雪となるおそれがあり、気象庁は車の立往生など交通への影響に警戒…",
+          "pub_date": "2026-12-27T10:31:25+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "日本海側中心に雪 車立ち往生警戒",
+          "link": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T08:00:02+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352",
+          "description": "26日、新潟県湯沢町の道路脇の側溝で、3歳の男の子が意識不明の状態で倒れているのが見つかり、死亡が確認されました。男の子は、幼稚園のスキーキャンプのため、神奈川県から訪れていて、現場近くで雪遊びをした…",
+          "pub_date": "2026-12-27T05:00:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "3歳死亡 幼稚園の活動で雪遊び",
+          "link": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T07:46:48+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
+          "description": "フィギュアスケートの全日本選手権は大会2日目の26日、女子シングル後半のフリーが行われ、ことしのオリンピックで銅メダルを獲得した中井亜美選手がミスなくまとめ、2位に15点近い差をつけて初優勝を果たしま…",
+          "pub_date": "2026-12-26T22:04:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中井亜美が初V 全日本フィギュア",
+          "link": "https://news.yahoo.co.jp/pickup/6607739?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T07:24:28+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北海道で火事 2人遺体見つかる さらに3人と連絡取れず 岩内町",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
+          "description": "27日未明、北海道岩内町で住宅兼新聞販売店など6棟が焼ける火事があり、2人が遺体で見つかりました。さらに3人と連絡がとれていないということで、警察や消防が確認を進めています。",
+          "pub_date": "2026-12-27T09:59:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "新聞販売店から出火か 5人不明",
+          "link": "https://news.yahoo.co.jp/pickup/6607760?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T10:02:28+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "マンション外壁に路線バス突っ込み複数乗客けが 意識あり 神戸",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98440",
+          "description": "27日午前、神戸市の住宅街で路線バスがマンションの外壁に突っ込み、消防によりますと複数の乗客がけがをしたということです。 いずれも意識はあるということです。",
+          "pub_date": "2026-12-27T11:26:18+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "バスがマンションに突っ込む 神戸",
+          "link": "https://news.yahoo.co.jp/pickup/6607767?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T11:09:34+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98176",
+      "description": "雪の影響で空の便の欠航が相次いでいるほか、中央道が一部区間で通行止めとなっています。また、大雪の影響でJR北海道の列車の運行に運休や大幅な遅れが出ています。",
+      "pub_date": "2026-12-26T23:22:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98285",
+      "description": "↑↑↑【今後の注意点などについて気象予報士の解説動画】↑↑↑ 冬型の気圧配置と、この冬一番の強い寒気が流れ込んでいる影響で、北海道から中国地方の日本海側を中心に大雪となっています。 27日にかけて日…",
+      "pub_date": "2026-12-26T22:40:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98281",
+      "description": "レスリングでロサンゼルスオリンピックの代表選考にもつながる全日本選手権は大会3日目、女子53キロ級はアジア大会で金メダルを獲得した清岡もえ選手がこの階級3連覇を果たしました。",
+      "pub_date": "2026-12-27T03:28:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
+      "description": "積雪による立往生のメカニズムに詳しい専門家は、車などで踏み固められた圧雪路面は厚さわずか数センチでも、くぼみがあれば車がスタックするおそれがあると指摘しています。その上で、今後、大雪が見込まれる地域で…",
+      "pub_date": "2026-12-27T02:17:32+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+      "description": "26日の大雪の影響で、北海道の新千歳空港では、乗る予定の便が欠航になるなどした利用客が、空港内で一夜を過ごしました。",
+      "pub_date": "2026-12-27T05:14:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
+      "description": "名古屋市中心部の路上で腕時計の買い取り業者が狙われた連続強盗事件で、被害者を現場に呼び出した人物は実在する人になりすましてスイスの高級腕時計の買い取りを持ちかけ、1億円以上の現金を持参するよう求めてい…",
+      "pub_date": "2026-12-27T05:22:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98336",
+      "description": "福岡県議会の正副議長ポストをめぐり金銭授受が指摘されている問題で、自民党県議団で強い影響力があったとされる原口剣生議員と松本國寛議員に対し、近く辞職勧告決議案が提出されることになりました。",
+      "pub_date": "2026-12-27T06:06:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98357",
+      "description": "26日夜遅く、福島県いわき市で住宅1棟が全焼する火事があり、焼け跡から2人が遺体で見つかりました。火事のあと、この家に住む70代の兄弟と連絡が取れなくなっていて、警察が遺体の身元の確認を進めています。",
+      "pub_date": "2026-12-27T04:26:36+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "JR横須賀線全線で運転見合わせ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
+      "description": "JR東日本によりますと、横須賀線は、逗子駅と鎌倉駅の間で起きた人身事故の影響で、東京駅と久里浜駅の間の全線で運転を見合わせています。 運転再開は午前7時40分頃を見込んでいるということです。",
+      "pub_date": "2026-12-27T06:55:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98377",
+      "description": "大雪のため、JR北海道の列車の運行は27日も影響が続く見通しです。また、関西も鉄道や空の便など、交通への影響が続いています。",
+      "pub_date": "2026-12-27T07:37:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+      "description": "能登半島地震の影響で、石川県の能登地方では観光地の被災や宿泊施設の休業などが相次ぎ、2025年の観光客の数は、地震前のおよそ6割にとどまりました。こうした中、能登地方を代表する観光地、石川県七尾市の和…",
+      "pub_date": "2026-12-27T08:13:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【動画】大雪の見通し 注意点は 気象予報士が解説（27日7時）",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98367",
+      "description": "↑↑↑【今後の注意点などについて気象予報士の解説動画】↑↑↑ 上空の強い寒気の影響で、27日は東日本から西日本の日本海側を中心に雪が強まっています。夜にかけては日本海側では、発達した雪雲が流れ込んで…",
+      "pub_date": "2026-12-27T07:49:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
+      "description": "若者の薬の過剰摂取＝オーバードーズが深刻な問題となる中、当事者を長期的に支援する民間の新たなプログラムが始まりました。",
+      "pub_date": "2026-12-27T08:37:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "雪遊び中に不明の3歳 死亡確認",
+      "link": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T21:32:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "麻生グループ企業姿勢 厳しい視線",
+      "link": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T22:00:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "観光公害で苦情 市が駐車場閉鎖",
+      "link": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T23:07:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "上福ゆき プロレス引退試合で搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6607725?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T22:20:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "武豊 レースで声上げ注意を促す",
+      "link": "https://news.yahoo.co.jp/pickup/6607723?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T22:12:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "M!LK佐野涙 5大ドームツアー決定",
+      "link": "https://news.yahoo.co.jp/pickup/6607726?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T22:48:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "自民道県連 パーティー開催大幅増",
+      "link": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T23:22:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中古家電 外国人バイヤーが熱視線",
+      "link": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
+      "description": "",
+      "pub_date": "2026-12-26T23:38:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "指骨折の渡辺翔太 鎮痛剤飲み公演",
+      "link": "https://news.yahoo.co.jp/pickup/6607738?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T07:23:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "出生率の目標値 13県が取り下げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T07:37:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "18歳中井亜美 涙の全日本初優勝",
+      "link": "https://news.yahoo.co.jp/pickup/6607747?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T07:50:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "住吉りをん 氷上に銀メダル落ちる",
+      "link": "https://news.yahoo.co.jp/pickup/6607744?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T07:51:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "久保田と井口 M-1酷評の声に持論",
+      "link": "https://news.yahoo.co.jp/pickup/6607742?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T07:33:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "視察の宿泊先など 蔵内氏が選定か",
+      "link": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T08:28:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新聞店で火事 逃げ遅れ6人と通報",
+      "link": "https://news.yahoo.co.jp/pickup/6607750?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T08:36:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元オリ阿部翔太が台湾球団へ 妻涙",
+      "link": "https://news.yahoo.co.jp/pickup/6607751?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T08:46:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白 なぜ新曲より過去曲を重視",
+      "link": "https://news.yahoo.co.jp/pickup/6607752?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T08:56:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市氏に再選してほしい 吉村氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607761?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T10:06:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "研修医に密着 理想と現実に葛藤",
+      "link": "https://news.yahoo.co.jp/pickup/6607755?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T09:33:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "島田麻央の連勝止まる 一番悔しい",
+      "link": "https://news.yahoo.co.jp/pickup/6607757?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T09:50:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "露が大規模攻撃準備か ウ側が警告",
+      "link": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T09:05:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国で焼却場乱立 ごみ奪い合いも",
+      "link": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T10:27:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "工藤監督 ガムとヒゲへの姿勢語る",
+      "link": "https://news.yahoo.co.jp/pickup/6607763?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T10:33:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "車とロードバイク衝突 男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607769?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T11:17:27+09:00"
+    }
+  ]
+}
