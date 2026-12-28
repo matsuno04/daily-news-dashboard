@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "matched_at": "2026-12-28T11:45:55.226225+09:00",
+  "matched_at": "2026-12-28T21:45:44.707785+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -90,10 +90,10 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "【速報中】関文科相が辞表提出“通常国会への影響考え”",
+          "title": "関文科相が辞任 改造内閣で2人目 後任は高階恵美子氏",
           "link": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
-          "description": "関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。",
-          "pub_date": "2026-12-28T11:24:00+09:00"
+          "description": "関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。関氏は「通常国会が始まるのを考えると、私の政治資金パーティーのことで影響を与えるのは良くないと思い、…",
+          "pub_date": "2026-12-28T20:10:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -110,10 +110,10 @@
       "sources": {
         "NHK": {
           "source": "NHK",
-          "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行【山下法相会見】",
+          "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 【詳しく】",
           "link": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
           "description": "2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖死刑囚ら2人の死刑囚に、28日午前、刑が執行されました。死刑の執行は、2026年8月以来で、高市内閣では2回目で…",
-          "pub_date": "2026-12-28T10:59:38+09:00"
+          "pub_date": "2026-12-28T20:07:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -133,7 +133,7 @@
           "title": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
           "link": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
           "description": "アメリカのトランプ大統領は、27日、中国などへの先端半導体の輸出規制を強化する法案について中国との関係に深刻な損害を与えるなどとして、署名しない考えを明らかにしました。 貿易摩擦をめぐる「休戦」の延…",
-          "pub_date": "2026-12-28T10:36:50+09:00"
+          "pub_date": "2026-12-28T10:36:00+09:00"
         },
         "Yahoo!ニュース": {
           "source": "Yahoo!ニュース",
@@ -141,6 +141,106 @@
           "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
           "description": "",
           "pub_date": "2026-12-28T09:08:17+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "イオンネットスーパー 不正アクセスで利用一時停止",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98850",
+          "description": "「イオンリテール」はネットで注文を受けて食料品などを自宅に配送するネットスーパーのサイトが不正アクセスを受け、利用を一時停止していると発表しました。",
+          "pub_date": "2026-12-28T14:55:04+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イオンネットスーパー 利用停止",
+          "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T15:34:09+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "三井住友FG インドの大手銀行を買収の方針 1兆円規模",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98845",
+          "description": "金融大手の三井住友フィナンシャルグループは、1兆円規模の資金を投じてインドの大手銀行を買収する方針を固めました。成長が続くインドに本格進出し、現地企業の旺盛な資金需要を取り込む狙いがあります。",
+          "pub_date": "2026-12-28T12:36:08+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "三井住友FG 印大手銀の買収検討",
+          "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T22:41:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "円相場 1ドル＝162円台半ば 7月介入以来の円安水準",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98910",
+          "description": "週明けの28日の東京外国為替市場、投資家の間で日米の金利差があらためて意識されたことで円売りドル買いの動きが広がり、円相場は1ドル＝162円台半ばと日米の通貨当局が協調介入を行ったことし7月以来の円安…",
+          "pub_date": "2026-12-28T15:19:14+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "円下落 一時1ドル162円台後半に",
+          "link": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T21:22:01+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "新潟 湯沢町 3歳男児死亡 宿舎に戻る200メートルの間に転落か",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98907",
+          "description": "26日、新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で倒れているのが見つかりその後、死亡した事故で、男の子は雪遊びをしたあと200メートルほど離れた宿舎に戻る途中で側溝に転落したとみられ…",
+          "pub_date": "2026-12-28T15:24:17+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "新潟で3歳死亡 緊急で保護者会",
+          "link": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T23:24:32+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【速報中】アメリカ キューバ軍事施設など攻撃 情勢一気に緊迫",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+          "description": "アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…",
+          "pub_date": "2026-12-28T21:00:13+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米軍がキューバに精密攻撃を実施",
+          "link": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T16:46:20+09:00"
         }
       }
     }
@@ -207,21 +307,70 @@
       "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
       "link": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
       "description": "日銀は、ことし3度目となる利上げを決定した今月の金融政策決定会合の主な意見を公表しました。この中では今回の利上げの判断にあたって、物価の上振れリスクへの警戒感が示されていたほか、先行きについても利上げ…",
-      "pub_date": "2026-12-28T11:10:41+09:00"
+      "pub_date": "2026-12-28T11:10:00+09:00"
     },
     {
-      "source": "Yahoo!ニュース",
-      "title": "三井住友FG 印大手銀の買収検討",
-      "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-      "description": "",
-      "pub_date": "2026-12-27T22:41:55+09:00"
+      "source": "NHK",
+      "title": "“数千年～数万年の地形変化が短期間で発生” 能登半島地震3年",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98438",
+      "description": "2024年の能登半島地震で石川県輪島市では海岸が大きく隆起する現象が発生しましたが、専門家のグループが沿岸の川を継続調査した結果、地震の8か月後の豪雨で隆起した川底が削り取られるなど、地震のあとも地形…",
+      "pub_date": "2026-12-28T12:56:35+09:00"
     },
     {
-      "source": "Yahoo!ニュース",
-      "title": "新潟で3歳死亡 緊急で保護者会",
-      "link": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
-      "description": "",
-      "pub_date": "2026-12-27T23:24:32+09:00"
+      "source": "NHK",
+      "title": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
+      "description": "アメリカがカリブ海の社会主義国キューバに対する軍事的な圧力を強めるなか、カリブ海の周辺国の首脳は、アメリカ軍による軍事行動の可能性に懸念を表明するとともに仲介の用意があるとする声明を発表しました。",
+      "pub_date": "2026-12-28T08:03:04+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "北朝鮮 最高人民会議前にキム総書記の動静を連日報道",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98860",
+      "description": "北朝鮮のメディアは、キム・ジョンウン（金正恩）総書記が憲法記念日の式典に出席したと伝えました。キム総書記の動静が伝えられるのは3日連続で、年内に最高人民会議を開くのを前に、国内の結束を呼びかけるねらい…",
+      "pub_date": "2026-12-28T13:36:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
+      "description": "旧ユーゴスラビアのセルビアで27日、大統領選挙が行われ、学生主導の新興勢力が支持する候補が8割以上の票を獲得する見込みとなり、勝利を宣言しました。",
+      "pub_date": "2026-12-28T10:41:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98879",
+      "description": "インターネットで注文したiPadなどの高額な商品が自宅に届く前に、何者かに配達先を変更され、盗まれる被害が複数確認されていることが分かりました。日本郵便や宅配会社が注意を呼びかけています。",
+      "pub_date": "2026-12-28T17:28:19+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“キューバに約50人の日本人 被害報告なし”外務省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98992",
+      "description": "外務省によりますと、キューバにはおよそ50人の日本人が滞在していますが、これまでのところ被害の報告などはないということです。 外務省は現地の大使館を通じて日本人の安否確認を進めています。",
+      "pub_date": "2026-12-28T18:25:40+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米がキューバ攻撃 なぜ今？今後は？【専門家解説】",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98995",
+      "description": "カリブ海の社会主義国、キューバをめぐる情勢で、アメリカのトランプ大統領は28日、SNSに投稿し、キューバの軍事施設などに攻撃を行ったと明らかにしました。「攻撃は完全に成功し、多数、存在した攻撃用兵器は…",
+      "pub_date": "2026-12-28T19:59:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98980",
+      "description": "28日の東京外国為替市場、アメリカのトランプ大統領がキューバの軍事施設などに攻撃を行ったと明らかにしたことを受け、地政学リスクが高まるという見方からいわゆる“有事のドル買い”が強まりました。",
+      "pub_date": "2026-12-28T18:10:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99066",
+      "description": "アメリカのトランプ大統領がSNSでキューバへの軍事攻撃を行ったことを明らかにしたことに関連して、XなどのSNSでは攻撃や現地の様子だとして過去の映像を使った偽情報が複数投稿されています。安易に拡散しな…",
+      "pub_date": "2026-12-28T20:32:01+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -404,6 +553,328 @@
       "link": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
       "description": "",
       "pub_date": "2026-12-28T09:28:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関文科相 辞任の決意は「昨日」",
+      "link": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T12:16:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関文科相辞任 後任に高階恵美子氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T11:54:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死刑執行 相模原殺傷事件をたどる",
+      "link": "https://news.yahoo.co.jp/pickup/6607887?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T10:43:14+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "30歳 会社辞め妻の海外赴任に同行",
+      "link": "https://news.yahoo.co.jp/pickup/6607895?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T11:59:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "玉置浩二が紅白に 亡き友思い歌唱",
+      "link": "https://news.yahoo.co.jp/pickup/6607893?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T12:17:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "やまゆり園長 遺族へ謝罪なく残念",
+      "link": "https://news.yahoo.co.jp/pickup/6607892?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T12:04:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "変わり種も 地域色濃い「雑煮」",
+      "link": "https://news.yahoo.co.jp/pickup/6607890?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T11:02:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "千葉百音 世界選手権代表なぜ落選",
+      "link": "https://news.yahoo.co.jp/pickup/6607899?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T12:47:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "泉谷と亀田 25歳の騎手2人引退へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607904?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T13:07:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フジ生田竜聖アナ 3月末退社発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607906?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T13:24:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "文科相辞任 首相「任命責任私に」",
+      "link": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T14:13:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死刑執行 山下法相「慎重な検討」",
+      "link": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T14:02:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「ギュられる」AI世代の考え方",
+      "link": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T13:59:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パンチくん 来年2月にお別れ会",
+      "link": "https://news.yahoo.co.jp/pickup/6607911?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T14:16:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高橋文哉 南田南支えられ良かった",
+      "link": "https://news.yahoo.co.jp/pickup/6607910?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T14:03:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米大統領 キューバ解放の機会ある",
+      "link": "https://news.yahoo.co.jp/pickup/6607905?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T13:05:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "植松聖死刑囚 最期まで持論曲げず",
+      "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:11:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "松屋 年末年始期間のみ値上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T14:29:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "おにぎり店「ぼんご」女将の半生",
+      "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:25:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "LNG船の国内建造再開へ 国が支援",
+      "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:18:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "常陸宮さまが退院 脳梗塞と診断",
+      "link": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:30:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関氏が辞任 地元「みっともない」",
+      "link": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:34:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:48:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "救急車とシカ衝突 搬送25分遅れる",
+      "link": "https://news.yahoo.co.jp/pickup/6607928?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:47:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "生田アナ 退社報告にONE PIECE愛",
+      "link": "https://news.yahoo.co.jp/pickup/6607922?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:22:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "心電図アラーム確認せず 患者死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T17:06:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "SNSやAI追い風 一人旅じわり人気",
+      "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T16:43:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "佐藤二朗 フジとの関係改善を報告",
+      "link": "https://news.yahoo.co.jp/pickup/6607940?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T17:13:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "反撃ならキューバに更なる攻撃 米",
+      "link": "https://news.yahoo.co.jp/pickup/6607942?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T17:34:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "植松死刑囚執行巡り 代理人が批判",
+      "link": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T15:19:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ハワイで住民流出 住宅価格が高騰",
+      "link": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T17:18:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "信長巡る伝説の巨石 40m下に転落",
+      "link": "https://news.yahoo.co.jp/pickup/6607949?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T18:25:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "辺見えみり 1歳年上の男性と結婚",
+      "link": "https://news.yahoo.co.jp/pickup/6607945?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T18:06:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キューバ指導者に亡命圧力 米報道",
+      "link": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T18:31:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "熊本地震「母子避難所」が支えに",
+      "link": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T18:45:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ハウステンボス 2年ぶり値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T17:03:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東海大福岡が涙の初V バスケ女子",
+      "link": "https://news.yahoo.co.jp/pickup/6607951?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T18:47:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キューバ政府 米国の攻撃を非難",
+      "link": "https://news.yahoo.co.jp/pickup/6607962?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T20:25:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市首相 邦人の安全確保を最優先",
+      "link": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T19:11:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JR貨物元社員 収賄罪で有罪判決",
+      "link": "https://news.yahoo.co.jp/pickup/6607958?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T19:47:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AI性暴力 18歳未満時に3.7%被害",
+      "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T19:20:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ハバナ住民「6回ほど爆発」米報道",
+      "link": "https://news.yahoo.co.jp/pickup/6607956?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T19:37:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日は全国的に冬の嵐に 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T20:47:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "政府 資料や個人情報6万件流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T19:56:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "浅田真央さん タラソワさんを追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6607965?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T20:26:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "辺見えみりが結婚 芸能界から祝福",
+      "link": "https://news.yahoo.co.jp/pickup/6607966?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T20:38:42+09:00"
     }
   ]
 }
