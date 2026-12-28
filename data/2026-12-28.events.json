@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-28",
+  "matched_at": "2026-12-28T11:45:55.226225+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
+          "description": "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。東国原氏は、16年ぶりに知事に復帰することになります。",
+          "pub_date": "2026-12-28T01:01:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "東国原英夫氏が当選 宮崎県知事選",
+          "link": "https://news.yahoo.co.jp/pickup/6607850?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T23:22:37+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+          "description": "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。",
+          "pub_date": "2026-12-28T01:15:23+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "浅田真央氏ら指導 タラソワ氏死去",
+          "link": "https://news.yahoo.co.jp/pickup/6607842?source=rss",
+          "description": "",
+          "pub_date": "2026-12-27T22:20:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98701",
+          "description": "来年3月にフィンランドで開かれるフィギュアスケートの世界選手権の日本代表に、全日本選手権を制した女子シングルの中井亜美選手や、グランプリファイナルで優勝した島田麻央選手などが選ばれました。",
+          "pub_date": "2026-12-28T00:16:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中井亜美ら 世界選手権代表が決定",
+          "link": "https://news.yahoo.co.jp/pickup/6607860?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T07:33:47+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
+          "description": "スキーキャンプで新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で見つかり、死亡した事故を受けて、キャンプを実施した施設が保護者を対象に説明会を開きました。",
+          "pub_date": "2026-12-28T01:35:56+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "新潟で3歳死亡 説明会は紛糾5時間",
+          "link": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T06:18:31+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【速報中】関文科相が辞表提出“通常国会への影響考え”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
+          "description": "関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。",
+          "pub_date": "2026-12-28T11:24:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "関文科相 首相に辞表を提出",
+          "link": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T09:39:05+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行【山下法相会見】",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
+          "description": "2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖死刑囚ら2人の死刑囚に、28日午前、刑が執行されました。死刑の執行は、2026年8月以来で、高市内閣では2回目で…",
+          "pub_date": "2026-12-28T10:59:38+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "植松聖死刑囚含む2人の死刑執行",
+          "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T09:50:37+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
+          "description": "アメリカのトランプ大統領は、27日、中国などへの先端半導体の輸出規制を強化する法案について中国との関係に深刻な損害を与えるなどとして、署名しない考えを明らかにしました。 貿易摩擦をめぐる「休戦」の延…",
+          "pub_date": "2026-12-28T10:36:50+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "半導体輸出規制 米大統領が容認へ",
+          "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T09:08:17+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "【地震速報】熊本県で震度3 津波の心配なし",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98675",
+      "description": "27日午後10時15分ごろ、熊本県で震度3の揺れを観測する地震がありました。 この地震による津波の心配はありません。",
+      "pub_date": "2026-12-27T22:28:31+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
+      "description": "サウジアラビアの首都が、隣国イエメンの反政府勢力フーシ派にミサイルで攻撃され、軍が迎撃した際、外国籍の女性2人が死亡しました。 フーシ派は、サウジアラビアがイエメンの発電所などを攻撃したことへの報復だ…",
+      "pub_date": "2026-12-27T22:09:35+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
+      "description": "今月、北欧のフィンランドの上空を飛行したあと、空軍に撃墜された巡航ミサイルについて、調査にあたっているフィンランドの当局は、ロシアのものだったと断定しました。",
+      "pub_date": "2026-12-28T02:11:09+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98681",
+      "description": "政治資金パーティーをめぐる指摘が相次いでいる関文部科学大臣について、政府・与党内では、来年の通常国会でも、野党側から厳しい追及が続き、来年度予算案の審議への影響が懸念されるとして辞任は避けられないとい…",
+      "pub_date": "2026-12-28T05:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+      "description": "7月の熊本地震から12月28日で5か月です。 被災者の仮設住宅への入居が徐々に進む一方、今も避難所で生活する人が500人を超えるなど安心して暮らせる住まいを確保できないまま年を越す被災者も多い見通しで…",
+      "pub_date": "2026-12-28T05:05:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+      "description": "経済安全保障上、重要な技術をめぐって、国際的な競争が激化する中、経済産業省は、民間企業などが、重要な技術を国外に提供する際には、国への事前の届け出を求める新たな制度の導入を検討していく方針です。 来年…",
+      "pub_date": "2026-12-28T06:53:35+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
+      "description": "北朝鮮に拉致され、今も消息が分かっていない曽我ミヨシさんが28日、95歳の誕生日を迎えました。 ともに拉致され帰国を果たした娘のひとみさんは「大好きな母がまだ私のそばに帰ってきていないことがすごくつら…",
+      "pub_date": "2026-12-28T06:27:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "11月の鉱工業生産指数 前月を0.2％上回る",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98712",
+      "description": "企業の生産活動を示す先月・11月の鉱工業生産指数は2020年を100とした指数で102.6となり、前の月を0.2％上回りました。 前の月を上回るのは2か月ぶりで、経済産業省は企業の生産活動の基調判断…",
+      "pub_date": "2026-12-28T09:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
+      "description": "日銀は、ことし3度目となる利上げを決定した今月の金融政策決定会合の主な意見を公表しました。この中では今回の利上げの判断にあたって、物価の上振れリスクへの警戒感が示されていたほか、先行きについても利上げ…",
+      "pub_date": "2026-12-28T11:10:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "三井住友FG 印大手銀の買収検討",
+      "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T22:41:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新潟で3歳死亡 緊急で保護者会",
+      "link": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T23:24:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "銭湯の鏡に「彼女募集」広告話題",
+      "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T22:23:01+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "Bプレミア最多 富永が3P10本成功",
+      "link": "https://news.yahoo.co.jp/pickup/6607838?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T21:52:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東海オンエアてつや 妻の妊娠報告",
+      "link": "https://news.yahoo.co.jp/pickup/6607845?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T22:42:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "東国原氏勝利「どげんかせんと」",
+      "link": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T22:43:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大法院長弾劾で中高生らデモ 韓国",
+      "link": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T21:49:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "スクイーズなど 今年の流行その後",
+      "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T22:55:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "てつや 妻・峯岸みなみの妊娠報告",
+      "link": "https://news.yahoo.co.jp/pickup/6607852?source=rss",
+      "description": "",
+      "pub_date": "2026-12-27T23:33:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "積雪や凍結 30日にかけ道路影響大",
+      "link": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T07:07:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ため池で小1男子死亡 溺れたか",
+      "link": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T06:42:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中大左腕・伊藤匠海 僧侶の道へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607856?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T06:32:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "村上宗隆の弟慶太 社会人チームへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607854?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T06:08:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "脳死下の臓器提供 2年連続最多",
+      "link": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T07:37:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練 逮捕前OBが「陳述書」",
+      "link": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T08:15:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「鼻毛凍り大変」北海道で-32.1℃",
+      "link": "https://news.yahoo.co.jp/pickup/6607863?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T07:52:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "35歳で体に異変 2児の母難病に",
+      "link": "https://news.yahoo.co.jp/pickup/6607872?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T08:16:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "施設外分娩 24年に全国で651件",
+      "link": "https://news.yahoo.co.jp/pickup/6607869?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T08:22:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "民泊なぜ「公害」に 研究員が解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T08:48:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "パリ百貨店BHV 170年の歴史に幕",
+      "link": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T08:25:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日ハム 臨時コーチにM-1王者検討",
+      "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T08:29:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "剛力 ドラマで油1本かけられる",
+      "link": "https://news.yahoo.co.jp/pickup/6607878?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T09:17:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河野氏評価の半数 東国原氏に投票",
+      "link": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T09:20:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "関文科相が辞任 事実上の更迭",
+      "link": "https://news.yahoo.co.jp/pickup/6607889?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T10:55:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "文科相の後任 高階恵美子氏で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6607886?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T10:24:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "子10人産んだ40歳母の暮らしぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6607881?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T10:23:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "植松死刑囚 11月に3度目再審請求",
+      "link": "https://news.yahoo.co.jp/pickup/6607888?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T10:58:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "漏えい 問われるデータ「持ち方」",
+      "link": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T09:28:36+09:00"
+    }
+  ]
+}
