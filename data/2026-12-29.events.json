@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-29",
+  "matched_at": "2026-12-29T11:45:48.315174+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "キューバ外相「アメリカと外交関係を断絶」海外メディア報道",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261228de99129",
+          "description": "キューバのロドリゲス外相は28日、現地で記者会見を開き、今回の攻撃を受けてアメリカとの外交関係を断絶すると表明したと複数の海外メディアが報じました。",
+          "pub_date": "2026-12-28T23:27:51+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "キューバ外相 米との外交断絶表明",
+          "link": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+          "description": "",
+          "pub_date": "2026-12-28T23:36:37+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "佳子さま 32歳の誕生日",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99144",
+          "description": "秋篠宮ご夫妻の次女の佳子さまは29日、32歳の誕生日を迎えられました。",
+          "pub_date": "2026-12-29T05:15:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "佳子さま32歳 共生社会の実現望む",
+          "link": "https://news.yahoo.co.jp/pickup/6607997?source=rss",
+          "description": "",
+          "pub_date": "2026-12-29T07:43:00+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99143",
+          "description": "関前文部科学大臣の辞任を受けて政府・与党は態勢を立て直し、来月召集される通常国会で来年度予算案の年度内成立を目指す方針です。これに対し、野党側は辞任は遅きに失したと一斉に批判を強めていて、高市総理大臣…",
+          "pub_date": "2026-12-29T05:00:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "閣僚2人目辞任 高市政権に打撃",
+          "link": "https://news.yahoo.co.jp/pickup/6608008?source=rss",
+          "description": "",
+          "pub_date": "2026-12-29T09:10:29+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "【速報中】アメリカ キューバ軍事施設など攻撃 米大統領会見へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
+      "description": "アメリカのトランプ大統領は28日、SNSへの投稿で、カリブ海の社会主義国、キューバの軍事施設などに攻撃を行ったと明らかにしました。キューバ政府は「攻撃は国際法に違反している」と非難していて、事態が緊迫…",
+      "pub_date": "2026-12-28T22:55:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米専門家「キューバ攻撃はトランプ氏が次の功績狙った行動」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99114",
+      "description": "アメリカ・トランプ政権のキューバへの対応について、アメリカの政治や外交に詳しい専門家は今回の攻撃の前に行われたNHKの取材に対し、「トランプ氏の次の功績を狙った行動は何かと言えば、私のリストのトップに…",
+      "pub_date": "2026-12-28T23:07:34+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+      "description": "アメリカのトランプ政権はカリブ海の社会主義国、キューバの軍事施設などを攻撃しました。キューバが攻撃用無人機などを保有していたとして「領土に対する直接的な脅威だった」と主張しています。キューバ側は明白な…",
+      "pub_date": "2026-12-29T08:27:07+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99142",
+      "description": "アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。",
+      "pub_date": "2026-12-29T05:11:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "航空機内持ち込みのモバイルバッテリー １月から容量引き下げ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99134",
+      "description": "全日空や日本航空などは、機内に持ち込めるモバイルバッテリーの容量を1月から引き下げます。ノートパソコンを充電できるものなどは上限を超える場合があるとして、事前に確認するよう呼びかけています。",
+      "pub_date": "2026-12-29T05:33:36+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "三重 熊野で住宅全焼 1人死亡 住人の90代姉妹2人と連絡とれず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99145",
+      "description": "28日夜、三重県熊野市で住宅1棟が全焼する火事があり、焼け跡から1人が遺体で見つかりました。火事のあと、この住宅に住む90代の姉妹2人と連絡が取れなくなっていて、警察が確認を進めています。",
+      "pub_date": "2026-12-29T05:41:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261228de99128",
+      "description": "OS＝基本ソフトが古いバージョンのままのスマートフォンをねらって、閲覧するだけでパスワードなどの情報が盗み取られるおそれのある日本語のサイトが確認されたことが、セキュリティー会社の調査で分かりました。",
+      "pub_date": "2026-12-29T05:29:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
+      "description": "EU＝ヨーロッパ連合が1月からロシア産の天然ガスの輸入を段階的に禁止するのを前に、ロシアのプーチン大統領は、輸入禁止に懸念を示すスロバキアのフィツォ首相と会談しました。 ウクライナ情勢をめぐるヨーロ…",
+      "pub_date": "2026-12-29T05:28:44+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ニセ警察詐欺 被害が高額化 実在警察官かたる手口も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99133",
+      "description": "ビデオ通話に警察官姿で登場するなどして金をだまし取る「ニセ警察詐欺」は手口がさらに巧妙になっていてだましとられた金額が1億円以上だったケースがことしだけで130件にのぼるなど被害が高額化しています。実…",
+      "pub_date": "2026-12-29T05:35:33+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "キューバ滞在の日本人全員の安全を確認 茂木外相",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99175",
+      "description": "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。",
+      "pub_date": "2026-12-29T09:59:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "円相場 1ドル＝162円台半ばで推移 地政学リスクへの懸念も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99174",
+      "description": "東京外国為替市場では、アメリカがキューバの軍事施設などを攻撃したことを受けて、いわゆる有事のドル買いが進んでいて、29日も円相場は1ドル＝162円台半ばで推移しています。金融市場への影響は限定的ではな…",
+      "pub_date": "2026-12-29T10:03:14+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "気象庁 予測向上へスーパーコンピューター更新 予算案過去最高",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99168",
+      "description": "ことしは千葉豪雨など局地的な大雨が相次ぎましたが、気象庁は、AIなどを活用して線状降水帯などの予測技術を向上するためスーパーコンピューターを更新する方針です。こうした費用も含め、来年度の予算案は過去最…",
+      "pub_date": "2026-12-29T09:54:48+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【速報】JR予讃線 列車と車が衝突の事故 けが人の情報確認中",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
+      "description": "JR四国によりますと、29日午前9時40分ごろ、JR予讃線の踏切で列車と車が衝突する事故がありました。 けが人がいるかどうかについては情報が入っていないということで、JR四国が確認を進めています。 …",
+      "pub_date": "2026-12-29T10:44:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
+      "description": "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…",
+      "pub_date": "2026-12-29T10:29:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キューバ大統領 米の攻撃受け訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T21:59:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "植松死刑囚の刑執行 遺族らの願い",
+      "link": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T22:36:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "死刑執行の西山省三死刑囚とは",
+      "link": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T21:58:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "不明児童を発見 生後9カ月狩猟犬",
+      "link": "https://news.yahoo.co.jp/pickup/6607978?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T22:02:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "バスケ男子 福岡大濠が3連覇逃す",
+      "link": "https://news.yahoo.co.jp/pickup/6607972?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T21:55:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "藤井風の兄・藤井空 紅白で演奏へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607988?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T23:13:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米大統領会見 キューバ攻撃正当化",
+      "link": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T00:20:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国・ロシア キューバ攻撃を非難",
+      "link": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T22:25:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "たかた創業者 息子に経営託した訳",
+      "link": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T00:05:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "広島のカキ大量死 水質改善影響か",
+      "link": "https://news.yahoo.co.jp/pickup/6607986?source=rss",
+      "description": "",
+      "pub_date": "2026-12-28T23:09:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米大統領 キューバ攻撃の成功強調",
+      "link": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:09:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "坂本勇人 引退よぎったプロ20年目",
+      "link": "https://news.yahoo.co.jp/pickup/6607993?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:16:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キューバ大統領 威圧下の対話拒否",
+      "link": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:49:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "防衛相 Xで訓示投稿「深く反省」",
+      "link": "https://news.yahoo.co.jp/pickup/6608002?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T08:00:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山中に女性遺体 遺棄疑い男逮捕へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608000?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:51:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "コミケに長蛇の列 45万人来場想定",
+      "link": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:50:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "りかしん 世界切符挑戦「まさか」",
+      "link": "https://news.yahoo.co.jp/pickup/6607995?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:30:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "亀田興毅氏40歳 経営者としての今",
+      "link": "https://news.yahoo.co.jp/pickup/6607994?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T07:19:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "側溝で発見された3歳 死因は溺死",
+      "link": "https://news.yahoo.co.jp/pickup/6608005?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T08:47:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国飲食店 ダンスで集客過熱気味",
+      "link": "https://news.yahoo.co.jp/pickup/6608006?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T08:31:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マイナポータル1/4朝まで全て停止",
+      "link": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T09:14:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "PTA会費を学校で流用 保護者憤り",
+      "link": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T09:31:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "工藤監督 キャプテン制は「白紙」",
+      "link": "https://news.yahoo.co.jp/pickup/6608013?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T09:44:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "国際法違反との批判 米大統領反発",
+      "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T10:47:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "爆発音 現地邦人語るキューバ攻撃",
+      "link": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T09:06:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日から寒波襲来 厳しい寒さ続く",
+      "link": "https://news.yahoo.co.jp/pickup/6608016?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T10:20:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高市首相 つかの間の冬休みに入る",
+      "link": "https://news.yahoo.co.jp/pickup/6608015?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T10:12:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「KEY TO LIT」名付け親は赤西仁",
+      "link": "https://news.yahoo.co.jp/pickup/6608019?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T10:56:05+09:00"
+    }
+  ]
+}
