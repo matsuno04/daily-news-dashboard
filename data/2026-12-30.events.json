@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-30",
+  "matched_at": "2026-12-30T11:45:50.772328+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+          "description": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。",
+          "pub_date": "2026-12-30T09:24:01+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "安保理で米孤立 キューバ攻撃巡り",
+          "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+          "description": "",
+          "pub_date": "2026-12-30T07:31:07+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
+          "description": "30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…",
+          "pub_date": "2026-12-30T07:11:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "大阪で住宅火災 3人逃げ遅れたか",
+          "link": "https://news.yahoo.co.jp/pickup/6608111?source=rss",
+          "description": "",
+          "pub_date": "2026-12-30T07:28:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【地震情報】青森県で震度4 津波の心配なし",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99407",
+          "description": "30日午前11時14分ごろ地震がありました。 この地震による津波の心配はありません。 震源地は青森県津軽北部で震源の深さは10キロ、地震の規模を示すマグニチュードは4.9と推定されます。 各市町村…",
+          "pub_date": "2026-12-30T11:24:27+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "青森県で震度4 津波の心配なし",
+          "link": "https://news.yahoo.co.jp/pickup/6608144?source=rss",
+          "description": "",
+          "pub_date": "2026-12-30T11:18:51+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+      "description": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…",
+      "pub_date": "2026-12-30T05:36:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
+      "description": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、集まりを主催した元自衛隊員が「隊員を青森県に連れて帰るまでの間に知り合いの医師資格を持つ自衛隊関係者に電話で相談し、…",
+      "pub_date": "2026-12-30T05:21:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
+      "description": "29日午後、兵庫県尼崎市の駅前の路上で、腕時計の買い取りに訪れていた男性が車の中に置いていた、現金およそ4500万円の入った紙袋を2人の男に目の前で持ち去られ、警察は窃盗事件として捜査しています。",
+      "pub_date": "2026-12-30T05:31:24+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99351",
+      "description": "高レベル放射性廃棄物、いわゆる「核のごみ」の文献調査の実施に伴う交付金について、東京・小笠原村は新たなごみ処理施設の整備などに活用する方針を明らかにしました。",
+      "pub_date": "2026-12-30T05:49:36+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
+      "description": "つきまとい行為などから発展するストーカー被害を防ごうと、警察庁は命令に従わず行為を繰り返すなどした一定の加害者に「再犯防止プログラム」の受講を義務づける方向で検討を進めていて、来年度の予算案にプログラ…",
+      "pub_date": "2026-12-30T05:28:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東京都内の救急出動件数 過去最多を更新",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99349",
+      "description": "東京消防庁の救急隊のことしの出動件数が96万9000件を超え、過去最多となったことが分かりました。 東京消防庁は出動が増えると現場への到着が遅れ、救える命が救えなくなるおそれもあるとして救急車の適正…",
+      "pub_date": "2026-12-30T05:38:37+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+      "description": "新たに着任したロシア駐在の宇山大使は29日、ロシア外務省の高官と会談し、治安機関に拘束されている北海道新聞の記者の即時解放を強く求めました。",
+      "pub_date": "2026-12-30T05:53:38+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99379",
+      "description": "JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …",
+      "pub_date": "2026-12-30T10:04:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+      "description": "NATO＝北大西洋条約機構の加盟国でロシアの無人機やミサイルの侵入が相次いでいる問題で、ポーランドの首相は、ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしていると非難しました。",
+      "pub_date": "2026-12-30T09:42:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+      "description": "ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげました。",
+      "pub_date": "2026-12-30T10:13:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "7年ぶりK-1復帰の皇治 判定負け",
+      "link": "https://news.yahoo.co.jp/pickup/6608090?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T21:32:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "外務省 キューバ危険情報引き上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T22:31:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "能登で救出活動 救命士志す警察官",
+      "link": "https://news.yahoo.co.jp/pickup/6608092?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T21:44:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ワタミへのTOBが成立 上場廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T22:00:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ロシア クマによる死者前年比6倍",
+      "link": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T23:01:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "小松菜奈が第2子出産 日々に感謝",
+      "link": "https://news.yahoo.co.jp/pickup/6608101?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T22:44:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日は冬の嵐 道路への影響に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
+      "description": "",
+      "pub_date": "2026-12-29T22:55:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フワちゃん再デビュー1周年で敗戦",
+      "link": "https://news.yahoo.co.jp/pickup/6608106?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T00:01:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逮捕の陸自OB 傷害容疑は否認",
+      "link": "https://news.yahoo.co.jp/pickup/6608110?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T07:23:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "慶大のアナリスト 楽天に入団へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608109?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T07:22:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "異例 紅白で新浜レオンが本物の炎",
+      "link": "https://news.yahoo.co.jp/pickup/6608108?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T07:14:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "路面凍結 帰省ラッシュに影響大",
+      "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T07:46:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逮捕の陸自OB「手加減していた」",
+      "link": "https://news.yahoo.co.jp/pickup/6608114?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T07:33:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米当局 ドア巡りテスラ車調査拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T08:07:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ブライトン三笘薫 年内復帰叶わず",
+      "link": "https://news.yahoo.co.jp/pickup/6608113?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T07:37:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "レコ大生放送 ハロプロ2名が欠席",
+      "link": "https://news.yahoo.co.jp/pickup/6608118?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T08:02:05+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "能登地震でビル倒壊 望む原因究明",
+      "link": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T08:39:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "中国海警船 一部を南シナ海に融通",
+      "link": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:08:57+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "刃物持った男を警官制圧 男は死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T08:40:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ダラダラ飲み注意 歯溶かす酸蝕症",
+      "link": "https://news.yahoo.co.jp/pickup/6608126?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T08:50:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "尚弥の全ベルト返上 会見直前決定",
+      "link": "https://news.yahoo.co.jp/pickup/6608129?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:11:18+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大阪の住宅火災 男女2人死亡確認",
+      "link": "https://news.yahoo.co.jp/pickup/6608133?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:37:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AI時代のサイバー攻撃 どう備える",
+      "link": "https://news.yahoo.co.jp/pickup/6608122?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T08:51:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世論ゆがめる? スマホ農場の実態",
+      "link": "https://news.yahoo.co.jp/pickup/6608132?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:38:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大みそかに刑務所出る 期待と不安",
+      "link": "https://news.yahoo.co.jp/pickup/6608135?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:56:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "名作復活「懐古主義」か フジ本音",
+      "link": "https://news.yahoo.co.jp/pickup/6608136?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T10:08:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "都心 67年ぶり年越しに本降り雨か",
+      "link": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T11:03:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米国民58%キューバ攻撃反対 米紙",
+      "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:53:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "正恩氏 トランプ氏に今も良い感情",
+      "link": "https://news.yahoo.co.jp/pickup/6608127?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T09:02:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「Gemini」2モデルのコード流出",
+      "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T10:53:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "AIE国際高 主将は「クラブ社長」",
+      "link": "https://news.yahoo.co.jp/pickup/6608143?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T11:02:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "永山瑛太が退院 松本潤は命の恩人",
+      "link": "https://news.yahoo.co.jp/pickup/6608139?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T10:33:44+09:00"
+    }
+  ]
+}
