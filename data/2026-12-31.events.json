@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "matched_at": "2026-12-31T11:46:03.446543+09:00",
+  "matched_at": "2026-12-31T21:45:56.027507+09:00",
   "model": "claude-haiku-5-5",
   "required_source_count": 2,
   "events": [
@@ -23,6 +23,126 @@
           "pub_date": "2026-12-31T07:43:53+09:00"
         }
       }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
+          "description": "年末で任期を終える国連のグテーレス事務総長は、正式な後任がいまだ決まらない異例の事態のなか、多くの職員や外交官に見送られながら国連本部をあとにしました。",
+          "pub_date": "2026-12-31T11:22:18+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "国連事務総長 後任不在の中で退任",
+          "link": "https://news.yahoo.co.jp/pickup/6608307?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T16:41:04+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+          "description": "アメリカによるキューバへの軍事攻撃をめぐり、キューバのディアスカネル大統領は「降伏はありえない」として圧力には屈しないという姿勢を強調しました。一方、アメリカでは1月から議会の主導権を握る野党 民主党…",
+          "pub_date": "2026-12-31T06:53:47+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "キューバ大統領 米国に降伏しない",
+          "link": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T11:07:25+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【随時更新】NHK紅白歌合戦 ステージ写真とプレイリストを公開",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+          "description": "大みそか恒例のNHK紅白歌合戦が始まりました。 77回目となる2026年のNHK紅白歌合戦は、「こえていこう、歌とともに。」がテーマです。 総合テレビとBSP4K、BS8K、それにラジオのAMで放送…",
+          "pub_date": "2026-12-31T21:24:42+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "NHK紅白歌合戦 曲順や歌手の一覧",
+          "link": "https://news.yahoo.co.jp/pickup/6608319?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T17:57:35+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "年越しそば 多くの人でにぎわう 物価高で値上げも",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99634",
+          "description": "大みそかの31日、都内のそば店では年越しそばを求める多くの人でにぎわっています。",
+          "pub_date": "2026-12-31T11:59:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "年越しそば 物価高騰のあおりも",
+          "link": "https://news.yahoo.co.jp/pickup/6608292?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T13:43:55+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "年末ジャンボ宝くじ 当選番号決まる",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99695",
+          "description": "1等と前後賞あわせて10億円が当たる「年末ジャンボ宝くじ」のことしの抽せん会が開かれ、当せん番号が決まりました。",
+          "pub_date": "2026-12-31T14:44:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "年末ジャンボ 当せん番号が決定",
+          "link": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T13:04:22+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "トランプ大統領 中国車などの販売を禁止する法案に署名",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99716",
+          "description": "アメリカのトランプ大統領は、中国などの自動車についてアメリカ国内での販売や生産を原則、禁止する法案に署名しました。法律の成立によって中国車はアメリカ市場から長期にわたって事実上、締め出されることになり…",
+          "pub_date": "2026-12-31T18:24:32+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "中国車を2042年まで販売禁止 米国",
+          "link": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T13:53:48+09:00"
+        }
+      }
     }
   ],
   "unmatched": [
@@ -35,17 +155,10 @@
     },
     {
       "source": "NHK",
-      "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
-      "description": "アメリカによるキューバへの軍事攻撃をめぐり、キューバのディアスカネル大統領は「降伏はありえない」として圧力には屈しないという姿勢を強調しました。一方、アメリカでは1月から議会の主導権を握る野党 民主党…",
-      "pub_date": "2026-12-31T06:53:47+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
       "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
       "description": "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
-      "pub_date": "2026-12-31T06:59:00+09:00"
+      "pub_date": "2026-12-31T13:03:18+09:00"
     },
     {
       "source": "NHK",
@@ -56,10 +169,10 @@
     },
     {
       "source": "NHK",
-      "title": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+      "title": "元日から大雪や猛吹雪 交通影響に警戒を 強い冬型の気圧配置",
       "link": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
-      "description": "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は大雪や猛吹雪による交通への影…",
-      "pub_date": "2026-12-31T06:08:00+09:00"
+      "description": "強い冬型の気圧配置などの影響で元日から、北日本から西日本の日本海側を中心に大雪となり、非常に強い風も吹いて猛吹雪となるところもある見込みです。気象庁と国土交通省は、交通機関に大きな影響が出る可能性があ…",
+      "pub_date": "2026-12-31T20:11:09+09:00"
     },
     {
       "source": "NHK",
@@ -105,17 +218,73 @@
     },
     {
       "source": "NHK",
-      "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
-      "description": "年末で任期を終える国連のグテーレス事務総長は、正式な後任がいまだ決まらない異例の事態のなか、多くの職員や外交官に見送られながら国連本部をあとにしました。",
-      "pub_date": "2026-12-31T11:22:18+09:00"
-    },
-    {
-      "source": "NHK",
       "title": "出産無償化へ 2028年2月に新たな仕組み開始 妊婦に現金給付",
       "link": "https://news.web.nhk/newsweb/na/nd-20261231de99619",
       "description": "出産の無償化に向けて、公的医療保険で賄う新たな仕組みが2028年2月から始まります。出産の基本単価は55万円としたうえで、すべての妊婦に2万円の現金給付を行うほか、一連の費用を本人が把握できるよう、医…",
-      "pub_date": "2026-12-31T10:42:41+09:00"
+      "pub_date": "2026-12-31T10:42:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99636",
+      "description": "キューバへの軍事攻撃をめぐり、アメリカの複数のメディアは、トランプ大統領が議会に対して29日付けの書簡で攻撃について正式に通知したと伝えました。アメリカの複数のメディアによりますと、書簡では、キューバ…",
+      "pub_date": "2026-12-31T16:28:02+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "尖閣諸島周辺の接続水域 中国海警局の年間航行日数が過去最多",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99646",
+      "description": "沖縄県の尖閣諸島周辺の「接続水域」を中国海警局の船が31日も航行し、ことし1年間に中国当局の船が接続水域を航行した日数は358日となって、これまでで最も多くなりました。 第11管区海上保安本部によりま…",
+      "pub_date": "2026-12-31T12:05:26+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "中国 「反スパイ法」新たな実施条例 AIやドローン利用が対象に",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99683",
+      "description": "中国政府は、スパイ行為を取り締まる「反スパイ法」の運用基準を定めた実施条例を新たに公布し、AIやドローンを利用して国家の安全を脅かすことなどが対象に明記されました。「反スパイ法」をめぐっては日系企業な…",
+      "pub_date": "2026-12-31T13:45:31+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "大みそか 各地で新年迎える動き 「年越しそば」「おたき上げ」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99661",
+      "description": "大みそかの31日、「年越しそば」や「おたき上げ」など、新年を迎える各地の動きを取材しました。「うどん県」としてPRしている香川では、「年越しうどん」を食べようと午前中から多くの人が店を訪れていたほか、…",
+      "pub_date": "2026-12-31T17:54:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【緊急発表 詳しく】大雪や猛吹雪 交通に大きな影響のおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99699",
+      "description": "元日以降、日本海側を中心に大雪や猛吹雪が予想されることについて、国土交通省と気象庁は31日に会見を開き「緊急発表」を行いました。交通機関に大きな影響が出る可能性があるとして、国土交通省の担当者は「帰省…",
+      "pub_date": "2026-12-31T16:28:38+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "18歳の新成人は110万人 過去4番目の少なさ 総務省推計",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99620",
+      "description": "新年を18歳で迎える新成人は110万人と、前の年より1万人増えたものの、総務省が推計を始めてから4番目の少なさとなりました。",
+      "pub_date": "2026-12-31T17:53:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
+      "description": "アメリカの複数のメディアは、トランプ大統領が、イランに対する大規模な軍事攻撃の再開を本格的に検討していると報じました。一方で、攻撃の規模などをめぐって意見が分かれ、トランプ大統領は最終的な決定を行って…",
+      "pub_date": "2026-12-31T19:01:54+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "秋田 大みそかに無病息災願う「男鹿のナマハゲ」",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99781",
+      "description": "大みそかの夜、秋田県男鹿市では鬼のような面をかぶった男性が地域の家々をまわって無病息災を願う伝統行事「男鹿のナマハゲ」が行われています。",
+      "pub_date": "2026-12-31T19:55:32+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "日鉄ソリューションズ 採用情報の配信登録者の情報が漏えいか",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99797",
+      "description": "システム開発を手がける「日鉄ソリューションズ」は、業務委託先のサービスが不正アクセスを受け、採用活動の情報配信サービスに登録していた人の個人情報が漏えいしたおそれがあると発表しました。 漏えいしたお…",
+      "pub_date": "2026-12-31T21:04:50+09:00"
     },
     {
       "source": "Yahoo!ニュース",
@@ -319,6 +488,279 @@
       "link": "https://news.yahoo.co.jp/pickup/6608277?source=rss",
       "description": "",
       "pub_date": "2026-12-31T11:16:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "アルゼンチンで猛暑に 37人が死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6608280?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T11:43:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "新聞販売店火災 3人の死因が判明",
+      "link": "https://news.yahoo.co.jp/pickup/6608281?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T11:59:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "代表DF鈴木淳之介 結婚を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608282?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T12:22:15+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元NMB48・山本彩 結婚を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608283?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T12:08:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "高校生の自殺増加 届かない支援",
+      "link": "https://news.yahoo.co.jp/pickup/6608285?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T12:45:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "少女雑誌の憲法付録巡り 識者見解",
+      "link": "https://news.yahoo.co.jp/pickup/6608284?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T12:35:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "飛び降りに巻き込まれ 遺族の訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6608286?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T12:56:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北アルプスで雪に埋もれ 男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T14:02:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白歌合戦 21時からまるで別番組",
+      "link": "https://news.yahoo.co.jp/pickup/6608293?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T13:57:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日～大雪予想 予定変更も検討を",
+      "link": "https://news.yahoo.co.jp/pickup/6608298?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T14:45:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "マチアプに疲れ どう距離縮める",
+      "link": "https://news.yahoo.co.jp/pickup/6608295?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T14:20:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "山本彩結婚 慶事続くグループOG",
+      "link": "https://news.yahoo.co.jp/pickup/6608297?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T14:43:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "荒天影響 新千歳発着便が34便欠航",
+      "link": "https://news.yahoo.co.jp/pickup/6608303?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T15:57:25+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "除夜の鐘3年連続中止 苦情で決断",
+      "link": "https://news.yahoo.co.jp/pickup/6608304?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T16:00:50+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "はなわ長男 塙元輝デビュー戦敗北",
+      "link": "https://news.yahoo.co.jp/pickup/6608301?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T15:29:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "芸能界 年末退所&独立報告相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6608299?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T15:26:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "能登復興半ば 変わる故郷の景色",
+      "link": "https://news.yahoo.co.jp/pickup/6608315?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:17:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "世代またぐ虐待の連鎖 どう断つ",
+      "link": "https://news.yahoo.co.jp/pickup/6608313?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T16:58:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "チョコ市場前半戦 2トップけん引",
+      "link": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T16:40:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "RIZIN ドンマイ川端プロMMA勝利",
+      "link": "https://news.yahoo.co.jp/pickup/6608312?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T16:52:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日は全国的に大荒れ 移動時注意",
+      "link": "https://news.yahoo.co.jp/pickup/6608318?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:33:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "池田小事件後にクラスを担任 思い",
+      "link": "https://news.yahoo.co.jp/pickup/6608314?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:18:53+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "2歳の娘を殺害疑い 42歳の女逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6608322?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:50:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「タイガーマスク」から寄付 輪島",
+      "link": "https://news.yahoo.co.jp/pickup/6608320?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:40:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年末宝くじ抽せん ハプニング連発",
+      "link": "https://news.yahoo.co.jp/pickup/6608324?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:47:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "JR西 1日と2日で一部運休可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6608340?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T19:12:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "もし雪道で立ち往生したら 注意点",
+      "link": "https://news.yahoo.co.jp/pickup/6608329?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T18:31:39+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "お年玉もらわぬ小学生増加か 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T19:10:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "OKAMOTO’Sオカモトショウ離婚",
+      "link": "https://news.yahoo.co.jp/pickup/6608334?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T18:45:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "北海道から北陸 警報級の大雪恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608348?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T20:10:02+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "3人死傷事故 車運転の女を逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6608341?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T19:44:35+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "趣里と三山凌輝が離婚を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608349?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T20:13:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白 ちいかわ企画で特別アニメ",
+      "link": "https://news.yahoo.co.jp/pickup/6608347?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T20:12:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白 堺雅人ら3人「VIVANT」演出",
+      "link": "https://news.yahoo.co.jp/pickup/6608345?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T20:08:07+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "二宮ら歌唱 世界に一つだけの花",
+      "link": "https://news.yahoo.co.jp/pickup/6608346?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T20:09:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ケリングCEO謝罪 客への発言巡り",
+      "link": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T18:34:34+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "未年生まれ 干支別で9番目の多さ",
+      "link": "https://news.yahoo.co.jp/pickup/6608317?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T17:31:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "井岡一翔が1回TKO負け ぼう然",
+      "link": "https://news.yahoo.co.jp/pickup/6608360?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T21:16:37+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "堺雅人 乃木坂46とダンスコラボ",
+      "link": "https://news.yahoo.co.jp/pickup/6608352?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T21:08:46+09:00"
     }
   ]
 }
