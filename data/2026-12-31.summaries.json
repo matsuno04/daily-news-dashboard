@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "summarized_at": "2026-12-31T11:46:07.467189+09:00",
+  "model": "claude-haiku-5-5",
+  "summaries": [
+    {
+      "event_id": "evt-0001",
+      "representative_source": "Yahoo!ニュース",
+      "representative_title": "車3台絡む事故 4歳含む3人が死亡",
+      "representative_link": "https://news.yahoo.co.jp/pickup/6608254?source=rss",
+      "body_url": "https://news.yahoo.co.jp/articles/4d2ee66cd5920ab6dfec62d3dcdc42647645b73b",
+      "body_excerpt": "新潟市秋葉区六郷の県道で30日午後9時10分ごろ、乗用車1台と軽乗用車2台の計3台が絡む事故があった。この事故で、同じ軽乗用車に乗っていたいずれも中国籍の女児（4）と男性（73）、女性（67）の3人が死亡した。 秋葉署によると、この軽乗用車には親族とみられる計4人が乗っており、残る男性1人は意識がある。ほかの2台にはそれぞれ1人が乗っていたが、いずれも意識があるという。現場は片側1車線のカーブ。（山本達洋）朝日新聞社",
+      "thin_body": false,
+      "refused": false,
+      "headline": "車3台絡む事故 4歳含む3人が死亡",
+      "summary": "新潟市秋葉区六郷の県道で乗用車1台と軽乗用車2台が絡む事故があり、同じ軽乗用車に乗っていた中国籍の女児（4）と男性（73）、女性（67）の3人が死亡した。軽乗用車には親族とみられる計4人が乗っており、残る男性1人は意識がある。ほかの2台の計2人も意識があり、現場は片側1車線のカーブだ。",
+      "category": "社会"
+    }
+  ],
+  "failed_event_ids": [],
+  "usage": {
+    "input_tokens": 952,
+    "output_tokens": 919
+  }
+}

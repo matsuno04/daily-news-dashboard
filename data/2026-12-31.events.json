@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-31",
+  "matched_at": "2026-12-31T11:46:03.446543+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+          "description": "30日夜、新潟市秋葉区で車3台が関係する事故があり、このうち1台の軽乗用車に乗っていた4歳の女の子など3人が死亡しました。当時、現場周辺の道路は凍結していたということで、警察が詳しい状況を調べています…",
+          "pub_date": "2026-12-31T06:27:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "車3台絡む事故 4歳含む3人が死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6608254?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T07:43:53+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99552",
+      "description": "元日以降、日本付近は強い冬型の気圧配置となり、大雪や猛吹雪が予想されています。 今回の寒波の特徴と備えについて、雪による災害に詳しい防災科学技術研究所雪氷防災研究センターの中村一樹センター長に話を聞き…",
+      "pub_date": "2026-12-31T00:01:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+      "description": "アメリカによるキューバへの軍事攻撃をめぐり、キューバのディアスカネル大統領は「降伏はありえない」として圧力には屈しないという姿勢を強調しました。一方、アメリカでは1月から議会の主導権を握る野党 民主党…",
+      "pub_date": "2026-12-31T06:53:47+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+      "description": "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
+      "pub_date": "2026-12-31T06:59:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ロシア フィギュアスケート指導者タラソワさんのお別れ会",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99564",
+      "description": "フィギュアスケートの荒川静香さんや浅田真央さんを指導したことでも知られ、今月亡くなった、ロシア フィギュアスケート界の重鎮、タチアナ・タラソワさんのお別れ会がモスクワで開かれ、教え子たちが功績をたたえ…",
+      "pub_date": "2026-12-31T05:41:58+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+      "description": "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は大雪や猛吹雪による交通への影…",
+      "pub_date": "2026-12-31T06:08:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東北・上越新幹線など 元日～2日 強風で遅れや運休の可能性",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99578",
+      "description": "強風の影響で、東北・上越・北陸・山形・秋田の各新幹線は、元日から2日にかけて運転の遅れや取りやめが発生する可能性があるということです。 JR東日本などは最新の情報を確認するよう呼びかけています。",
+      "pub_date": "2026-12-31T06:24:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "群馬 草津白根山の本白根山 噴火警戒レベル2に 噴石に警戒",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+      "description": "群馬県にある草津白根山の「本白根山」で火山性地震や火山性微動が増加し、気象庁は31日午前、火口周辺警報を発表し、噴火警戒レベルを「2」に引き上げました。「本白根山」の火口からおおむね1キロの範囲で大き…",
+      "pub_date": "2026-12-31T07:17:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99596",
+      "description": "強い冬型の気圧配置などの影響で元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。 最新の気象情報や交通情報を確認し、移動の時間帯や経路の変更を検討するな…",
+      "pub_date": "2026-12-31T07:40:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99548",
+      "description": "障害がある人への虐待が確認された件数は、昨年度、全国で4088件で、統計を取り始めてから最も多くなりました。",
+      "pub_date": "2026-12-31T08:07:29+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "FRBが12月会合の議事録公表 ほぼ全員“追加利上げ必要”",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99594",
+      "description": "アメリカのFRB＝連邦準備制度理事会は12月上旬に開いた会合の議事録を公表し、ほぼすべての参加者が、経済が基本的な見通しに沿って推移した場合はさらなる利上げが適切になるという認識を示していたことが分か…",
+      "pub_date": "2026-12-31T08:06:28+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+      "description": "アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。",
+      "pub_date": "2026-12-31T08:51:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "グテーレス事務総長が国連をあとに 正式な後任決まらぬまま",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99638",
+      "description": "年末で任期を終える国連のグテーレス事務総長は、正式な後任がいまだ決まらない異例の事態のなか、多くの職員や外交官に見送られながら国連本部をあとにしました。",
+      "pub_date": "2026-12-31T11:22:18+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "出産無償化へ 2028年2月に新たな仕組み開始 妊婦に現金給付",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99619",
+      "description": "出産の無償化に向けて、公的医療保険で賄う新たな仕組みが2028年2月から始まります。出産の基本単価は55万円としたうえで、すべての妊婦に2万円の現金給付を行うほか、一連の費用を本人が把握できるよう、医…",
+      "pub_date": "2026-12-31T10:42:41+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "22日に就任の町長が死去 神奈川県",
+      "link": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T22:06:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "GMO攻撃 北朝鮮系の痕跡を確認",
+      "link": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T23:05:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "「逆輸入車」が過去最多 品質向上",
+      "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T22:33:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "芦田愛菜「マルモリ」リハでミス",
+      "link": "https://news.yahoo.co.jp/pickup/6608237?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T22:32:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ミセス 史上初の「レコ大」4連覇",
+      "link": "https://news.yahoo.co.jp/pickup/6608234?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T21:59:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "同性婚訴訟原告ら8年にわたる思い",
+      "link": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T22:59:20+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "緑地に無断でドッグラン整備 苦情",
+      "link": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T23:10:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "RIZIN 公開計量で大幅超過相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6608246?source=rss",
+      "description": "",
+      "pub_date": "2026-12-30T23:54:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "阪神・湯浅京己 結婚していた",
+      "link": "https://news.yahoo.co.jp/pickup/6608248?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T07:26:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "あす東北や北陸は大雪予報 警戒を",
+      "link": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T07:36:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "私的訓練 OBがシカに違法発砲か",
+      "link": "https://news.yahoo.co.jp/pickup/6608253?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T07:32:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "トー横 薬に頼る若者たちの実態",
+      "link": "https://news.yahoo.co.jp/pickup/6608256?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T08:08:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "孤独のグルメ なぜ年越し風物詩に",
+      "link": "https://news.yahoo.co.jp/pickup/6608255?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T07:49:51+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "異例 なぜ元日にクイズ特番4つ",
+      "link": "https://news.yahoo.co.jp/pickup/6608250?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T07:28:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "県議会の業者選定 蔵内氏に確認",
+      "link": "https://news.yahoo.co.jp/pickup/6608260?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T08:56:59+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "能登で見えぬ 仮設退去後の行き先",
+      "link": "https://news.yahoo.co.jp/pickup/6608257?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T08:31:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "香港の駅構内に不審物 邦人を逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T08:57:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "PL学園出身 NPBに残る現役は2人",
+      "link": "https://news.yahoo.co.jp/pickup/6608258?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T08:29:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "大みそか特番 民放各局の戦略に差",
+      "link": "https://news.yahoo.co.jp/pickup/6608262?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T09:10:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白 3年連続のサプライズ演出は",
+      "link": "https://news.yahoo.co.jp/pickup/6608259?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T08:45:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "浸水想定区域図に誤り 読売調査",
+      "link": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T09:41:04+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キューバ攻撃 バンス副大統領沈黙",
+      "link": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T10:12:10+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "町長が急逝 冬に増える大動脈解離",
+      "link": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T09:55:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "細断した文書をAIが復元 対策は",
+      "link": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T10:21:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "鈴木彩艶 リバプールに5失点",
+      "link": "https://news.yahoo.co.jp/pickup/6608267?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T09:30:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "箱根中継 社内の猛反対覆した執念",
+      "link": "https://news.yahoo.co.jp/pickup/6608271?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T10:20:47+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "初日の出は見られる? 元日の天気",
+      "link": "https://news.yahoo.co.jp/pickup/6608273?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T10:43:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "イオンモール爆発 残る矛盾と謎",
+      "link": "https://news.yahoo.co.jp/pickup/6608275?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T11:05:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "餅による窒息注意 有効な応急手当",
+      "link": "https://news.yahoo.co.jp/pickup/6608277?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T11:16:58+09:00"
+    }
+  ]
+}
