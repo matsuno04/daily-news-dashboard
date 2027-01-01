@@ -1,0 +1,391 @@
+{
+  "date": "2027-01-01",
+  "matched_at": "2027-01-01T11:46:18.354757+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99786",
+          "description": "インド政府が直轄地とするジャム・カシミールで雪崩が発生し、これまでに28人が死亡したほか、60人の行方が分からなくなっていて、軍や警察が救助活動にあたっています。",
+          "pub_date": "2026-12-31T22:54:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "カシミールで大規模雪崩 65人死亡",
+          "link": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
+          "description": "",
+          "pub_date": "2026-12-31T22:58:06+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "高市首相 年頭所感“責任ある積極財政元年”",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
+          "description": "高市総理大臣は令和9年の年頭にあたり、所感を発表しました。「責任ある積極財政元年」のことし、GDP拡大のもとでの好循環の実現や4月からの食料品の消費税減税の実施など、経済最優先で政権運営にあたる姿勢を…",
+          "pub_date": "2027-01-01T00:03:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "首相が年頭所感 不安を希望に変え",
+          "link": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
+          "description": "",
+          "pub_date": "2027-01-01T00:27:35+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+          "description": "強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。大雪や猛吹雪による車の立往生…",
+          "pub_date": "2027-01-01T06:15:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "元日大雪予報 鉄道フライト情報",
+          "link": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
+          "description": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
+          "pub_date": "2026-12-31T23:16:45+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+          "description": "大みそか恒例のNHK紅白歌合戦が東京 渋谷のNHKホールで行われました。 77回目となる2026年のNHK紅白歌合戦は、「こえていこう、歌とともに。」がテーマで、司会は芦田愛菜さんと堺雅人さん、二宮和…",
+          "pub_date": "2027-01-01T00:45:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "紅白歌合戦 心に残ったステージは",
+          "link": "https://news.yahoo.co.jp/pickup/6608387?source=rss",
+          "description": "",
+          "pub_date": "2027-01-01T00:00:22+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
+      "description": "天皇皇后両陛下はことしも地震で大きな被害を受けた地域を巡り、復興状況を視察するとともに、被災した人たちと交流される見通しです。",
+      "pub_date": "2027-01-01T00:02:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99720",
+      "description": "能登半島地震の発生から1日で3年です。地震のあとに体調が悪化するなどして亡くなる「災害関連死」と認定された人は今も増え、地震による死者は770人にのぼっています。被災した地域では人口減少が加速し人手不…",
+      "pub_date": "2027-01-01T05:25:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "石川 七尾 能登半島地震時“8割超が井戸水利用”専門家調査",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99726",
+      "description": "3年前の能登半島地震で断水が長期化する中、石川県七尾市の中心部では当時、代替の水源として井戸が活用されましたが、専門家が住民に調査した結果、8割以上が井戸水を利用していたことがわかり、専門家は「災害時…",
+      "pub_date": "2027-01-01T04:41:17+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
+      "description": "ニューヨーク株式市場は31日、2026年の取り引きを終え、ダウ平均株価の年間の上昇率はおよそ3％となりました。 当初はアメリカの景気やAIに対する期待感などを背景に株価は上昇基調にありましたが、リス…",
+      "pub_date": "2027-01-01T07:24:14+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "【気象予報士解説】日本海側を中心に大雪 猛吹雪に警戒を",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
+      "description": "強い冬型の気圧配置などの影響でこれから北日本から西日本の日本海側を中心に大雪となり、積雪が急増するおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。 気象予報士の南利幸さんの…",
+      "pub_date": "2027-01-01T07:52:06+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "各地で住宅火災相次ぐ 横浜では3人死亡",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99911",
+      "description": "各地で住宅火災が相次いでいます。横浜市では住宅から火が出て、消防によりますと男女3人が死亡したということです。",
+      "pub_date": "2027-01-01T10:11:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "2027年元日 新年を迎えた各地の動き",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99920",
+      "description": "新年を迎えた全国各地の動きをまとめました。",
+      "pub_date": "2027-01-01T11:07:32+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "キューバ攻撃の根拠 証拠は乏しく",
+      "link": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T23:07:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "人の漢字は支え合う形 習氏が演説",
+      "link": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T23:17:00+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "病院内ユニクロ 想定外のニーズも",
+      "link": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T22:30:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "秋元強真が初一本負け 試合後号泣",
+      "link": "https://news.yahoo.co.jp/pickup/6608371?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T22:43:49+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ピンク・レディー全力パフォ 紅白",
+      "link": "https://news.yahoo.co.jp/pickup/6608375?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T22:56:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "吉田拓郎 テレビ「もう出ません」",
+      "link": "https://news.yahoo.co.jp/pickup/6608380?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T23:10:46+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "総裁選 対立候補現れるかが焦点",
+      "link": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T23:54:54+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "井岡が引退表明 これ以上できない",
+      "link": "https://news.yahoo.co.jp/pickup/6608386?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T23:45:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "KingGnu 演奏途中で中継打ち切り",
+      "link": "https://news.yahoo.co.jp/pickup/6608383?source=rss",
+      "description": "",
+      "pub_date": "2026-12-31T23:59:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "天皇陛下 希望を持って歩める年に",
+      "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T07:18:27+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "三が日 北海道～北陸で大雪の恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608399?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T07:27:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "GS待ち車列に車が追突 2人死傷",
+      "link": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T06:30:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "森保氏 シントトロイデン監督内定",
+      "link": "https://news.yahoo.co.jp/pickup/6608392?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T06:07:08+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "瀬戸朝香 芸能事務所設立し社長に",
+      "link": "https://news.yahoo.co.jp/pickup/6608396?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T06:56:56+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "俳優・齋藤飛鳥が結婚発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608393?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T06:20:24+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "能登地震3年 復興住宅は完成5%",
+      "link": "https://news.yahoo.co.jp/pickup/6608401?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T07:54:43+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "逮捕の陸自OB 50人をグループ化",
+      "link": "https://news.yahoo.co.jp/pickup/6608400?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T07:36:19+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "各地の「初日の出」SNS上の投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6608404?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T08:19:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "織田翔希 新年のテーマは「飛躍」",
+      "link": "https://news.yahoo.co.jp/pickup/6608403?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T08:11:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "国分太一 活動再開を巡り声明",
+      "link": "https://news.yahoo.co.jp/pickup/6608402?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T08:11:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米のキューバ攻撃 展開は不透明",
+      "link": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T08:40:31+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "郵便料金値上げ方針 はがき120円",
+      "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T08:36:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "才木が結婚 阪神投手吉報ラッシュ",
+      "link": "https://news.yahoo.co.jp/pickup/6608410?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T09:25:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "河合郁人「ゴゴスマ」降板へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608395?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T08:53:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "UNISON SQUARE GARDEN 再始動",
+      "link": "https://news.yahoo.co.jp/pickup/6608408?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T09:01:29+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "珠洲を「現代集落」へ 続く挑戦",
+      "link": "https://news.yahoo.co.jp/pickup/6608416?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T10:06:48+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "フーシ派 紅海南部に機雷敷設か",
+      "link": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T09:28:36+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "こどもNISAスタート 年間60万円",
+      "link": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T09:46:09+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ボウリング場 喉痛み訴え12人搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6608417?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T10:05:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "道路脇の崖下に車が転落 男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6608412?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T09:36:22+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "神田愛花アナ 事務所移籍を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608409?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T09:13:44+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日に妻子4人失った44歳 歌う今",
+      "link": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T11:13:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "習氏 新年演説で台湾側に呼びかけ",
+      "link": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T10:31:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "年賀状の元日配達 3億通下回る",
+      "link": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T10:24:21+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "声優・榎木淳弥&竹﨑由佳アナ結婚",
+      "link": "https://news.yahoo.co.jp/pickup/6608422?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T10:47:03+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白で歌唱短い出場者は 時間計測",
+      "link": "https://news.yahoo.co.jp/pickup/6608415?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T10:00:30+09:00"
+    }
+  ]
+}
