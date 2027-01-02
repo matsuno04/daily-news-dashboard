@@ -1,0 +1,320 @@
+{
+  "date": "2027-01-02",
+  "matched_at": "2027-01-02T11:46:15.976231+09:00",
+  "model": "claude-haiku-5-5",
+  "required_source_count": 2,
+  "events": [
+    {
+      "event_id": "evt-0001",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 立往生など警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+          "description": "強い冬型の気圧配置が続く影響で、北日本と東日本では3日ごろにかけて大雪となるおそれがあるほか、北海道では見通しの全くきかない猛吹雪となるところもある見込みです。 車の立往生など交通への影響に警戒し、電…",
+          "pub_date": "2027-01-01T23:37:00+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "3日にかけ日本海側中心に大雪警戒",
+          "link": "https://news.yahoo.co.jp/pickup/6608509?source=rss",
+          "description": "",
+          "pub_date": "2027-01-02T07:52:58+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "福島県に「短時間大雪」の気象防災速報 交通影響に厳重警戒",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00309",
+          "description": "福島県では雪の量が急激に増え、気象庁は2日午前9時58分に「短時間大雪」の気象防災速報を発表しました。 福島県では午前9時までの6時間の降雪量が、金山町で39センチ、西会津町で37センチにのぼる大雪…",
+          "pub_date": "2027-01-02T10:07:20+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "大雪 会津北部中部で交通障害恐れ",
+          "link": "https://news.yahoo.co.jp/pickup/6608527?source=rss",
+          "description": "",
+          "pub_date": "2027-01-02T10:49:48+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【交通影響】空の便 一部が欠航 新幹線も運転取りやめ可能性",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+          "description": "強風や大雪により、2日も交通機関に影響が出ています。",
+          "pub_date": "2027-01-02T08:27:41+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "雪予報 全国の鉄道やフライト情報",
+          "link": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
+          "description": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
+          "pub_date": "2027-01-01T23:31:10+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+          "description": "アメリカとイスラエルは共同でイランへの大規模な攻撃を行ったと明らかにしました。 イランはただちに報復としてアメリカやイスラエルの基地などに対しミサイル攻撃を開始し、戦闘の激化やエネルギー市場などへの影…",
+          "pub_date": "2027-01-02T11:29:50+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "イラン 米イスラエルに報復を表明",
+          "link": "https://news.yahoo.co.jp/pickup/6608522?source=rss",
+          "description": "",
+          "pub_date": "2027-01-02T09:53:33+09:00"
+        }
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "adopted": true,
+      "sources": {
+        "NHK": {
+          "source": "NHK",
+          "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+          "description": "アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…",
+          "pub_date": "2027-01-02T10:35:29+09:00"
+        },
+        "Yahoo!ニュース": {
+          "source": "Yahoo!ニュース",
+          "title": "米大統領 イランに大規模攻撃表明",
+          "link": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
+          "description": "",
+          "pub_date": "2027-01-02T09:09:06+09:00"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "source": "NHK",
+      "title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+      "description": "1日夜、東京 渋谷区にある貴金属販売店に2人が押し入り、金のネックレスなどが奪われました。店に入ってショーケースを割り、逃げるまで30秒ほどだったということで、警視庁は強盗事件として2人の行方を捜査し…",
+      "pub_date": "2027-01-02T01:51:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "各地積雪急増 北海道では猛吹雪も 交通影響厳重警戒",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177",
+      "description": "強い冬型の気圧配置と上空の寒気の影響で北日本や北陸を中心に大雪となっていて、午前10時前、福島県の会津北部と会津中部には大規模な交通障害の危険性が高まっているとして、「短時間大雪」の気象防災速報が発表…",
+      "pub_date": "2027-01-02T11:28:10+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "東北 山形など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
+      "description": "強風や大雪により、交通機関に影響が出ています。",
+      "pub_date": "2027-01-02T05:57:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ことしは4月に統一地方選 与野党とも準備本格化へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00192",
+      "description": "ことしは、4年に1度の統一地方選挙が4月に行われます。与野党ともに、来年・2028年の参議院選挙を見据えて地方議会で議席を伸ばし、組織の維持や強化を図りたいとしていて、準備を本格化させています。一方で…",
+      "pub_date": "2027-01-02T05:28:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
+      "description": "能登半島地震は海底の活断層によって引き起こされ、激しい揺れのほか高い津波も押し寄せましたが、石川県珠洲市沖の海底で、富山大学の研究チームが高さ20メートルに及ぶ活断層とみられる段差の撮影に成功しました…",
+      "pub_date": "2027-01-02T05:53:00+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00205",
+      "description": "ロシアとウクライナの年末年始にあわせた48時間の停戦は、日本時間の2日朝、終了しました。双方が相手の違反行為があったと主張し、反撃を行ったと明らかにしていて、激しい戦闘が再開することも懸念されます。",
+      "pub_date": "2027-01-02T06:34:39+09:00"
+    },
+    {
+      "source": "NHK",
+      "title": "餅をのどに詰まらせ7人搬送 東京都内 詰まらせた場合の対応は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00258",
+      "description": "元日の東京都内では7人が餅をのどに詰まらせて病院に運ばれ、このうち1人が重体だということです。東京消防庁は、お年寄りや子どもが餅を食べる際は小さく切って、よくかむよう注意を呼びかけています。",
+      "pub_date": "2027-01-02T10:50:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "日本海側で雪続く 交通の乱れ警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6608498?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T22:58:42+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "地震で店燃え「どん底」再起誓う",
+      "link": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T23:22:58+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "福岡県議会 海外視察4件報告漏れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608494?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T22:34:45+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "韓国26年輸出額 初の日本超えか",
+      "link": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T22:44:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "身寄りない人の医療同意 識者見解",
+      "link": "https://news.yahoo.co.jp/pickup/6608495?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T22:38:12+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "黒田朝日 強風で「夢消え去った」",
+      "link": "https://news.yahoo.co.jp/pickup/6608497?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T22:47:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "紅白 原曲歌手「外す」構図目立つ",
+      "link": "https://news.yahoo.co.jp/pickup/6608492?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T22:05:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "元日スクープ減 背景に「値崩れ」",
+      "link": "https://news.yahoo.co.jp/pickup/6608502?source=rss",
+      "description": "",
+      "pub_date": "2027-01-01T23:50:26+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米イスラエルがイラン再攻撃 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6608511?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T08:18:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "第103回箱根駅伝 往路を速報",
+      "link": "https://news.yahoo.co.jp/pickup/6608503?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T07:50:40+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "陸自OB グループ内で過激な言動",
+      "link": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T07:35:28+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "第103回箱根駅伝 みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6608505?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T08:01:16+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "早大「令和の三羽ガラス」往路に",
+      "link": "https://news.yahoo.co.jp/pickup/6608510?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T08:07:11+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "速報・箱根駅伝 花の2区スタート",
+      "link": "https://news.yahoo.co.jp/pickup/6608517?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T09:13:17+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "米イスラエル イラン再攻撃を開始",
+      "link": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T08:39:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "ペット用おせちに商機 紀文も参入",
+      "link": "https://news.yahoo.co.jp/pickup/6608514?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T08:51:38+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "箱根1区衝撃のスローペース なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6608516?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T09:08:33+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "速報箱根 早大がトップで3区に",
+      "link": "https://news.yahoo.co.jp/pickup/6608525?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T10:17:55+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "箱根でPUMA急増 裏に青学元主将",
+      "link": "https://news.yahoo.co.jp/pickup/6608519?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T09:55:13+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "速報・箱根 中大がトップで4区に",
+      "link": "https://news.yahoo.co.jp/pickup/6608534?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T11:22:23+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "早大・鈴木琉胤 驚異の13人抜き",
+      "link": "https://news.yahoo.co.jp/pickup/6608528?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T11:05:52+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "失速の日大キップケメイ 救急搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6608530?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T11:09:30+09:00"
+    },
+    {
+      "source": "Yahoo!ニュース",
+      "title": "吉沢亮「国宝」がもたらした変化",
+      "link": "https://news.yahoo.co.jp/pickup/6608521?source=rss",
+      "description": "",
+      "pub_date": "2027-01-02T10:52:27+09:00"
+    }
+  ]
+}
